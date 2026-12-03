@@ -1,0 +1,11 @@
+2027 EURO 中歐蜜月網站檔案檢查｜最終整合版
+日期：2026-12-03
+index.html：最終整合版
+每日地圖 PNG：16
+每日 SVG：16
+每日 WebP：16
+總覽 JPG：4
+地圖圖檔合計：52
+docs 文件：6
+部署：GitHub Pages / main / root
+必要結構：index.html、assets/maps/、docs/ 均位於 repository 根目錄之下。
