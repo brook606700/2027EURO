@@ -1,120 +1,493 @@
-<!doctype html>
-<html lang="zh-Hant">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#172e3a">
-<meta name="description" content="2027 中歐蜜月 16 天 15 夜互動旅行手冊：逐日行程、交通轉乘、餐廳、景點、地圖與出發清單。">
-<meta property="og:title" content="2027 中歐冬日蜜月｜16 天互動旅行手冊">
-<meta property="og:description" content="布拉格、庫倫洛夫、薩爾斯堡、哈修塔特、因斯布魯克、布達佩斯與維也納。">
-<title>2027 中歐冬日蜜月｜16 天互動旅行手冊</title>
-<style>
-:root{--bg:#f5f3ee;--paper:#fff;--ink:#1c2d35;--muted:#718087;--navy:#172e3a;--teal:#2d7771;--gold:#bc9861;--line:#e5e9e5;--soft:#edf4f1;--warn:#fff5e8;--danger:#fff0ed;--shadow:0 12px 34px rgba(27,48,55,.07);--radius:18px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 system-ui,-apple-system,"Noto Sans TC","Microsoft JhengHei",sans-serif}a{color:var(--teal);text-decoration:none}a:hover{text-decoration:underline}.wrap{max-width:1180px;margin:auto;padding:0 20px}
-.hero{background:radial-gradient(circle at 84% 18%,#b99766 0,transparent 25%),linear-gradient(120deg,#142b39,#24585d 75%,#5c7168);color:#fff;padding:52px 0 38px}.kicker{font-size:11px;font-weight:800;letter-spacing:.22em;color:#e8d8b9}.hero h1{font-size:clamp(32px,5vw,56px);line-height:1.14;margin:12px 0 9px;letter-spacing:-.03em}.hero p{max-width:720px;margin:7px 0;color:#e2ebe7;font-size:14px}.hero-bottom{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}.chip{display:inline-flex;align-items:center;border:1px solid #ffffff45;background:#ffffff12;border-radius:999px;padding:6px 11px;font-size:12px;color:#f5f4ed}.privacy-note{margin-top:20px;padding:10px 13px;border:1px solid #ffffff3a;background:#0d222a40;border-radius:10px;font-size:12px;color:#f1eee5}
-.nav{position:sticky;top:0;z-index:50;background:#ffffffed;border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}.navin{display:flex;gap:5px;overflow:auto;padding:9px 0;scrollbar-width:thin}.nav button{white-space:nowrap;border:0;background:transparent;padding:9px 13px;border-radius:999px;color:#52636a;font-size:13px;font-weight:800;cursor:pointer}.nav button.active{background:var(--navy);color:white}.nav button:hover{background:#eaf0ed}
-main{padding:22px 0 48px}.page{display:none}.page.active{display:block}.section-head{display:flex;align-items:end;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:8px 0 16px}.section-head h2{font-size:25px;color:var(--navy);margin:0;letter-spacing:-.02em}.section-head p{font-size:13px;color:var(--muted);margin:4px 0 0}.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin:14px 0;box-shadow:var(--shadow)}.card h3{font-size:18px;color:var(--navy);margin:0 0 10px}.card h4{font-size:14px;color:var(--navy);margin:0 0 5px}.subtle{font-size:12px;color:var(--muted)}.grid{display:grid;gap:14px}.grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}.grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}.grid.four{grid-template-columns:repeat(4,minmax(0,1fr))}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0}.stat{background:var(--soft);border:1px solid #e0eae5;border-radius:13px;padding:13px}.stat b{display:block;color:var(--teal);font-size:23px;line-height:1.3}.stat span{display:block;color:var(--muted);font-size:11px;margin-top:4px}.route-chips{display:flex;flex-wrap:wrap;gap:8px}.route-chip{background:#f3f6f3;border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-size:12px;font-weight:800;color:#38535a}.route-chip small{color:var(--muted);font-weight:500;display:block}.callout{border-left:4px solid var(--teal);background:#eff6f3;border-radius:11px;padding:13px 15px;font-size:13px;margin:12px 0}.callout.warn{border-color:var(--gold);background:var(--warn)}.callout.danger{border-color:#bc6255;background:var(--danger)}.tag{display:inline-flex;align-items:center;gap:4px;border-radius:999px;padding:3px 9px;font-size:10px;font-weight:900;background:#e7f2ed;color:#2e705e}.tag.pending{background:#fff1df;color:#96632b}.tag.cancel{background:#fbe9e6;color:#a45046}.tag.info{background:#edf1f7;color:#516985}
-.budget{display:grid;grid-template-columns:1fr auto;gap:15px;align-items:center}.budget-amount{font-size:clamp(28px,4vw,39px);line-height:1.2;color:var(--navy);font-weight:900;letter-spacing:-.03em}.budget-bar{height:10px;background:#e8eeea;border-radius:99px;overflow:hidden;margin:12px 0 6px}.budget-bar span{display:block;height:100%;width:94.8%;background:linear-gradient(90deg,#2d7771,#b99766);border-radius:99px}.budget-side{text-align:right}.budget-side b{font-size:22px;color:var(--teal)}
-.flight-card{border:1px solid var(--line);background:#fff;border-radius:14px;padding:15px}.flight-top{display:flex;justify-content:space-between;gap:10px;align-items:start}.flight-code{font-size:11px;color:var(--teal);font-weight:900;letter-spacing:.08em}.flight-route{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;margin:14px 0}.flight-place b{font-size:20px;color:var(--navy);display:block}.flight-place small{font-size:11px;color:var(--muted)}.flight-place.right{text-align:right}.flight-line{text-align:center;color:var(--gold);font-size:20px}.flight-time{font-size:12px;color:#56666d}
-.day-toolbar{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin:12px 0}.search{flex:1;min-width:220px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;font-size:13px;background:#fff}.day-picker{display:flex;gap:6px;overflow-x:auto;padding:10px 0 13px;position:sticky;top:55px;z-index:30;background:#f5f3eefa;backdrop-filter:blur(10px)}.day-pick{flex:0 0 57px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 4px;color:#52636a;cursor:pointer}.day-pick b{display:block;font-size:12px}.day-pick small{font-size:10px}.day-pick.active{background:var(--teal);border-color:var(--teal);color:#fff}.day-summary{padding:19px;border-radius:16px;background:linear-gradient(115deg,#e9f1ed,#f7f0e4);border:1px solid #dfe7e1;margin-bottom:14px}.day-summary .eyebrow{color:var(--teal);font-size:10px;letter-spacing:.14em;font-weight:900}.day-summary h3{font-size:24px;margin:3px 0;color:var(--navy)}.day-summary p{margin:4px 0;color:#607078;font-size:12px}.day-layout{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(260px,.75fr);gap:14px}.timeline{display:grid;gap:9px}.event{display:grid;grid-template-columns:72px minmax(0,1fr);gap:12px;padding:13px;border:1px solid var(--line);background:#fff;border-radius:12px}.event-time{font-size:12px;font-weight:900;color:var(--teal);padding-top:2px}.event-text{font-size:13px;color:#495c63}.event-text:before{content:'•';color:var(--gold);font-weight:900;margin-right:8px}.side-card{background:#f8f9f6;border:1px solid var(--line);border-radius:13px;padding:14px;margin-bottom:10px}.side-card h4{margin-bottom:8px}.side-card p,.side-card li{font-size:12px;color:#56656b}.side-card ul{padding-left:18px;margin:5px 0}.day-map{display:block;width:100%;border:1px solid var(--line);border-radius:12px;background:#fff;cursor:zoom-in}.day-map-caption{font-size:10px;color:var(--muted);margin-top:5px}
-.list-card{border:1px solid var(--line);border-radius:14px;background:#fff;padding:14px}.list-card h3{font-size:15px;margin:0 0 4px}.list-meta{font-size:11px;color:var(--teal);font-weight:900}.list-note{font-size:12px;color:#586870;margin:7px 0 0}.list-card .list-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}.status{white-space:nowrap}.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:12px;background:#fff}.table{border-collapse:collapse;width:100%;min-width:700px;font-size:12px}.table th{background:var(--navy);color:#fff;padding:11px;text-align:left}.table td{padding:11px;border-bottom:1px solid var(--line);vertical-align:top}.table tr:last-child td{border-bottom:0}.table tr:nth-child(even) td{background:#fafbf9}
-.hotel-row{display:flex;gap:12px;align-items:center;padding:13px;border:1px solid var(--line);border-radius:12px;background:#fff}.hotel-icon{width:42px;height:42px;flex:0 0 42px;border-radius:12px;background:#edf3ef;display:grid;place-items:center;font-size:21px}.hotel-info{flex:1}.hotel-info b{display:block;color:var(--navy);font-size:13px}.hotel-info small{display:block;color:var(--muted);font-size:11px}.checklist{display:grid;gap:8px}.check-row{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:10px;align-items:start;padding:12px;border:1px solid var(--line);border-radius:11px;background:#fff}.check-row input{margin-top:5px;accent-color:var(--teal);width:16px;height:16px}.check-row.done{background:#f0f7f2;color:#819087}.check-row.done .check-copy{text-decoration:line-through}.check-copy b{display:block;color:var(--navy);font-size:13px}.check-copy p{margin:3px 0 0;color:#68777c;font-size:11px}.deadline{font-size:10px;font-weight:800;color:#8a672f;white-space:nowrap}.map-overview{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.map-card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}.map-card img{display:block;width:100%;aspect-ratio:1.45;object-fit:cover;background:#eee}.map-card div{padding:10px 12px}.map-card b{display:block;color:var(--navy);font-size:13px}.map-card small{color:var(--muted);font-size:11px}.map-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:15px}.map-mini img{width:100%;height:185px;object-fit:contain;background:#f7f5ef}.map-mini .map-actions{display:flex;gap:7px;padding:0 12px 12px}.map-mini .map-actions a{font-size:11px;border:1px solid var(--line);border-radius:8px;padding:5px 8px}.map-note{font-size:11px;color:var(--muted);margin:12px 0}.route-stoplist{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:10px}.route-stop{font-size:11px;background:#eff4f1;border:1px solid #e0e8e3;border-radius:8px;padding:5px 8px;color:#435b5d}.route-arrow{font-size:11px;color:#a48a60}.map-actions{margin-top:11px}.source-links{display:flex;flex-wrap:wrap;gap:8px}.source-links a{font-size:12px;border:1px solid var(--line);padding:8px 10px;border-radius:9px;background:#fff}.footer{text-align:center;color:#899397;font-size:11px;padding:24px 0 40px}
-#lightbox{display:none;position:fixed;inset:0;z-index:100;background:#111e25ee;align-items:center;justify-content:center;padding:20px}#lightbox.show{display:flex}#lightbox img{max-width:95vw;max-height:88vh;object-fit:contain;border-radius:8px;background:#fff}#lightbox button{position:absolute;right:18px;top:14px;border:0;border-radius:50%;width:40px;height:40px;background:#fff;color:var(--navy);font-size:23px;cursor:pointer}
-@media(max-width:850px){.day-layout{grid-template-columns:1fr}.grid.three{grid-template-columns:repeat(2,minmax(0,1fr))}.grid.four{grid-template-columns:repeat(2,minmax(0,1fr))}.map-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:620px){.wrap{padding:0 13px}.hero{padding:36px 0 28px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.grid.two,.grid.three,.grid.four{grid-template-columns:1fr}.budget{grid-template-columns:1fr}.budget-side{text-align:left}.map-overview,.map-grid{grid-template-columns:1fr}.day-summary{padding:15px}.day-summary h3{font-size:21px}.event{grid-template-columns:55px minmax(0,1fr);padding:10px;gap:8px}.day-picker{top:51px;margin:0 -13px;padding:9px 13px}.check-row{grid-template-columns:20px minmax(0,1fr)}.deadline{grid-column:2}.flight-route{gap:7px}.flight-place b{font-size:17px}}
-@media print{.nav,.day-picker,.toolbar,.search,.check-row input{display:none!important}.page{display:block!important;break-after:page}.card,.list-card{box-shadow:none;break-inside:avoid}}
-</style>
-</head>
-<body>
-<div id="app"></div>
+# 2027 中歐蜜月｜優化版行程（小布逐日檢核＋優化）
 
-<script id="public-data" type="application/json">{"meta":{"version":7,"verified_at":"2026-12-13"},"trip":{"title":"2027 中歐冬日蜜月","start_date":"2027-01-01","end_date":"2027-01-16","days":16,"nights":15,"route":["布拉格","庫倫洛夫","薩爾斯堡","哈修塔特一日遊","因斯布魯克","布達佩斯","維也納"],"budget":250000,"estimated":237070,"remaining":12930,"rates":{"EUR_TWD":35.8,"CZK_TWD":1.47,"HUF1000_TWD":92}},"flights":[{"direction":"去程","departure":"2026-12-31T23:45","arrival":"2027-01-01T07:25","from":"台北","to":"布拉格","public_note":"僅顯示旅程日期與城市；班機編號及個人訂位資料請留在私人憑證。"},{"direction":"回程","departure":"2027-01-16T12:25","arrival":"2027-01-17T14:00","from":"維也納","to":"台北","public_note":"經兩個轉機點返台；報到時確認三段登機證、行李直掛與轉機流程。班機編號與轉機明細不公開。"}],"hotels":[{"city":"Prague","check_in":"2027-01-01","check_out":"2027-01-05","nights":4,"status":"住宿已安排","city_zh":"布拉格"},{"city":"Český Krumlov","check_in":"2027-01-05","check_out":"2027-01-06","nights":1,"status":"住宿已安排","city_zh":"庫倫洛夫"},{"city":"Salzburg","check_in":"2027-01-06","check_out":"2027-01-09","nights":3,"status":"住宿已安排","city_zh":"薩爾斯堡"},{"city":"Innsbruck","check_in":"2027-01-09","check_out":"2027-01-12","nights":3,"status":"住宿已安排","city_zh":"因斯布魯克"},{"city":"Budapest","check_in":"2027-01-12","check_out":"2027-01-14","nights":2,"status":"住宿已安排","city_zh":"布達佩斯"},{"city":"Vienna","check_in":"2027-01-14","check_out":"2027-01-16","nights":2,"status":"住宿已安排","city_zh":"維也納"}],"transport":[{"date":"2027-01-01","type":"city_transit","status":"planned","route":"Prague Airport → 市區住宿區（59 號無軌電車＋地鐵 A／B 線）","operator":"","train_no":"","departure":null,"arrival":null,"from":"","to":"","price_eur_2pax":null,"price_twd_2pax":null,"public_note":"PID App 24 小時票每人 140 CZK，含一件大型行李。"},{"date":"2027-01-02","type":"city_transit","status":"planned","route":"Prague PID 72h app ticket 340 CZK/person (paper 350), activate no earlier than 2027-01-02 09:45 so it covers 1/5 morning metro to Na Knizeci (RegioJet 10:00, arrive station by 09:40); if activated 1/2 10:00 valid until 1/5 10:00","operator":"","train_no":"","departure":null,"arrival":null,"from":"","to":"","price_eur_2pax":null,"price_twd_2pax":null,"public_note":"72 小時 App 票每人 340 CZK；1/2 09:45 後啟用。1/5 前往車站前以 App 顯示的到期時間為準，若搭乘時已過期，另買 30 分鐘票。"},{"date":"2027-01-05","type":"bus","status":"booked","route":"","operator":"RegioJet","train_no":"","departure":"2027-01-05T10:00","arrival":"2027-01-05T12:35","from":"Praha, Na Knížecí","to":"Český Krumlov, Špičák","price_eur_2pax":21,"price_twd_2pax":null},{"date":"2027-01-06","type":"shuttle","status":"booked","route":"庫倫洛夫住宿區 → 薩爾斯堡住宿區","operator":"CK Shuttle","train_no":"","departure":"2027-01-06T09:10","arrival":"2027-01-06T12:45","from":"庫倫洛夫住宿區","to":"薩爾斯堡住宿區","price_eur_2pax":null,"price_twd_2pax":5900},{"date":"2027-01-08","type":"train+ferry","status":"planned","route":"Salzburg Hbf 08:11 IC547 -> Attnang-Puchheim 08:59, transfer ~10min -> REX70 09:09 -> Hallstatt Bahnhof 10:24 -> ferry 10:30 (2027 timetable, cash EUR4/person) to Hallstatt village","operator":"","train_no":"","departure":null,"arrival":null,"from":"","to":"","price_eur_2pax":null,"price_twd_2pax":null,"public_note":"Guest Mobility Ticket 僅適用薩爾斯堡州內；跨州路段另購票。渡船 10:30、航程約 7 分鐘，現金約 €4／人。轉乘及公車班次出發前以 ÖBB／OÖVV 即時資訊複核。"},{"date":"2027-01-08","type":"bus","status":"planned","route":"Hallstatt 14:45 -> bus 544/542 to Bad Ischl -> bus 150 to Salzburg, arrive ~17:30","operator":"","train_no":"","departure":null,"arrival":null,"from":"","to":"","price_eur_2pax":null,"price_twd_2pax":null,"public_note":"Guest Mobility Ticket 僅適用薩爾斯堡州內；跨州路段另購票。渡船 10:30、航程約 7 分鐘，現金約 €4／人。轉乘及公車班次出發前以 ÖBB／OÖVV 即時資訊複核。"},{"date":"2027-01-09","type":"train","status":"booked","route":"","operator":"ÖBB","train_no":"RJX 660","departure":"2027-01-09T08:56","arrival":"2027-01-09T10:43","from":"Salzburg Hbf","to":"Innsbruck Hbf","price_eur_2pax":45.8,"price_twd_2pax":null},{"date":"2027-01-11","type":"shuttle","status":"planned","route":"Innsbruck Hbf 10:20 -> Wattens 10:48 Swarovski shuttle; return Wattens 13:35 -> Innsbruck Hbf 13:59 (show valid Innsbruck Card, recheck day-of)","operator":"","train_no":"","departure":null,"arrival":null,"from":"","to":"","price_eur_2pax":null,"price_twd_2pax":null,"public_note":"官方接駁目前列 10:20 去、13:35 回；出發當日再核對班次及上車點。"},{"date":"2027-01-12","type":"train","status":"booked","route":"","operator":"ÖBB","train_no":"RJX 765","departure":"2027-01-12T08:17","arrival":"2027-01-12T12:32","from":"Innsbruck Hbf","to":"Wien Hbf","price_eur_2pax":55.8,"price_twd_2pax":null,"public_note":"維也納中央車站轉乘約 68 分鐘；抵達布達佩斯後搭 M2，單程預算 500 HUF／人。"},{"date":"2027-01-12","type":"train","status":"booked","route":"","operator":"ÖBB","train_no":"RJX 63","departure":"2027-01-12T13:40","arrival":"2027-01-12T16:29","from":"Wien Hbf","to":"Budapest-Keleti","price_eur_2pax":35.8,"price_twd_2pax":null,"public_note":"維也納中央車站轉乘約 68 分鐘；抵達布達佩斯後搭 M2，單程預算 500 HUF／人。"},{"date":"2027-01-12","type":"city_transit","status":"planned","route":"Budapest-Keleti -> Batthyany ter metro M2 single ticket 500 HUF/person (advance/Pay&GO; 700 on spot)","operator":"","train_no":"","departure":null,"arrival":null,"from":"","to":"","price_eur_2pax":null,"price_twd_2pax":null,"public_note":"維也納中央車站轉乘約 68 分鐘；抵達布達佩斯後搭 M2，單程預算 500 HUF／人。"},{"date":"2027-01-13","type":"city_transit","status":"planned","route":"BudapestGO 24h travelcard 2,750 HUF/person, activate after 2027-01-13 08:45, covers 1/14 08:40 metro M2 to Keleti for 09:30 train","operator":"","train_no":"","departure":null,"arrival":null,"from":"","to":"","price_eur_2pax":null,"price_twd_2pax":null,"public_note":"BudapestGO 24 小時票每人 2,750 HUF；建議 08:45 後啟用，檢查時需備妥本人證件。"},{"date":"2027-01-14","type":"train","status":"booked","route":"","operator":"ÖBB","train_no":"RJX 62","departure":"2027-01-14T09:30","arrival":"2027-01-14T12:20","from":"Budapest-Keleti","to":"Wien Hbf","price_eur_2pax":35.8,"price_twd_2pax":null,"public_note":"維也納 2027 數位 24 小時票 €10.10／人；單程數位票 €3.10／人。"},{"date":"2027-01-14","type":"city_transit","status":"planned","route":"Vienna WienMobil digital 24h ticket EUR10.10/person activate 2027-01-14 13:00 valid to 1/15 13:00; then digital singles EUR3.10/person; second 24h ticket if >3 rides on 1/15 afternoon","operator":"","train_no":"","departure":null,"arrival":null,"from":"","to":"","price_eur_2pax":null,"price_twd_2pax":null,"public_note":"維也納 2027 數位 24 小時票 €10.10／人；單程數位票 €3.10／人。"},{"date":"2027-01-16","type":"taxi","status":"planned","route":"維也納市區 → Vienna Airport (VIE)","operator":"","train_no":"","departure":"2027-01-16T08:30","arrival":null,"from":"","to":"","price_eur_2pax":null,"price_twd_2pax":null,"public_note":"機場交通先以預約／即時叫車為主；出發前一晚再比較 Railjet、S7 與機場巴士營運狀況。"}],"tickets":[{"date":"2027-01-06","time":"15:00-17:00","name":"Winterfest《MOYA》","place":"Tent at Volksgarten, Salzburg","price_eur_2pax":165,"status":"booked","public_note":""},{"date":"2027-01-13","time":"17:20-18:20","name":"Legenda Danube Legend night cruise","place":"Dock 7, Jane Haining rakpart, Budapest","price_eur_2pax":50,"status":"booked","public_note":""},{"date":"2027-01-14","time":"19:00-22:15","name":"Wiener Staatsoper《被出賣的新娘》Die verkaufte Braut","place":"Vienna State Opera","price_eur_2pax":108,"status":"booked","public_note":""},{"date":"2027-01-15","time":"10:00","name":"Schönbrunn Palace Ticket","place":"Schönbrunn, Vienna","price_eur_2pax":84,"status":"booked","public_note":""},{"date":"2027-01-15","time":"14:00","name":"Upper Belvedere timed ticket","place":"Belvedere, Vienna","price_eur_2pax":46,"status":"booked","public_note":""},{"date":"2027-01-02","time":null,"name":"Prague Castle main circuit 450 CZK/person","place":"Prague Castle","price_eur_2pax":null,"status":"planned","public_note":"現場購票；城堡區各建築冬季營業時間不同，聖維特主教座堂請優先安排。"},{"date":"2027-01-01","time":"14:45","name":"Old Town Hall Tower, Prague","place":"","price_eur_2pax":null,"status":"planned","public_note":""},{"date":"2027-01-07","time":"10:50","name":"Hohensalzburg Fortress Basic incl. funicular ~€19.20/person (official current price, recheck before trip; funicular maintenance 2027-01-11 to 03-14, 1/7 OK)","place":"Salzburg","price_eur_2pax":null,"status":"planned","public_note":"1/7 安排在纜車維修前；價格與營運狀態出發前再核對。"},{"date":"2027-01-10","time":"09:30","name":"Innsbruck Card 48h €79/person (Nordkette + Swarovski + Bergisel + transit)","place":"Innsbruck","price_eur_2pax":null,"status":"planned","public_note":"只有確定搭乘 Nordkette 才購買；依雪況調整 D10／D11，卡片從首次使用起計時。"},{"date":"2027-01-13","time":"09:00-11:00","name":"Széchenyi Thermal Bath weekday ticket 13200 HUF/person","place":"Budapest","price_eur_2pax":null,"status":"planned","public_note":"建議出發前線上購票；泳衣、拖鞋與毛巾自備。"}],"restaurants":[{"date":"2027-01-01","time":"13:00","name":"Mincovna","city":"Prague","party":2,"status":"confirmed","public_note":"","city_zh":"布拉格"},{"date":"2027-01-01","time":"18:30","name":"KRO Kitchen Karlín","city":"Prague","party":2,"status":"pending","public_note":"待店家回覆元旦是否營業；備案 Krystal Bistro。","city_zh":"布拉格"},{"date":"2027-01-02","time":"12:30","name":"Kuchyň","city":"Prague","party":2,"status":"confirmed","public_note":"","city_zh":"布拉格"},{"date":"2027-01-02","time":"18:30","name":"Výtopna Railway Restaurant","city":"Prague","party":2,"status":"confirmed","public_note":"","city_zh":"布拉格"},{"date":"2027-01-03","time":"17:30","name":"U Medvídků","city":"Prague","party":2,"status":"confirmed","public_note":"1/3 晚餐定案；不再安排 Kantýna。","city_zh":"布拉格"},{"date":"2027-01-04","time":"11:45","name":"Café Imperial","city":"Prague","party":2,"status":"confirmed","public_note":"","city_zh":"布拉格"},{"date":"2027-01-04","time":"17:30","name":"U Kroka","city":"Prague","party":2,"status":"confirmed","public_note":"","city_zh":"布拉格"},{"date":"2027-01-04","time":"20:00","name":"Terasa U Prince","city":"Prague","party":2,"status":"confirmed","public_note":"晚餐後景觀站；建議只點飲料或甜點。","city_zh":"布拉格"},{"date":"2027-01-05","time":"18:00","name":"Krčma Šatlava","city":"Český Krumlov","party":2,"status":"confirmed","public_note":"","city_zh":"庫倫洛夫"},{"date":"2027-01-06","time":"18:30","name":"Andreas Hofer Weinstube","city":"Salzburg","party":2,"status":"pending","public_note":"待店家回覆；若未回覆，改用 St. Peter 作備案。","city_zh":"薩爾斯堡"},{"date":"2027-01-07","time":"17:00","name":"Augustiner Bräustübl Mülln","city":"Salzburg","party":2,"status":"no_reservation_needed","public_note":"只收現金，備妥歐元。","city_zh":"薩爾斯堡"},{"date":"2027-01-08","time":"12:00","name":"Gasthof Zauner / Seewirt Zauner","city":"Hallstatt","party":2,"status":"no_reservation_needed","public_note":"不接受訂位；冬季營業狀態出發前確認。","city_zh":"Hallstatt"},{"date":"2027-01-08","time":"19:00","name":"Braurestaurant IMLAUER","city":"Salzburg","party":2,"status":"confirmed","public_note":"","city_zh":"薩爾斯堡"},{"date":"2027-01-09","time":"18:00","name":"weitsicht (aDLERS Hotel 12F)","city":"Innsbruck","party":2,"status":"confirmed","public_note":"","city_zh":"因斯布魯克"},{"date":"2027-01-10","time":"18:00","name":"Stiftskeller","city":"Innsbruck","party":2,"status":"confirmed","public_note":"","city_zh":"因斯布魯克"},{"date":"2027-01-11","time":"17:30","name":"Gasthaus Anich","city":"Innsbruck","party":2,"status":"planned","public_note":"","city_zh":"因斯布魯克"},{"date":"2027-01-12","time":"18:30","name":"Kacsa Restaurant","city":"Budapest","party":2,"status":"confirmed","public_note":"","city_zh":"布達佩斯"},{"date":"2027-01-12","time":"18:30","name":"Rosenstein","city":"Budapest","party":2,"status":"cancelled","public_note":"","city_zh":"布達佩斯"},{"date":"2027-01-13","time":"13:30","name":"Aranybástya","city":"Budapest","party":2,"status":"pending","public_note":"12/30 起開放訂位，目標 13:30 室內靠窗座位。","city_zh":"布達佩斯"},{"date":"2027-01-13","time":"19:00","name":"Paprika Kitchen & Bar","city":"Budapest","party":2,"status":"confirmed","public_note":"已確認當晚音樂演出；夜遊船後前往。","city_zh":"布達佩斯"},{"date":"2027-01-14","time":"17:30","name":"Pürstner","city":"Vienna","party":2,"status":"confirmed","public_note":"17:30 用餐，建議 18:25 前離席前往歌劇院。","city_zh":"維也納"},{"date":"2027-01-15","time":"12:15","name":"Vollpension","city":"Vienna","party":2,"status":"confirmed","public_note":"12:15 入座；目標 13:20 用完，最晚 13:30 離席搭車。","city_zh":"維也納"},{"date":"2027-01-15","time":"18:30","name":"Plachutta Wollzeile","city":"Vienna","party":2,"status":"confirmed","public_note":"蜜月最後一晚晚餐。","city_zh":"維也納"}],"days":[{"day":1,"date":"2027-01-01","weekday":"Fri","city":"Prague","highlights":["07:25 華航抵達布拉格","PID 24h app ticket 140 CZK (includes large bag)","Mincovna lunch 13:00 confirmed","Old Town Hall tower 14:45-15:00 + astronomical clock","Charles Bridge 16:15 blue hour","元旦超市營業受限制；車站商店僅作採買備案，當日確認營業。"],"notes":["抵達後先完成入境與行李；若通關或提領行李延誤，需通知 13:00 午餐餐廳。","16:15 查理大橋藍調時段以天候為準。","晚餐 KRO Kitchen 尚待元旦營業確認，備案 Krystal Bistro。"],"city_zh":"布拉格"},{"day":2,"date":"2027-01-02","weekday":"Sat","city":"Prague","highlights":["布拉格城堡+12:00 衛兵交接","Myšák 城堡新店甜點","小城區+藍儂牆"],"notes":["09:00 優先參觀聖維特主教座堂，再接 12:00 衛兵交接與 12:30 午餐。","冬季城堡建築與教堂關門時間不同，建議 15:30 前完成室內參觀。"],"city_zh":"布拉格"},{"day":3,"date":"2027-01-03","weekday":"Sun","city":"Prague","highlights":["猶太區・西班牙會堂","DOX Gulliver 飛艇建築","Letná 五橋黃昏景","U Medvidku dinner 17:30 confirmed (Kantýna 已移出本日行程)"],"notes":["晚餐以 17:30 已確認的 U Medvídků 為準；Kantýna 已從本日行程移除。","Letná 黃昏拍攝需留意 1 月日落與低溫。"],"city_zh":"布拉格"},{"day":4,"date":"2027-01-04","weekday":"Mon","city":"Prague","highlights":["Kus Koláče 藍莓派","國家博物館精華路線","Idiom 書塔+卡夫卡頭像","高堡日落"],"notes":["動線可依 Kus Koláče、國家博物館、Café Imperial、Idiom 書塔、卡夫卡頭像、高堡安排。","20:00 Terasa U Prince 作夜景飲料／甜點，不排第二頓正餐。"],"city_zh":"布拉格"},{"day":5,"date":"2027-01-05","weekday":"Tue","city":"Prague -> Český Krumlov","highlights":["城堡庭院+斗篷橋+S 型河灣","COOP 採買備 1/6 三王節早午餐","彩繪塔/城堡博物館週二至週日09:00-15:30，12:35抵達放行李後14:30-15:00登塔"],"notes":["RegioJet 10:00 出發，12:35 抵達；先寄放行李再進城堡博物館與塔樓。","彩繪塔／城堡博物館週二至週日 09:00–15:30；目標 14:30–15:00 登塔，當日仍以現場公告為準。"],"city_zh":"布拉格 → 庫倫洛夫"},{"day":6,"date":"2027-01-06","weekday":"Wed","city":"Český Krumlov -> Salzburg","highlights":["三王節，商店多休息","午餐吃 CK 備糧","Winterfest MOYA 15:00"],"notes":["三王節商店多休息，午餐以前一天採買的備糧為主。","MOYA 演出 15:00–17:00；18:30 晚餐訂位仍待確認。"],"city_zh":"庫倫洛夫 → 薩爾斯堡"},{"day":7,"date":"2027-01-07","weekday":"Thu","city":"Salzburg","highlights":["米拉貝爾花園","霍恩薩爾斯堡要塞","莫札特出生地","Mönchsberg 夕陽露台"],"notes":["霍恩薩爾斯堡要塞纜車預計 1/11 起維修；1/7 是原計畫登頂日。","Augustiner Bräustübl 只收現金，請預留歐元。"],"city_zh":"薩爾斯堡"},{"day":8,"date":"2027-01-08","weekday":"Fri","city":"Hallstatt day trip","highlights":["08:11 火車+渡船進村","10:30-14:30 陽光窗湖畔教堂","鹽礦纜車/Skywalk 1/7-1/29 維修關閉","14:45 巴士經 Bad Ischl 回"],"notes":["去程：IC547 08:11 → Attnang-Puchheim 08:59；轉 REX70 09:09 → Hallstatt Bahnhof 10:24。","10:30 渡船進村，只有約 6 分鐘銜接；下車後直奔碼頭，不先停留拍照。渡船約 7 分鐘、現金約 €4／人。","鹽礦纜車與 Skywalk 1/7–1/29 維修不開放。回程依 544 → 542 → 150 方向規劃，實際班次、站牌與轉乘出發前複核。","若 16:00 仍在村內，應通知 19:00 晚餐餐廳可能延誤。"],"city_zh":"哈修塔特一日遊"},{"day":9,"date":"2027-01-09","weekday":"Sat","city":"Salzburg -> Innsbruck","highlights":["金頂屋","舊城凱旋門安娜柱","Inn 河橋+Waltherpark 日落"],"notes":["RJX 660 08:56 出發、10:43 抵達；抵達後以舊城步行動線為主。"],"city_zh":"薩爾斯堡 → 因斯布魯克"},{"day":10,"date":"2027-01-10","weekday":"Sun","city":"Innsbruck","highlights":["雪山日 Nordkette 三段纜車（天氣決策，可與 D11 互換）","Café Munding 熱巧克力"],"notes":["Nordkette 為天氣優先日；1/8 查看 48 小時預報、風況與纜車公告，再決定與 D11 是否互換。","Innsbruck Card 只在決定使用 Nordkette 等包含項目後購買。"],"city_zh":"因斯布魯克"},{"day":11,"date":"2027-01-11","weekday":"Mon","city":"Innsbruck","highlights":["Swarovski 水晶世界","Bergisel 跳台或安布拉斯宮","Gasthaus Anich 晚餐 17:30（未訂位規劃）"],"notes":["Swarovski 接駁目前列 10:20 去、13:35 回；出發當日再次核對。","下午依體力選 Bergisel 或 Ambras；Gasthaus Anich 17:30 尚未訂位。"],"city_zh":"因斯布魯克"},{"day":12,"date":"2027-01-12","weekday":"Tue","city":"Innsbruck -> Vienna -> Budapest","highlights":["RJX 765 08:17-12:32, 68 min transfer at Wien Hbf","RJX 63 13:40-16:29 to Budapest-Keleti","Metro M2 single 500 HUF (do not activate 24h pass)","SPAR groceries","Kacsa dinner 18:30 confirmed"],"notes":["RJX 765 08:17–12:32，轉乘 RJX 63 13:40–16:29；維也納中央車站轉乘約 68 分鐘。","抵達布達佩斯後使用單程票前往飯店，不要提前啟用 24 小時票。","晚餐 Kacsa 已確認；Rosenstein 取消回覆仍待追蹤。"],"city_zh":"因斯布魯克 → 維也納 → 布達佩斯"},{"day":13,"date":"2027-01-13","weekday":"Wed","city":"Budapest","highlights":["塞切尼溫泉 09:00-11:00+音樂之家屋頂","回飯店放濕裝備換乾衣","Aranybástya 午餐 13:30（12/30 09:00開訂）","漁人堡金色時刻+馬提亞斯教堂+布達城堡","16:15 離布達城區往 Dock 7，16:45前抵碼頭","Legenda 夜遊船 17:20","Paprika 19:00","Szimpla 廢墟酒吧 21:00"],"notes":["上午 09:00–11:00 泡溫泉，接音樂之家；屋頂戶外區受季節／天候／營運影響，若未開放就以室內展區為主。","回飯店放濕裝備、換乾衣後，13:30 Aranybástya 午餐。","下午安排漁人堡、馬提亞斯教堂與布達城堡；16:15 離開布達城區，目標 16:45 前抵 Dock 7。","Legenda 17:20–18:20，Paprika 19:00，Szimpla 21:00；若行程延誤，優先保住遊船與已確認晚餐。"],"city_zh":"布達佩斯"},{"day":14,"date":"2027-01-14","weekday":"Thu","city":"Budapest -> Vienna","highlights":["RJX 62 09:30-12:20","WienMobil digital 24h EUR10.10 activate 13:00","Café Demel pancake window","National Library Prunksaal","Back to hotel 16:15-17:00 change for opera","Pürstner 17:30 confirmed, leave for opera by 18:25"],"notes":["RJX 62 09:30–12:20；WienMobil 數位 24 小時票 13:00 啟用。","下午安排 Demel 與國家圖書館 Prunksaal，16:15–17:00 回飯店換裝。","Pürstner 17:30，最晚 18:25 離席前往 19:00 歌劇。聖史蒂芬大教堂為有空再去的選項。"],"city_zh":"布達佩斯 → 維也納"},{"day":15,"date":"2027-01-15","weekday":"Fri","city":"Vienna","highlights":["美泉宮 10:00, leave by 11:40 (garden/Gloriette skipped)","Vollpension 12:15 confirmed, pay by 13:30, Uber/Bolt to Belvedere","Upper Belvedere 14:00","Plachutta 18:30-20:30"],"notes":["美泉宮 10:00 入場，11:40 前離開；花園／Gloriette 不列入主線。","Vollpension 12:15 入座，目標 13:20 用完、最晚 13:30 離席，搭車前往 14:00 上美景宮。","Plachutta 18:30–20:30，保留蜜月最後一晚。"],"city_zh":"維也納"},{"day":16,"date":"2027-01-16","weekday":"Sat","city":"Vienna -> Taipei","highlights":["08:30 Uber/Bolt 直達 VIE","維也納機場依托運／手提行李分別辦理退稅海關驗證。"],"notes":["08:30 預計叫車前往 VIE；出發前一晚確認機場交通。","回程經西安、上海兩次轉機，預計 1/17 14:00 抵台。報到時確認三段登機證、行李直掛與轉機流程。","退稅依商品放置方式分流：托運商品報到前辦理海關驗證；手提商品安檢後依機場指示辦理。"],"city_zh":"維也納 → 台北"}],"tasks":[{"title":"確認 1/1 KRO Kitchen 元旦營業與訂位","detail":"若未獲回覆，使用 Krystal Bistro 備案。","due":"盡快","status":"待確認"},{"title":"確認 1/6 薩爾斯堡晚餐","detail":"Andreas Hofer 尚待回覆；若未回覆，改詢 St. Peter。","due":"2026-12-16","status":"待確認"},{"title":"預訂 1/13 Aranybástya 午餐","detail":"12/30 09:00 起開放訂位，目標 13:30 室內靠窗座位。","due":"2026-12-30","status":"待預訂"},{"title":"購買 1/8 Hallstatt 火車與巴士票","detail":"以 ÖBB／OÖVV 當日班次核對 IC547、REX70 及 544／542／150 的接續。","due":"出發前","status":"待辦"},{"title":"確認 Hallstatt 渡船 10:30 班次","detail":"2027 班表已列 10:30；出發前仍要看臨時公告並備現金。","due":"出發前","status":"待確認"},{"title":"追蹤旅平險文件審核完成","detail":"確認保險公司已完成審核，並離線保存正式保單／英文證明。","due":"2026-12-15","status":"待確認"},{"title":"追蹤 Rosenstein 取消確認","detail":"已提出取消，保留對方回覆作為紀錄。","due":"不設期限","status":"待回覆"},{"title":"存好 Legenda 電子憑證與發票","detail":"確認票券可離線開啟，發票收到後一起保存。","due":"出發前","status":"待辦"},{"title":"將 ÖBB 電子票離線備份","detail":"確認四段火車票可在手機離線顯示，另存 PDF 備份。","due":"出發前","status":"待辦"},{"title":"決定 D10／D11 天氣交換與 Innsbruck Card","detail":"查看 Nordkette 能見度、風況及纜車公告；依首個卡片景點啟用日期安排 48 小時效期。","due":"2027-01-08","status":"待決定"},{"title":"購買 Széchenyi 溫泉線上票","detail":"核對 1/13 上午場時段，泳衣、拖鞋與毛巾自備。","due":"出發前","status":"待購票"},{"title":"複查 EES／ETIAS 入境規定","detail":"EES 已全面運作；ETIAS 目前尚未開始收件，出發前再看歐盟官方公告。","due":"出發前","status":"待確認"},{"title":"確認 Gasthaus Anich 1/11 晚餐","detail":"目前是用餐規劃，尚無訂位確認。","due":"出發前","status":"待預訂"},{"title":"向航空公司確認回程兩次轉機流程","detail":"維也納報到時確認三段登機證、行李是否直掛台北，以及西安／上海轉機是否需提領行李或重新安檢。","due":"出發前","status":"待確認"}],"map_routes":[{"day":1,"day_label":"D01","title":"布拉格舊城與查理大橋","stops":["Mincovna Prague","Prague Old Town Hall","Charles Bridge Prague","KRO Kitchen Karlín"],"mode":"walking","note":"KRO Kitchen 尚待營業確認；只連結公開景點與餐廳，不含住宿起點。"},{"day":2,"day_label":"D02","title":"布拉格城堡與小城區","stops":["Prague Castle","St Vitus Cathedral Prague","Kuchyň Prague","Lennon Wall Prague","Výtopna Railway Restaurant Prague"],"mode":"walking","note":"城堡內參觀順序依官方冬季開放時間調整。"},{"day":3,"day_label":"D03","title":"猶太區、DOX 與 Letná","stops":["Spanish Synagogue Prague","DOX Centre for Contemporary Art Prague","Letna Park Prague","U Medvidku Prague"],"mode":"transit","note":"DOX 至 Letná 建議搭乘市區交通，黃昏拍攝依日落時間調整。"},{"day":4,"day_label":"D04","title":"布拉格文化路線與高堡","stops":["Kus Koláče Prague","National Museum Prague","Cafe Imperial Prague","Prague Idiom Book Tower","Franz Kafka Rotating Head Prague","Vysehrad Prague","U Kroka Prague","Terasa U Prince Prague"],"mode":"transit","note":"Terasa U Prince 作晚間景觀飲料／甜點站。"},{"day":5,"day_label":"D05","title":"庫倫洛夫城堡與河灣","stops":["Cesky Krumlov Spicak bus station","State Castle and Chateau Cesky Krumlov tower","Cloak Bridge Cesky Krumlov","Seminarni zahrada Cesky Krumlov","Krčma Šatlava"],"mode":"walking","note":"地圖只列公開景點，不包含住宿地址。"},{"day":6,"day_label":"D06","title":"薩爾斯堡 MOYA 演出日","stops":["Salzburg Hauptbahnhof","Salzburg Volksgarten","Winterfest Salzburg MOYA tent","Salzburg Old Town"],"mode":"transit","note":"跨城接駁抵達後依現場入住與寄物安排前往演出場地。"},{"day":7,"day_label":"D07","title":"薩爾斯堡要塞與舊城","stops":["Mirabell Gardens Salzburg","Hohensalzburg Fortress","Mozart Geburtshaus Salzburg","Mönchsberg Salzburg","Augustiner Bräustübl Mülln"],"mode":"walking","note":"要塞纜車維修日期前往；出發前再確認營運。"},{"day":8,"day_label":"D08","title":"哈修塔特湖村、渡船與巴士","stops":["Hallstatt Bahnhof","Hallstatt Markt ferry","Evangelical Church Hallstatt","Hallstatt Marktplatz","Hallstatt Lahn","Gosaumühle","Bad Ischl Busbahnhof"],"mode":"transit","note":"去程需銜接 10:30 渡船；回程公車線號、方向與站牌以 OÖVV 當日資料為準。"},{"day":9,"day_label":"D09","title":"因斯布魯克舊城步行","stops":["Innsbruck Hauptbahnhof","Golden Roof Innsbruck","Annasäule Innsbruck","Triumphal Arch Innsbruck","Innbrücke Innsbruck","Waltherpark Innsbruck","weitsicht Innsbruck"],"mode":"walking","note":"不顯示飯店住宿點，只保留對外營業的餐廳與公共地標。"},{"day":10,"day_label":"D10","title":"Nordkette 雪山纜車","stops":["Congress Innsbruck Nordkette station","Hungerburgbahn station","Seegrube Innsbruck","Hafelekar Innsbruck","Café Munding Innsbruck","Stiftskeller Innsbruck"],"mode":"transit","note":"山區纜車依風況及能見度可能停駛，請看即時公告。"},{"day":11,"day_label":"D11","title":"Swarovski 水晶世界與因斯布魯克","stops":["Innsbruck Hauptbahnhof","Swarovski Kristallwelten Wattens","Bergisel Ski Jump Innsbruck","Gasthaus Anich Innsbruck"],"mode":"transit","note":"接駁班次目前規劃 10:20 去、13:35 回；當日再次核對。"},{"day":12,"day_label":"D12","title":"因斯布魯克經維也納轉往布達佩斯","stops":["Innsbruck Hauptbahnhof","Wien Hauptbahnhof","Budapest Keleti pályaudvar","Batthyány tér Budapest","Kacsa Restaurant Budapest"],"mode":"transit","note":"只顯示公共車站與餐廳，不顯示住宿位置或訂位識別資訊。"},{"day":13,"day_label":"D13","title":"布達佩斯溫泉、城堡與多瑙河夜遊","stops":["Széchenyi Thermal Bath Budapest","House of Music Hungary","Aranybástya Budapest","Fisherman's Bastion Budapest","Matthias Church Budapest","Buda Castle Budapest","Chain Bridge Budapest","Legenda Dock 7 Budapest","Paprika Kitchen & Bar Budapest","Szimpla Kert Budapest"],"mode":"transit","note":"16:15 離開布達城區，目標 16:45 前抵 Dock 7；時間不足時優先保住遊船與已確認晚餐。"},{"day":14,"day_label":"D14","title":"維也納國家圖書館與歌劇","stops":["Café Demel Vienna","Austrian National Library State Hall","St Stephen's Cathedral Vienna","Pürstner Vienna","Vienna State Opera"],"mode":"walking","note":"17:30 晚餐後最晚 18:25 離席，前往 19:00 歌劇。"},{"day":15,"day_label":"D15","title":"維也納美泉宮、上美景宮與最終晚餐","stops":["Schönbrunn Palace Vienna","Vollpension Schleifmühlgasse 16 Vienna","Upper Belvedere Vienna","Plachutta Wollzeile Vienna"],"mode":"transit","note":"Vollpension 最晚 13:30 離席，搭車前往 14:00 上美景宮。"},{"day":16,"day_label":"D16","title":"維也納機場與退稅回程","stops":["Vienna International Airport VIE"],"mode":"transit","note":"托運商品於報到前辦理海關驗證；手提商品依機場指示於安檢後辦理。"}]}</script>
-<script>
-'use strict';
-const D=JSON.parse(document.getElementById('public-data').textContent);
-const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
-const money=n=>new Intl.NumberFormat('zh-TW').format(Math.round(Number(n)||0));
-const dateText=s=>{const d=new Date(s+'T12:00:00');return `${d.getMonth()+1}/${d.getDate()}`};
-const cityLabel=s=>({'Prague':'布拉格','Český Krumlov':'庫倫洛夫','Salzburg':'薩爾斯堡','Hallstatt day trip':'哈修塔特一日遊','Innsbruck':'因斯布魯克','Budapest':'布達佩斯','Vienna':'維也納'}[s]||s||'');
-const statusLabel=s=>({'booked':'已預訂','confirmed':'已確認','pending':'待確認','planned':'待辦／規劃','no_reservation_needed':'免預約／現場候位','cancelled':'已取消（待回覆）'}[s]||s||'');
-const statusClass=s=>s==='confirmed'||s==='booked'?'':s==='cancelled'?'cancel':'pending';
-const mapForDay=n=>D.map_routes.find(m=>m.day===n);
-function mapUrl(m){const s=m.stops||[];if(s.length===1)return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s[0])}`;const params=new URLSearchParams({api:1,origin:s[0],destination:s[s.length-1],travelmode:m.mode||'walking'});if(s.length>2)params.set('waypoints',s.slice(1,-1).join('|'));return `https://www.google.com/maps/dir/?${params.toString()}`;}
-function shell(){
-  const route=D.trip.route.map((name,i)=>`<span class="route-chip">${name}<small>${['D01–04','D05','D06–08','D08','D09–11','D12–13','D14–16'][i]||''}</small></span>`).join('');
-  $('#app').innerHTML=`
-  <header class="hero"><div class="wrap"><div class="kicker">WINTER HONEYMOON · CENTRAL EUROPE · 2027</div><h1>中歐冬日蜜月<br>16 天完整旅行手冊</h1><p>2027.01.01 — 2027.01.16｜布拉格、庫倫洛夫、薩爾斯堡、哈修塔特、因斯布魯克、布達佩斯與維也納。</p><p>逐日動線、交通轉乘、餐廳預約、冬季營運提醒與 Vlog 拍攝重點，集中在一個手機也好操作的頁面。</p><div class="hero-bottom"><span class="chip">16 天・15 夜</span><span class="chip">兩人旅程</span><span class="chip">資料基準 ${dateText(D.meta.verified_at)}</span><span class="chip">冬季交通與景點備案</span></div><div class="privacy-note">公開版已省略個人姓名、聯絡方式、訂位代號、票券識別碼、保險識別資料與住宿訂單資訊。</div></div></header>
-  <nav class="nav"><div class="wrap navin"><button class="active" data-page="home">總覽</button><button data-page="days">每日行程</button><button data-page="maps">每日地圖</button><button data-page="transport">交通轉乘</button><button data-page="bookings">餐廳與門票</button><button data-page="stays">住宿與航班</button><button data-page="check">出發清單</button></div></nav>
-  <main class="wrap">
-   <section class="page active" id="page-home">
-    <div class="section-head"><div><h2>旅程總覽</h2><p>以 v${D.meta.version} 行程資料整理；已預訂項目不公開識別碼。</p></div><span class="tag">16 天・15 夜</span></div>
-    <div class="stats"><div class="stat"><b>16 天</b><span>歐洲行程 1/1–1/16</span></div><div class="stat"><b>15 夜</b><span>六個住宿區段</span></div><div class="stat"><b>7 個城市節點</b><span>含哈修塔特一日遊</span></div><div class="stat"><b>NT$${money(D.trip.remaining)}</b><span>預算預留額度</span></div></div>
-    <div class="card"><h3>旅行路線</h3><div class="route-chips">${route}</div></div>
-    <div class="card"><div class="section-head"><div><h3>雙人總預算</h3><p>估算已包含旅平險；實際支出仍會受匯率與現場消費影響。</p></div><span class="tag">預算內</span></div><div class="budget"><div><div class="budget-amount">NT$${money(D.trip.estimated)}</div><div class="subtle">預估總額／目標 NT$${money(D.trip.budget)}</div><div class="budget-bar"><span></span></div><div class="subtle">約使用 ${((D.trip.estimated/D.trip.budget)*100).toFixed(1)}% 預算</div></div><div class="budget-side"><b>NT$${money(D.trip.remaining)}</b><div class="subtle">預留緩衝</div></div></div><p class="subtle">匯率估算基準：€1 ≈ NT$${D.trip.rates.EUR_TWD}、1 CZK ≈ NT$${D.trip.rates.CZK_TWD}、1,000 HUF ≈ NT$${D.trip.rates.HUF1000_TWD}。不含選擇性加購項目與個人購物。</p></div>
-    <div class="grid two"><div class="card"><h3>去程航班</h3>${flightCard(D.flights[0])}</div><div class="card"><h3>回程航班</h3>${flightCard(D.flights[1])}<div class="callout warn">回程經西安與上海兩次轉機。於維也納報到時，確認三段登機證、行李直掛目的地，以及轉機是否需要提領行李或重新安檢。</div></div></div>
-    <div class="card"><h3>最需要記住的現場提醒</h3><div class="grid two">
-      <div class="callout warn"><b>1/8 哈修塔特：</b>火車 10:24 抵達，渡船 10:30 開航，只有約 6 分鐘銜接；下車後直奔碼頭。鹽礦纜車與 Skywalk 維修期間不開放。</div>
-      <div class="callout warn"><b>1/13 布達佩斯：</b>溫泉後回飯店放濕裝備；13:30 午餐；16:15 離開布達城區，目標 16:45 前抵 Dock 7。</div>
-      <div class="callout"><b>1/14 維也納：</b>Pürstner 17:30 晚餐，建議 18:25 前離席，趕 19:00 歌劇。</div>
-      <div class="callout"><b>1/15 維也納：</b>美泉宮 11:40 前離開，Vollpension 最晚 13:30 離席，搭車趕 14:00 上美景宮。</div>
-    </div></div>
-    <div class="card"><h3>16 天公開景點動線</h3><div class="route-chips"><span class="route-chip">D01–04<small>布拉格</small></span><span class="route-chip">D05<small>庫倫洛夫</small></span><span class="route-chip">D06–08<small>薩爾斯堡／哈修塔特</small></span><span class="route-chip">D09–11<small>因斯布魯克</small></span><span class="route-chip">D12–13<small>布達佩斯</small></span><span class="route-chip">D14–16<small>維也納</small></span></div><p class="map-note">地圖只列公開景點，不包含住宿位置。</p><button class="btn" onclick="showPage('maps')">開啟每日 Google Maps 動線 →</button></div>
-   </section>
-   <section class="page" id="page-days"><div class="section-head"><div><h2>每日行程</h2><p>已預訂時間優先；其他景點依當日天候、營運及體力彈性調整。</p></div><div class="toolbar"><button class="btn" id="prevday">← 前一天</button><button class="btn" id="nextday">下一天 →</button></div></div><div class="day-toolbar"><input class="search" id="day-search" placeholder="搜尋城市、景點、餐廳或交通…"><span class="subtle">選擇 D01–D16</span></div><div class="day-picker" id="day-picker"></div><div id="day-detail"></div></section>
-   <section class="page" id="page-maps"><div class="section-head"><div><h2>每日公開景點地圖</h2><p>每一天提供不含住宿位置的公開景點動線，可直接開啟 Google Maps 查路線。</p></div><span class="tag">16 天</span></div><div class="callout">基於隱私考量，新版不重用舊地圖圖檔（舊圖曾標示住宿名稱與住宿位置）。以下只使用公開地標、景點、車站與餐廳建立地圖搜尋連結；實際路線與交通方式請以當日導航及營運公告為準。</div><div class="map-grid" id="map-grid"></div></section>
-   <section class="page" id="page-transport"><div class="section-head"><div><h2>交通與轉乘</h2><p>城市交通票、跨城火車與接駁；座位與票券識別資料不公開。</p></div></div><div class="card"><h3>城市交通票與操作方式</h3><div class="table-wrap"><table class="table"><thead><tr><th>城市</th><th>票券／預算</th><th>操作提醒</th></tr></thead><tbody>
-    <tr><td><b>布拉格</b></td><td>PID App 24 小時 140 CZK／人；72 小時 340 CZK／人</td><td>24 小時票含一件大型行李；72 小時票 1/2 09:45 後啟用。1/5 前往巴士站前核對 App 到期時間，若已到期，另買 30 分鐘票。</td></tr>
-    <tr><td><b>薩爾斯堡州</b></td><td>Guest Mobility Ticket</td><td>住宿可領取；僅適用薩爾斯堡州內，跨州去哈修塔特須另購車票。</td></tr>
-    <tr><td><b>因斯布魯克</b></td><td>Innsbruck Card 48h €79／人</td><td>決定搭 Nordkette 才購買；天氣允許時安排雪山，依首個景點開始計算 48 小時。</td></tr>
-    <tr><td><b>布達佩斯</b></td><td>單程約 500 HUF／人；24 小時券 2,750 HUF／人</td><td>1/12 使用單程票；1/13 08:45 後啟用 24 小時券，檢查時需備妥本人證件。</td></tr>
-    <tr><td><b>維也納</b></td><td>數位 24 小時 €10.10／人；數位單程 €3.10／人</td><td>1/14 13:00 啟用 24 小時券，1/15 13:00 後依搭乘次數購買單程票或第二張 24 小時券。</td></tr>
-   </tbody></table></div></div>
-   <div class="card"><h3>跨城交通與預訂狀態</h3><div class="table-wrap"><table class="table"><thead><tr><th>日期</th><th>交通</th><th>時間／路線</th><th>狀態</th><th>提醒</th></tr></thead><tbody id="transport-table"></tbody></table></div></div>
-   <div class="card"><h3>回程機場與轉機</h3><p class="subtle">1/16 08:30 預計從維也納市區叫車前往機場，12:25 起飛。前一晚重新檢查機場交通與道路狀況。</p><p>回程航段：維也納 → 西安（隔日清晨抵達）→ 上海 → 台北。兩段轉機時間分別約 2 小時 10 分與 1 小時 50 分；報到時當場確認行李直掛及轉機程序。</p></div>
-   </section>
-   <section class="page" id="page-bookings"><div class="section-head"><div><h2>餐廳、門票與體驗</h2><p>顯示店名、日期及預約狀態；不展示訂位編號、聯絡方式或票券 QR Code。</p></div></div><div class="card"><h3>餐廳安排</h3><div class="grid three" id="restaurant-grid"></div></div><div class="card"><h3>景點門票與體驗</h3><div class="grid two" id="ticket-grid"></div></div></section>
-   <section class="page" id="page-stays"><div class="section-head"><div><h2>住宿與航班</h2><p>公開版只顯示入住城市與日期，不公開實際飯店名稱或訂單資訊。</p></div></div><div class="card"><h3>住宿區段（15 夜）</h3><div class="grid two" id="hotel-grid"></div></div><div class="card"><h3>航班摘要</h3><div class="grid two" id="flight-grid"></div></div></section>
-   <section class="page" id="page-check"><div class="section-head"><div><h2>出發前清單</h2><p>勾選狀態會保存在目前瀏覽器，不會上傳或同步至網站伺服器。</p></div><button class="btn" id="reset-checks">重設勾選</button></div><div class="card"><div class="stats"><div class="stat"><b id="task-count">0</b><span>待處理事項</span></div><div class="stat"><b id="task-done">0</b><span>已完成</span></div><div class="stat"><b id="task-left">0</b><span>尚未完成</span></div><div class="stat"><b>Local</b><span>僅存在本機瀏覽器</span></div></div><div class="checklist" id="task-list"></div></div><div class="card"><h3>官方查核入口</h3><div class="source-links"><a href="https://www.oebb.at/en/" target="_blank" rel="noopener">ÖBB 火車</a><a href="https://fahrplan.oebb.at/webapp/?language=en" target="_blank" rel="noopener">ÖBB 時刻表</a><a href="https://www.pidlitacka.cz/en" target="_blank" rel="noopener">布拉格 PID Lítačka</a><a href="https://bkk.hu/en/" target="_blank" rel="noopener">布達佩斯 BKK</a><a href="https://www.wienerlinien.at/web/wl-en" target="_blank" rel="noopener">維也納 Wiener Linien</a><a href="https://travel-europe.europa.eu/en/etias/faq" target="_blank" rel="noopener">歐盟 ETIAS 官方 FAQ</a><a href="https://hallstattschifffahrt.at/" target="_blank" rel="noopener">Hallstatt 渡船</a><a href="https://www.swarovski.com/en-AA/s-wattens/" target="_blank" rel="noopener">Swarovski 水晶世界</a></div></div></section>
-   <footer class="footer">2027 中歐冬日蜜月｜資料基準 ${D.meta.verified_at}｜網站公開版已移除個人聯絡、訂位識別及付款識別資料。</footer>
-  </main>`;
-}
-function flightCard(f){if(!f)return '';let dep=f.departure?.replace('T',' ')||'',arr=f.arrival?.replace('T',' ')||'';return `<div class="flight-card"><div class="flight-top"><span class="flight-code">${esc(f.direction)}｜行程摘要</span><span class="tag">已安排</span></div><div class="flight-route"><div class="flight-place"><b>${esc(f.from)}</b><small>${esc(dep)}</small></div><div class="flight-line">✈</div><div class="flight-place right"><b>${esc(f.to)}</b><small>${esc(arr)}</small></div></div><p class="subtle">${esc(f.public_note||'班機與訂位細節請查看個人憑證。')}</p></div>`}
-function esc(x){return String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
-function showPage(name){$$('.page').forEach(p=>p.classList.toggle('active',p.id===`page-${name}`));$$('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===name));window.scrollTo({top:0,behavior:'smooth'});}
-function renderHomeMaps(){const el=$('#home-overview');if(el)el.innerHTML='';}
-function renderMaps(){
- $('#map-grid').innerHTML=D.map_routes.map(m=>`<article class="list-card map-route-card"><div class="list-top"><div><div class="list-meta">${m.day_label} · ${esc(D.days[m.day-1]?.city_zh||'')}</div><h3>${esc(m.title)}</h3></div><span class="tag info">${m.mode==='walking'?'步行／市區':m.mode==='transit'?'含大眾交通':'地圖搜尋'}</span></div><div class="route-stoplist">${m.stops.map((stop,i)=>`<span class="route-stop">${i+1}. ${esc(stop)}</span>`).join('<span class="route-arrow">→</span>')}</div><p class="list-note">${esc(m.note)}</p><div class="map-actions"><a class="btn dark" href="${mapUrl(m)}" target="_blank" rel="noopener">在 Google Maps 開啟動線 ↗</a></div></article>`).join('');
-}
-let activeDay=1;
-function renderDayPicker(){ $('#day-picker').innerHTML=D.days.map(x=>`<button class="day-pick ${x.day===activeDay?'active':''}" data-day="${x.day}"><b>D${String(x.day).padStart(2,'0')}</b><small>${dateText(x.date)}</small></button>`).join(''); }
-function eventTime(s){const m=String(s).match(/^(\d{1,2}:\d{2})/);return m?m[1]:'行程';}
-function renderDay(n){activeDay=n;renderDayPicker();const day=D.days.find(x=>x.day===n);if(!day)return;const m=mapForDay(n);const hotel=D.hotels.find(h=>h.check_in<=day.date&&h.check_out>day.date);const restaurants=D.restaurants.filter(r=>r.date===day.date && r.status!=='cancelled');const tickets=D.tickets.filter(t=>t.date===day.date);
- const timeItems=day.highlights.map(h=>`<div class="event"><div class="event-time">${esc(eventTime(h))}</div><div class="event-text">${esc(h)}</div></div>`).join('');
- const notes=day.notes.map(x=>`<li>${esc(x)}</li>`).join('');
- const resHtml=restaurants.length?restaurants.map(r=>`<div class="list-card"><div class="list-top"><div><span class="list-meta">${dateText(r.date)} ${esc(r.time||'')}</span><h3>${esc(r.name)}</h3></div><span class="tag ${statusClass(r.status)} status">${statusLabel(r.status)}</span></div>${r.public_note?`<p class="list-note">${esc(r.public_note)}</p>`:''}</div>`).join(''):'<p class="subtle">本日沒有登錄餐廳預約。</p>';
- const tickHtml=tickets.length?tickets.map(t=>`<div class="list-card"><div class="list-top"><div><span class="list-meta">${dateText(t.date)} ${esc(t.time||'')}</span><h3>${esc(t.name)}</h3></div><span class="tag ${statusClass(t.status)}">${statusLabel(t.status)}</span></div>${t.public_note?`<p class="list-note">${esc(t.public_note)}</p>`:''}</div>`).join(''):'<p class="subtle">本日沒有已登錄的景點門票。</p>';
- $('#day-detail').innerHTML=`<div class="day-summary"><div class="eyebrow">DAY ${String(n).padStart(2,'0')} · ${esc(day.weekday)}</div><h3>${esc(day.city_zh)}</h3><p>${dateText(day.date)}｜${hotel?`當晚住宿已安排 · ${hotel.nights} 夜區段`:'返程日／不住宿'}</p></div><div class="day-layout"><div><div class="timeline">${timeItems}</div><div class="card"><h3>當日餐廳</h3><div class="grid two">${resHtml}</div></div><div class="card"><h3>當日景點票券</h3><div class="grid two">${tickHtml}</div></div></div><aside><div class="side-card"><h4>🧭 行程提醒</h4><ul>${notes}</ul></div>${m?`<div class="side-card"><h4>🗺️ 公開景點動線</h4><p>${m.stops.map((stop,i)=>`${i+1}. ${esc(stop)}`).join("<br>")}</p><p><a class="btn dark" href="${mapUrl(m)}" target="_blank" rel="noopener">在 Google Maps 開啟 →</a></p><p class="subtle">不含住宿起點或私人地址。</p></div>`:''}<div class="side-card"><h4>當日交通</h4>${D.transport.filter(t=>t.date===day.date).map(t=>`<p><b>${esc(t.operator||t.train_no||t.type||'交通')}</b><br>${esc(t.route||`${t.from||''} → ${t.to||''}`)}</p>`).join('')||'<p>依市區步行與當日交通安排。</p>'}</div></aside></div>`;
-}
-function renderTransport(){ $('#transport-table').innerHTML=D.transport.map(t=>{let route=t.route||`${t.from||''} → ${t.to||''}`;let detail=[t.departure?`出發 ${t.departure.slice(11,16)}`:'',t.arrival?`抵達 ${t.arrival.slice(11,16)}`:'',t.train_no||'',t.operator||''].filter(Boolean).join(' · ');let cost=t.price_eur_2pax?`€${Number(t.price_eur_2pax).toFixed(2)}／2人`:t.price_twd_2pax?`NT$${money(t.price_twd_2pax)}／2人`:'';return `<tr><td>${dateText(t.date)}</td><td><b>${esc(detail||t.type||'交通')}</b></td><td>${esc(route)}</td><td><span class="tag ${statusClass(t.status)}">${statusLabel(t.status)}</span></td><td>${esc([t.public_note,cost].filter(Boolean).join('｜'))}</td></tr>`}).join(''); }
-function renderBookings(){
- $('#restaurant-grid').innerHTML=D.restaurants.map(r=>`<article class="list-card"><div class="list-top"><div><div class="list-meta">${dateText(r.date)} · ${esc(r.city_zh)} · ${esc(r.time||'')}</div><h3>${esc(r.name)}</h3></div><span class="tag ${statusClass(r.status)} status">${statusLabel(r.status)}</span></div>${r.public_note?`<p class="list-note">${esc(r.public_note)}</p>`:''}</article>`).join('');
- $('#ticket-grid').innerHTML=D.tickets.map(t=>`<article class="list-card"><div class="list-top"><div><div class="list-meta">${dateText(t.date)} · ${esc(t.time||'')}</div><h3>${esc(t.name)}</h3></div><span class="tag ${statusClass(t.status)}">${statusLabel(t.status)}</span></div><p class="list-note">${esc(t.place||'')} ${t.price_eur_2pax?`｜€${Number(t.price_eur_2pax).toFixed(2)}／2人`:''}</p>${t.public_note?`<p class="list-note">${esc(t.public_note)}</p>`:''}</article>`).join('');
-}
-function renderStays(){
- $('#hotel-grid').innerHTML=D.hotels.map(h=>`<div class="hotel-row"><div class="hotel-icon">🏨</div><div class="hotel-info"><b>${esc(h.city_zh)}｜住宿已安排</b><small>${dateText(h.check_in)} 入住 → ${dateText(h.check_out)} 退房 · ${h.nights} 夜</small></div><span class="tag">已安排</span></div>`).join('');
- $('#flight-grid').innerHTML=D.flights.map(f=>flightCard(f)).join('');
-}
-const STORAGE='central-europe-2027-public-checks-v1';
-function loadChecks(){try{return JSON.parse(localStorage.getItem(STORAGE)||'{}')}catch(e){return {}}}
-function renderTasks(){let saved=loadChecks();$('#task-list').innerHTML=D.tasks.map((t,i)=>`<label class="check-row ${saved[i]?'done':''}"><input type="checkbox" data-task="${i}" ${saved[i]?'checked':''}><span class="check-copy"><b>${esc(t.title)} <span class="tag ${t.status==='待確認'||t.status==='待預訂'||t.status==='待購票'?'pending':''}">${esc(t.status)}</span></b><p>${esc(t.detail)}</p></span><span class="deadline">${esc(t.due)}</span></label>`).join('');updateTaskStats();}
-function updateTaskStats(){let s=loadChecks(),done=Object.values(s).filter(Boolean).length;$('#task-count').textContent=D.tasks.length;$('#task-done').textContent=done;$('#task-left').textContent=D.tasks.length-done;}
-function wire(){
- $$('.nav button').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
- $('#day-picker').addEventListener('click',e=>{const b=e.target.closest('[data-day]');if(b)renderDay(Number(b.dataset.day));});
- $('#prevday').addEventListener('click',()=>renderDay(Math.max(1,activeDay-1)));$('#nextday').addEventListener('click',()=>renderDay(Math.min(16,activeDay+1)));
- $('#day-search').addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase();if(!q){renderDay(activeDay);return;}const found=D.days.find(x=>(x.city_zh+x.highlights.join(' ')+x.notes.join(' ')).toLowerCase().includes(q));if(found)renderDay(found.day);});
- $('#task-list').addEventListener('change',e=>{if(e.target.matches('[data-task]')){let s=loadChecks();s[e.target.dataset.task]=e.target.checked;localStorage.setItem(STORAGE,JSON.stringify(s));e.target.closest('.check-row').classList.toggle('done',e.target.checked);updateTaskStats();}});
- $('#reset-checks').addEventListener('click',()=>{localStorage.removeItem(STORAGE);renderTasks();});
-}
-shell();renderHomeMaps();renderMaps();renderDayPicker();renderDay(1);renderTransport();renderBookings();renderStays();renderTasks();wire();
-</script>
-</body></html>
+底本：Gemini「行程檢核與優化」對話的 16 天完整文字版（Vlog 強化・全餐廳實價預算）。
+規則：每天 9–10 點出發，不拍日出。花費數字保留 Gemini 原版，人均含 1 杯飲料與約 10–15% 服務費／小費。
+匯率基準：€1 ≈ NT$35.8、1 CZK ≈ NT$1.47、1,000 HUF ≈ NT$92。
+資料來源註記：Day 10 已依 Gemini 版＋Manus 版逐字比對寫入。Day 11–16 已於 2026-12-03 01:18–01:23 以瀏覽器核對 Gemini 版全文並修正（Day 11–13 以最新 Vlog 強化版為準，較早定稿版價格較低處已註明；Day 14–16 午餐、晚餐、歌劇、回程交通皆以 Gemini 版為準）。標 ⚠️ 之處出發前再核對，勿當已確認事實。
+
+---
+
+## Day 1｜1/1（五）布拉格抵達日・查理大橋藍調
+
+- **07:25**｜華航抵布拉格，領行李。機場到飯店：59 號無軌電車 → 地鐵 A 線 → 地鐵 B 線到 Křižíkova，走路到 Hotel Royal Prague（Karlín）。
+- **電車票**｜兩種買法都行：Lítačka App 提前買 24h 票（140 CZK／人，啟用後等 2 分鐘生效），或現場買。24h 票當天在 59 號車前啟用。
+- **09:30–11:45**｜飯店寄放行李，Karlín 吃早午餐暖身：主選 Supernova Bakehouse Karlín 或 Eska Karlín（人均 280–380 CZK／NT$410–560）。
+  - ⚠️ 待確認：飯店 09:30 能否寄行李、幾點能入住；兩間早午餐元旦開不開（備案：飯店早餐）。
+- **12:30–14:00**｜老城區午餐（元旦必訂位）：主選 Lokál Dlouhááá（道地捷克菜＋生啤，人均 450–550 CZK／NT$660–810）；備案 Restaurace Mincovna（500–700 CZK）、Červený jelen 紅鹿（550–800 CZK）、Kolkovna Celnice（450–650 CZK）、Café Louvre（350–500 CZK）。
+- **14:00–16:30**｜舊城廣場（看 14:00 天文鐘整點表演，隨後上市政廳塔樓俯瞰老城，約 30–45 分鐘；提恩教堂）→ 查理大橋 → Kampa 河岸小徑，卡 16:15 日落藍調。
+  - 💱 順路換匯：Exchange，Kaprova 14 號，舊城廣場旁，免手續費、匯率約比中間價差 1%、營業到 20:00。別在機場換、別帶台幣，帶歐元現金換小額吃飯錢即可。
+- **16:45–17:30**｜首站超市採買：元旦大超市依法公休，搭電車至豁免營業的中央車站 Billa（或順路 Žabka）買齊飲水、水果、隔日早餐與日用品（雙人約 450 CZK／NT$660）。
+- **17:45–18:15**｜回飯店放東西、休息（紅眼航班落地第一天，留休息空檔）。
+- **18:30**｜晚餐：主選 KRO Kitchen Karlín（飯店旁網紅北歐風烤雞餐酒館，人均 500–650 CZK／NT$735–955）；備案 Lokál Hamburk（450–550 CZK）、Krystal Bistro（650–850 CZK）。
+  - ⚠️ 待確認：KRO Kitchen 元旦營業＋訂位（備案同樣要確認元旦營業）。
+- 💰 **D01 雙人預估：交通 NT$412＋餐飲與超市採買 NT$4,688＝約 NT$5,100。**
+
+### Day 1 修改對照（相對 Gemini 版）
+1. 補上機場到飯店轉車路線（59 號→地鐵 A→地鐵 B 到 Křižíkova）與電車票兩種買法。
+2. 飯店寄行李／入住時間、早午餐與晚餐元旦營業列為待確認。
+3. 換匯點 Exchange Kaprova 14 補進 14:00–16:30 舊城廣場段。
+4. 晚餐 18:00 改 18:30，超市買完不再趕。
+5. 增加 17:45–18:15 回飯店休息空檔。
+6. 舊城廣場補上天文鐘整點表演、提恩教堂。
+7. 市政廳塔樓補進 14:00 段（看完天文鐘表演上塔，布魯克 00:37 確認）。
+
+---
+
+## Day 2｜1/2（六）城堡山＋2026 新開幕甜點・火車送餐／高空夜景
+
+- **10:00**｜飯店出發：地鐵 B 線 Křižíkova → Můstek 轉 A 線 → Malostranská，轉 22 號電車上 Pražský hrad（約 25–30 分鐘）。啟用 PID 72h 票（340 CZK／人，用到 1/5 10:00）。
+- **10:30–12:30**｜布拉格城堡主套票（450 CZK／人）：聖維特大教堂（進去看）→ 黃金巷（冬季館點 16:00 閉館），12:00 到中庭看衛兵交接。
+- **12:30–13:45**｜午餐：主選 Kuchyň（城堡廣場旁，必訂室內窗邊，人均 550–750 CZK／NT$810–1,100）；備案 St. Martin（小城區高評價捷克菜，人均 450–600 CZK／NT$660–880）。
+- **13:45–14:20**｜Vlog 甜點打卡：Myšák 城堡新店（2026 新開，城堡廣場旁 Schwarzenberg 宮，捷克傳統蛋白霜蛋糕＋咖啡，人均 250–320 CZK／NT$370–470）。
+  - ⚠️ 待確認：新開幕店，出發前確認營業時間。
+- **14:20–15:30**｜Nový Svět 新世界小巷 → Strahov 修道院露台（順光拍紅屋頂全景）。
+- **15:30–17:30**｜下坡拍 Malá Strana 小城區電車街景（1 月 16:15 天黑，街景趁天亮拍，之後轉夜景），順路去藍儂牆（Lennon Wall，免費，5–10 分鐘，布拉格必拍）。
+- **18:30**｜晚餐（Vlog 畫面系，必訂位）：主選 Výtopna Railway Restaurant（模型小火車沿軌道送啤酒與餐點到桌邊，人均 600–750 CZK／NT$880–1,100）；備案（奢華網美升級）420 Restaurant（老城米其林推薦，950–1,300 CZK／NT$1,400–1,910）或 Fly Vista（360° 玻璃高空夜景，1,300–1,800 CZK／NT$1,910–2,650）；備案（網美素食）：Lehká Hlava（Boršov 280/2，天花板星空壁畫的素食／純素餐廳，人均待查）。從小城區搭電車／地鐵過去約 15–20 分鐘。
+- **晚上自由**｜黑光劇想看可排（劇場內不能拍，vlog 只能拍進場前跟散場後）。
+- 💰 **D02 雙人預估：交通 NT$1,000＋門票 NT$1,323＋餐飲與甜點 NT$4,677＝約 NT$7,000（升級 420／Fly Vista 約 NT$8,200–9,500）。**
+
+### Day 2 修改對照（相對 Gemini 版）
+1. 補上早上交通：地鐵 B→Můstek 轉 A→Malostranská，轉 22 號電車（約 25–30 分鐘）。
+2. 聖維特進去看、12:00 衛兵交接標明在中庭。
+3. Myšák 標註出發前確認營業時間。
+4. 下坡段標註 16:15 天黑，街景趁天亮拍。
+5. 晚餐補上從小城區過去的交通（約 15–20 分鐘）。
+6. 晚餐維持 Gemini 的 Výtopna（Kantýna 留在 Day 3，照布魯克定的方向）。
+7. 市政廳塔樓：已補進 Day 1（看完 14:00 天文鐘表演再上塔），布魯克 00:37 確認。
+8. 晚上黑光劇列為自由選項（劇場內不能拍）。
+9. 下坡段新增藍儂牆（小城區順路，免費）——Day 4 必去點補強時決定放 Day 2。
+10. 晚餐備案加 Lehká Hlava（網紅星空天花板素食餐廳，布魯克 01:03 決定不衝突都排）。
+
+---
+
+## Day 3｜1/3（日）Holešovice 潮流早午餐・Letná 五橋・銀行肉食殿堂
+
+- **10:00–11:45**｜Josefov 猶太區：拍西班牙會堂與歷史街區外觀（省聯票 NT$1,760；有興趣再現場買 600 CZK／人）。
+  - ⚠️ 拍照提醒：Pinkas 會堂嚴格不能拍（大屠殺紀念館）；西班牙會堂最華麗，進去前先確認當天能不能拍。
+  - ⚠️ 待確認：2027 元旦後特別開放時間要重查，不要保證 09:00 全開。
+- **11:45–12:15**｜移動：地鐵 C 線到 Nádraží Holešovice（約 10–15 分鐘）。
+- **12:15–13:15**｜午餐（過河零折返）：主選 Supernova Bakehouse Holešovice（IG 滿分開心果可頌、三明治）或 2025 新開的 Myšák Hall 27（Holešovice 市場）（人均 320–450 CZK／NT$470–660）；備案 Vnitroblock 或 Bistro 8（人均 380–500 CZK／NT$560–735）。
+- **13:30–14:45**｜DOX 當代藝術中心（360 CZK／人）：拍屋頂木造飛艇 Gulliver。
+  - ⚠️ 買票前先確認 Gulliver 平台當天有沒有開放（看展覽、天候、維護）；展覽不值得就縮短，把時間留給 Letná。
+- **15:00–16:30**｜Letná Park（Hanavský Pavilion）：收五橋同框＋16:15 黃昏亮燈（1 月約 16:00 天黑，橋跟老城燈光一起亮很出片，穿暖一點）。
+  - ⚠️ DOX 到 Letná 只有 15 分鐘，要搭電車過去，建議 DOX 14:30 就走或 Letná 改 15:15。
+- **16:30–18:00**｜移動＋回飯店休息（Letná 到 Kantýna 約 20–25 分鐘，剩的時間回飯店放東西、休息）。
+- **18:00**｜晚餐：主選 Kantýna（百年舊銀行肉食殿堂，現切牛排＋生牛肉塔塔，現場候位，人均 700–850 CZK／NT$1,030–1,250）；備案（想省錢輕食）：回 Karlín 逛週日照常營業的 Albert／Lidl 超市（雙人約 NT$650，現省 NT$1,550）；備案（網美升級）：Restaurant Zvonice（15 世紀哥德式鐘樓 Jindřišská 塔內的捷克餐廳，人均待查，出發前確認價格與訂位）。
+  - 週日晚上可能要排隊，建議 18:00 準時到。
+- 💰 **D03 雙人預估：交通 NT$0＋門票 NT$1,058＋餐飲 NT$3,342＝約 NT$4,400。**
+
+### Day 3 修改對照（相對 Gemini 版）
+1. 午餐 12:00 改 12:15（猶太區到 Holešovice 要 10–15 分鐘地鐵）。
+2. 補上拍照提醒（Pinkas 不能拍、西班牙會堂先確認）與開放時間待確認。
+3. DOX 補上 Gulliver 買票前確認開放。
+4. DOX→Letná 只有 15 分鐘，標註搭電車、建議提早走或延後。
+5. 補上 16:30–18:00 移動＋回飯店休息空檔。
+6. Kantýna 標註週日晚上可能排隊，18:00 準時到。
+7. 晚餐備案加 Restaurant Zvonice（網紅鐘樓餐廳，布魯克 01:03 決定不衝突都排）。
+
+---
+
+## Day 4｜1/4（一）爆紅藍莓派・帝國咖啡館・高堡日落・老城頂樓露台
+
+- **10:00–10:40**｜Vlog 晨間亮點：Vinohrady 爆紅烘焙坊 Kus Koláče，拍剛出爐巨無霸熱藍莓派＋咖啡（人均 200–250 CZK／NT$295–370）。
+  - ⚠️ 烘焙坊在 Vinohrady，從飯店過去要繞一下（約 15–20 分鐘車程），10:40 要準時走；出發前確認週一營業時間。
+- **10:40–11:45**｜🆕 國家博物館＋瓦茨拉夫廣場：從 Vinohrady 去帝國咖啡館順路。進館走精華路線（約 45–60 分鐘）：大階梯 → 萬神殿（圓頂大廳）→ 圓頂觀景台（俯瞰整條瓦茨拉夫廣場）→ 鯨魚廳（22.5 米長鬚鯨骨架＋17 米大王烏賊模型）。這幾處都是看畫面、不用看懂捷克文；文字多的捷克歷史展直接跳過。
+  - 門票 360 CZK／人（兩人 720 CZK，約 NT$1,058），週一也開（每天 10:00–18:00）。核對結果：Gemini 原文只寫「拍國家博物館外觀」，進館是小布補的。
+  - 同時段可串連 Lucerna 宮倒吊聖瓦茨拉夫像（David Černý 作品，免費、室內，10–15 分鐘），就在瓦茨拉夫廣場中段。
+- **11:45–12:50**｜早午餐：主選 Café Imperial 帝國咖啡館（全陶瓷馬賽克，必訂位，人均 600–750 CZK／NT$880–1,100）；備案 Café Louvre（Národní 大街，離帝國咖啡館近，人均 350–500 CZK／NT$515–735）。
+  - 原備案 Café Savoy 在河對岸小城區，來回要 40 分鐘，不順路。
+- **12:50–13:10**｜🆕 市民會館＋火藥塔：就在共和國廣場旁，離帝國咖啡館走路 5 分鐘，新藝術風格外觀＋火藥塔拍照（免費外觀）。
+- **13:15–13:45**｜Municipal Library「Idiom」無限書塔（免費，週一 13:00 開門卡第一批；出發前確認週一開門時間）。
+- **13:45–14:00**｜🆕 卡夫卡旋轉頭像：Národní 大街 Quadrio 外，David Černý 的旋轉卡夫卡頭像，免費，順路去搭 17 號電車。
+- **14:00–17:00**｜搭 17 號電車由北向南一條龍：Dancing House 舞動的房子 → 沿 Náplavka 河岸散步 20–30 分鐘（船屋咖啡、河岸長椅，拍跳舞的房子倒影）→ Vyšehrad 高堡：先看聖彼得與聖保羅教堂＋高堡墓園 Slavín（約 30–40 分鐘），再到河谷看日落（皆免費，教堂週一開放待確認）。
+  - ⚠️ 高堡日落 16:15，要 15:30 前到高堡，Dancing House 別待太久。
+- **17:30**｜收尾晚餐：主選 U Kroka（高堡下山走 5 分鐘，必訂位，人均 500–600 CZK／NT$735–880）；備案 Husinec（450–600 CZK／NT$660–880）。
+- **20:00**｜IG 第一神機位微醺收尾：Terasa U Prince 5 樓加熱露台（俯瞰天文鐘＋提恩教堂夜景，人均 300–400 CZK／NT$440–590，務必訂位；1 月晚上很冷，穿暖一點）。
+- 💰 **D04 雙人預估：交通 NT$0＋門票 NT$0＋全日餐飲與露台微醺 NT$5,200＝約 NT$5,200**（國家博物館門票另計 720 CZK／兩人，約 NT$1,058，若進館；只拍外觀免費）。
+
+### Day 4 修改對照（相對 Gemini 版）
+1. 烘焙坊標註要繞路、抓緊時間＋確認週一營業。
+2. 10:40–11:45 截斷段標註要跟 Gemini 確認（可能是國家博物館）。
+3. 早午餐備案 Café Savoy 換成 Café Louvre（Savoy 在河對岸，來回 40 分鐘）。
+4. Idiom 標註確認週一開門時間。
+5. 高堡日落標註 15:30 前到，Dancing House 別待太久。
+6. Terasa 標註 1 月晚上冷、穿暖。
+7. 新增國家博物館＋瓦茨拉夫廣場（10:40–11:45，填補截斷段，待與 Gemini 原文核對）。
+8. 新增市民會館＋火藥塔（12:50–13:10，共和國廣場旁順路），Idiom 改 13:15–13:45。
+9. 新增卡夫卡旋轉頭像（13:45–14:00，Národní 大街順路去搭車）。
+10. 藍儂牆不放 Day 4，改放 Day 2 下午小城區下坡段（順路，5 分鐘）。
+11. 國家博物館改為進館精華路線（大階梯→萬神殿→圓頂→鯨魚廳，45–60 分鐘），門票更正為 360 CZK／人（查證後，兩人約 NT$1,058）；Lucerna 倒吊像串連同一時段。
+12. 14:00–17:00 大空檔補進 Náplavka 河岸散步＋高堡教堂與墓園。
+13. Klementinum（世界最美圖書館之一＋天文塔）列為可選：導覽約 50 分鐘需預約，若想去就把電車段延後 1 小時。
+
+---
+
+## Day 5｜1/5（二）布拉格 → Český Krumlov 移動日・童話河灣全景・中世紀地窖炭烤
+
+- **09:15**｜Hotel Royal Prague 退房，72h 票搭地鐵 B 線至 Na Knížecí（72h 票用到 1/5 10:00，這班還在效期內）。
+  - ⚠️ 巴士票還沒買：10:00 RegioJet，Na Knížecí 上車、Špičák 下車，約 250 CZK／人（雙人約 NT$735）。早鳥價，出發前先買好（FlixBus 備案）。
+- **12:45–13:30**｜抵達 CK，Castle View Apartments 寄放行李 ＋ COOP 超市採買（Kaplická 24，開到 17:00）：買水、水果，並備妥明日 1/6 三王節早餐＋午餐（麵包、三明治、點心）（雙人約 500–600 CZK／NT$735–880）。
+  - ⚠️ 超市 17:00 關門，一定要中午先買；1/6 三王節商店多休息。
+- **13:30–14:15**｜輕食午餐：MLS Crêperie 或 Kolektiv Café（人均 250–320 CZK／NT$370–470）。
+- **14:15–16:00**｜城堡庭院（第 1–4 庭院免費漫步）→ 第五庭院觀景台 → 斗篷橋 → Seminární zahrada 拍 S 型河灣（14:30–15:30 順光，15:30 前到定位點）。
+  - ⚠️ 城堡塔樓週二不開，聖誕市集已於 1/3 結束，別白跑。
+- **16:00–17:00**｜🆕 藍調時刻＋河灣午茶：回到河灣拍日落與黃昏燈光（1 月約 16:15 日落），河灣附近找一間小咖啡館暖身。
+- **17:00–18:00**｜🆕 Latrán 街彩色小屋＋老城廣場散步（0–4°C 很冷，穿暖一點；老城全程石板路，穿好走的鞋）。
+- **18:00**｜晚餐（蜜月必拍）：主選 Krčma Šatlava（中世紀洞穴地窖明火炭烤豬腳，人均 600–700 CZK／NT$880–1,030）；備案 Hospoda Na Louži（350–500 CZK／NT$515–735）或 Papa's Living Restaurant（500–650 CZK／NT$735–955）。
+  - ⚠️ Šatlava 要寫信訂位，還沒訂——出發前先寫信確認。
+- 💰 **D05 雙人預估：交通 NT$735＋餐飲與超市採買 NT$3,315＝約 NT$4,050**（1/6 午餐改在 CK 一起買，COOP 多約 NT$150–290，D05 總計約 NT$4,200–4,350）。
+
+### Day 5 修改對照（相對 Gemini 版）
+1. 補上巴士票待買提醒（10:00 RegioJet 早鳥，FlixBus 備案）與 72h 票效期（用到 1/5 10:00）。
+2. COOP 標註 17:00 關門、三王節備糧一定要中午買。
+3. 補上 16:00–17:00 藍調時刻＋河灣午茶（Gemini 這段空白）。
+4. 補上 17:00–18:00 Latrán 彩色小屋＋老城廣場散步（Manus 必拍清單）。
+5. 標註塔樓週二不開、市集 1/3 已結束、0–4°C 穿暖、石板路穿好走的鞋。
+6. Šatlava 寫信訂位列為出發前待辦。
+7. COOP 採買加買 1/6 午餐份（布魯克 00:56 決定：1/6 午餐吃 CK 備糧，不跑車站 SPAR）。
+
+---
+
+## Day 6｜1/6（三）Český Krumlov → Salzburg 移動日・三王節・Winterfest《MOYA》
+
+- **08:15**｜Castle View Apartments 退房＋接駁集合：確認司機、車牌、行李件數與上車點，手機保持可聯絡。
+  - ⚠️ 這天要早起（接駁 09:20 固定），鬧鐘自己設好。
+  - 07:00 CK 清晨空景拍攝不排（太早，不合你們 9–10 點出發的習慣）。
+- **09:20–12:45**｜🔒 CK Shuttle 專車 → Salzburg（2 人 NT$5,900，訂單 421926，已付款），抵 arte Hotel。
+  - ⚠️ 抵達時間與上下車點以確認信／voucher 為準——出發前確認 voucher 已收到。
+- **12:45–13:00**｜arte Hotel 辦理入住，領免費 Guest Mobility Ticket（付稅 €0.50／人／晚，薩爾斯堡州內交通免費）。
+  - ⚠️ 若接駁延誤時間緊，直接帶必要物品去會場，不先回飯店整理；演出優先。
+- **13:00–13:35**｜🆕 午餐吃前一天在 CK 買好的食物（麵包、三明治、水果），不用再跑車站超市。
+  - ⚠️ 三王節超市多數休息，SPAR「假日照開」不要當保證；午餐直接吃 CK 備糧最保險。SPAR 只當備援（若開著，再補 3 天份飲水、日用品；不開就改 1/7 再買）。
+- **13:35–15:00**｜🆕 14:00 前前往 Volksgarten：預留寄物、入場、找座位與路況時間；演出之前不排觀光。
+- **15:00–17:00**｜🔒 Winterfest《MOYA》演出（Tent at Volksgarten，已購票 E22/E23，€165）。
+  - 演出中依場館拍攝規定，Vlog 以入場前後＋場館氛圍為主。
+- **17:00–18:30**｜🆕 散場＋回飯店休息。
+- **18:30**｜晚餐（三王節須提前發信確認營業並訂位）：主選 Bärenwirt（薩爾斯堡百年炸雞名店，人均 €25–30／NT$895–1,075）；備案 Pauli Stubm（€25–30／NT$895–1,075）或 St. Peter Stiftskulinarium（803 年創立歐洲最古老餐廳，人均 €45–60／NT$1,610–2,150；升級莫札特晚宴音樂會 €85–115／人）。
+- 💰 **D06 雙人預估：交通稅 NT$107＋餐飲與超市採買 NT$3,693＝約 NT$3,800**（不含已付的 CK Shuttle NT$5,900 與 MOYA €165；午餐改吃 CK 備糧，SPAR 那筆 €35 可省，當日約 NT$2,550，飲水日用品改 1/7 再買）。
+- 🎥 今日必拍：接駁車跨國公路窗景、抵達薩爾斯堡的城市轉場、MOYA 場館票券與入場氛圍、散場後分享演出感受。
+
+### Day 6 修改對照（相對 Gemini 版）
+1. 補上 08:15 退房集合（確認司機、車牌、行李、上車點）與早起提醒；07:00 清晨空景不排（太早）。
+2. 補上接駁訂單號 421926 與 voucher 確認提醒（抵達時間與上下車點以確認信為準）。
+3. 補上 13:35–15:00 前往會場緩衝（14:00 前到，不排觀光，演出優先）。
+4. 午餐改吃前一晚 CK 備糧，不跑車站 SPAR（布魯克 00:56 決定；SPAR 只當備援，3 天份飲水日用品改 1/7 再買）。
+5. 補上 17:00–18:30 散場休息空檔。
+6. Bärenwirt 三王節確認營業＋訂位列為出發前待辦（與 Šatlava 同批最後一起處理）。
+
+---
+
+## Day 7｜1/7（四）薩爾斯堡經典日・要塞・莫札特・修道院啤酒館
+
+- **10:00–10:45**｜飯店步行逛米拉貝爾花園 → 過鎖橋前順手買 My Mom's（Linzergasse 28）手繪插畫外帶咖啡當 Vlog 街拍道具（人均 €6–8／NT$215–285）。
+  - ☕ 咖啡備案：KAVA（Griesgasse 2a，精品咖啡＋蛋糕罐，週一至六 09:00–17:30，老城區潮店）。
+  - ⚠️ 冬天花卉不是旺季，花園看雕像、樹影與要塞遠景；早上光線好，值得去。
+- **10:50–12:30**｜霍恩薩爾斯堡要塞（Basic 含纜車 €15.50／人，搶在 1/11 維修前登頂）。
+  - ⚠️ 出發前確認纜車當日營運與排隊、最後入場（要塞 1–4 月開放 09:30–17:00）；纜車臨時停駛時，步行上山只在路面沒結冰且體力／鞋底允許時作備案，不勉強。
+- **12:45–14:00**｜左岸午餐（零跨河折返）：主選 Zwettler's Wirtshaus（老城人氣奧地利餐酒館，人均 €22–28／NT$790–1,000）；備案 M32（僧侶山現代美術館旁全落地窗景觀餐廳，直接順接下午機位，人均 €30–40／NT$1,075–1,430）或 Bosna Grill 香腸堡（€10／NT$360）。
+  - Alter Fuchs 留到 Day 8 晚餐，不在這天午餐重複吃。
+- **14:00–16:15**｜主教座堂（留意禮拜時間）→ 糧食胡同 → 🆕 莫札特出生地（外觀＋門牌必拍，免費；想進館參觀另計門票與時間）→ 搭電梯上 Mönchsberg 僧侶山露台（€4.60／人）拍夕陽要塞全景。
+  - ☕ 順路咖啡：220grad（Chiemseegasse 5，網紅咖啡，拱形天花板＋圓柱吊燈；週二至週六 09:00–19:00，週四有開，1/7 是週四）。
+- **17:00–19:00**｜在地體驗晚餐（⚠️ 只收現金，先準備歐元）：主選 Augustiner Bräustübl Mülln（百年修道院啤酒館自由選熱食攤位＋木桶生啤，人均 €18–22／NT$645–790，週四 15:00–23:00）；備案 Die Weisse（可刷卡小麥啤酒館，€22–28／NT$790–1,000）。
+- 💰 **D07 雙人預估：交通 NT$0＋門票 NT$1,440＋餐飲與咖啡 NT$3,710＝約 NT$5,150。**
+- 🎥 今日必拍：要塞纜車上升／要塞俯瞰紅屋頂與遠山／糧食胡同鐵藝招牌／莫札特出生地門牌／Makartsteg 河橋與夜景。
+- 🌧️ 雨天備案：Red Bull Hangar-7（機場，飛機＋賽車展示，免費參觀，出發前確認開放）。
+
+### Day 7 修改對照（相對 Gemini 版）
+1. 補上莫札特出生地外觀＋門牌必拍（Gemini 只寫「糧食胡同」，沒點名莫札特）。
+2. 補上要塞出發前確認纜車營運／排隊／最後入場、結冰時步行備案條件。
+3. 午餐維持 Zwettler's（Alter Fuchs 留到 Day 8 晚餐，避免重複）。
+4. 晚餐改 17:00–19:00（讓僧侶山夕陽露台有完整時間），標註只收現金、先準備歐元。
+5. 補上雨天備案 Red Bull Hangar-7 與今日必拍清單。
+6. 咖啡加兩間網紅店：早上備案 KAVA（Griesgasse 2a，蛋糕罐咖啡）、下午順路 220grad（Chiemseegasse 5，週四有開），布魯克 01:03 決定不衝突都排。
+
+---
+
+## Day 8｜1/8（五）Hallstatt 哈修塔特一日遊・村莊＋湖岸＋渡船
+
+- **08:30**｜出發（Salzburg Hbf → Attnang-Puchheim 轉車 → Hallstatt Bahnhof → 渡船進村）。
+  - ⚠️ 這天要早起，08:30 出發是為了趕 10:30–14:30 的山谷陽光窗——冬天山谷只有中午那幾個小時有陽光，晚出發就錯過了。
+  - ⚠️ 火車與 2027 渡船班表、末班船出發前再查（不可用 2026 班表），列為最後一起處理的待辦。
+- **08:30–10:45**｜火車轉 7 分鐘渡船（只收現金）進村。
+  - ⚠️ 渡船只收現金，歐元現鈔前一晚準備好；火車站渡船全年 365 天運行。
+  - 🎥 渡船航程本身就是景點：村落從湖面逐漸出現。
+- **10:30–12:00**｜湖畔經典景色與教堂：明信片角度、湖面倒影、教堂尖塔、木屋與巷弄。
+  - ⚠️ 鹽礦纜車、Salzbergbahn、Skywalk 與山上設施 1/7–1/29 全數維修／關閉，1/8 只走村莊、湖岸與渡船，上山看全景這次沒有。
+- **12:00–13:15**｜村內午餐：優先 Gasthof Zauner 烤湖魚或 Simple 169（人均 €22–28／NT$790–1,000）。
+  - ⚠️ 冬天營業選擇比旺季少，到村先確認有開的店再決定，不要把某一家當成必定營業；前一晚（1/7）先備小點心。
+- **13:30–14:30**｜🆕 湖岸散步與拍攝：以安全可走的湖岸／小巷為主；冰雪覆蓋的陡坡與濕滑步道不冒險。
+- **14:45–17:30**｜回程改搭 543→542 公車至 Bad Ischl，喝百年皇室甜點店 Café Zauner（人均 €12–14／NT$430–500），轉 150 號湖景公車直達薩爾斯堡。
+  - 備案：渡船＋火車原路返回（遇公車班次不順時）。
+- **18:30**｜晚餐：主選 Gasthof Alter Fuchs（Linzergasse 百年傳統餐館，人均 €25–30／NT$895–1,075）；備案 Gablerbräu（600 年老字號 2025 翻新回歸，人均 €25–35／NT$895–1,250）或 Stiftskeller。
+- 💰 **D08 雙人預估：交通 NT$1,970＋餐飲 NT$4,630＝約 NT$6,600。**
+- 🎥 今日必拍：火車窗外湖區山谷／渡船靠岸村落逐漸出現／湖面倒影與教堂尖塔／巷弄木屋與冬日細節／回程天色變暗的湖區列車。
+
+### Day 8 修改對照（相對 Gemini 版）
+1. 補上轉車點 Attnang-Puchheim 與 2027 班表／末班船出發前重查（不可用 2026 班表）。
+2. 補上 Skywalk 與山上設施全數維修（Gemini 只寫鹽礦纜車），先講清楚這次沒有上山全景。
+3. 補上 08:30 早起的原因（趕陽光窗）與前一晚備小點心。
+4. 午餐加註冬天營業風險（到村先確認，不要認定某一家一定開）。
+5. 補上 13:30–14:30 湖岸散步（接在午餐後、去 Bad Ischl 之前）與渡船＋火車原路返回備案。
+6. 晚餐備案加 Stiftskeller（Manus 版）。
+
+---
+
+## Day 9｜1/9（六）Salzburg → Innsbruck 移動日・金頂屋・河橋・飯店頂樓夜景大餐
+
+- **08:56–10:43**｜🔒 ÖBB RJX 660（Wagen 33，座位 47／45，€45.80 已購票）Salzburg Hbf → Innsbruck Hbf。
+  - 08:40 前抵達 Salzburg Hbf。早上沒有另外安排坐下來早餐，建議在車站買外帶早餐上車吃。
+- **10:50–11:20**｜Innsbruck Hbf 站內 MPREIS 採買 3 天份飲水、水果、隔日雪山乾糧（雙人約 €25／NT$895），步行約 2 分鐘至 aDLERS Hotel 寄放行李。
+  - ⚠️ 原稿列的 €10.50 行李費尚未核實為必收費；到櫃檯先問能否免費寄放、是否有 Welcome Card，再決定是否付費。飯店正式入住時間 16:00 起。
+- **12:00–13:15**｜午餐：主選 Stiftskeller（百年傳統餐廳，蒂羅爾家常菜，人均約 €24–30）；備案 Baguette（簡餐、三明治與湯品，人均約 €14–18）。
+- **13:30–15:00**｜Goldenes Dachl 金頂屋（因斯布魯克地標，屋頂有 2,657 片鍍金銅瓦）→ 舊城廣場周邊慢逛、拍照。
+- **15:00–16:00**｜Maria-Theresien-Straße 瑪麗亞・特蕾莎大街 → Annasäule 安娜柱 → Triumphpforte 凱旋門。此段以街景、阿爾卑斯山城氛圍為主，不安排室內景點。
+- **16:00–17:15**｜回走至 Innbrücke 河橋拍彩色屋＋雪山同框 → Waltherpark 河岸剪影。這兩個點是午後拍攝重點；日落與藍調時間依當日天候調整。
+- **17:15–17:50**｜回 aDLERS Hotel 辦理入住、休息與整理。
+- **18:00**｜晚餐：主選 weitsicht（aDLERS Hotel 12 樓，俯瞰全城與雪山夜景，人均約 €42–50）；備案 Die Wilderin（蒂羅爾慢食餐酒館，人均約 €30–38）或 Stiftskeller（人均約 €24–30）。
+  - ⚠️ weitsicht 週六晚餐時段目前列 18:00–22:00；請提早訂位並書面要求窗邊位，不要把「提出要求」當成已保證安排。
+- 💰 **D09 雙人預估約 NT$6,000**（火車已購票；火車費、餐飲、補給及其他當日支出依原預算表）。
+- 🎥 今日必拍：金頂屋鍍金屋頂／凱旋門與安娜柱／Innbrücke 彩色屋＋雪山同框／Waltherpark 日落剪影／aDLERS 12 樓夜景晚餐。
+
+### Day 9 檢核調整
+1. 保留已購 RJX 660、車廂座位與抵達時間；早餐改為車站外帶，避免移動日早上沒有餐食。
+2. aDLERS 距 Innsbruck Hbf 很近，先寄放行李再出發；€10.50 行李費改列現場詢問，不能當作已確認必收費。
+3. 把金頂屋、Maria-Theresien-Straße、安娜柱、凱旋門、Innbrücke、Waltherpark 排成一條下午步行路線，避免漏掉河橋與河岸剪影。
+4. 晚餐保留 weitsicht，週六需訂位；窗邊位務必以餐廳回覆為準。
+
+---
+
+## Day 10｜1/10（日）因斯布魯克雪山日・Nordkette 三段纜車・天候決策日
+
+- **09:00–09:30**｜先看 48 小時天氣、山頂能見度、風速與纜車公告，再決定今天是否上山。
+  - ☀️ **晴朗／能見度好**：D10 Nordkette 雪山、D11 Swarovski＋Bergisel（原排程）。
+  - 🌨️ **D10 陰雪、D11 較晴**：兩日主行程互換；D10 改做 Swarovski＋Bergisel，D11 改 Nordkette。先確認 Swarovski 當日接駁班次及 Bergisel 開放。
+  - 💨 **兩日皆不適合上山**：不冒險上高海拔，改走市區、博物館或低海拔景點；不要把「纜車有營運」等同於山頂一定有景觀。
+- **09:30**｜啟用 Innsbruck Card 48h（目前官方公開價格 €79／人；持卡可搭指定纜車／市區交通，並包含 Swarovski 水晶世界與接駁、Bergisel 等指定景點）。效期至 **1/12 09:30**；每個指定景點原則上限用一次，請依卡片條款操作。
+  - 💡 原稿比較單買 Nordkette、水晶世界含接駁與 Bergisel，48h 卡對原定 D10＋D11 組合較划算；票價與包含項目仍以購買當日官方條款為準。
+  - ⚠️ 若改走 Stubai Glacier，不要直接照搬 Innsbruck Card 預算：Stubai 非滑雪觀光票、590 公車及當地交通需另計。
+- **10:00–14:30**｜**Plan A 主選：Nordkette 三段纜車**。由市中心 Altstadt 站出發 → Hungerburg（約 860m）→ Seegrube（1,905m）→ Hafelekar（2,256m）。建議先上頂峰拍攝，再視風況及體感於 Seegrube 午餐。
+  - 冬季官方目前列出的營運時間：Hungerburgbahn 週日 08:00–19:15、Seegrubenbahn 08:30–17:30、Hafelekarbahn 09:00–16:45；各段末班不同，建議 14:30 前開始回程，不要壓末班。
+  - ⚠️ 強風可能先停 Hafelekar 頂峰段；若上段停駛，改在 Seegrube 活動即可。若白牆、能見度極差或官方公告停駛，就取消上山。
+- **天候備案（與 Nordkette 三選一，不串聯）**：
+  - **Plan B｜Stubai Glacier**：約 3,200m，搭 590 公車約 45–50 分鐘；出發前確認 Top of Tyrol 觀景台與纜車是否因強風關閉，非滑雪觀光票及公車票另購。
+  - **Plan C｜Patscherkofel**：約 2,248m，J 線可到纜車站；官方冬季營運期目前列每日 08:30–16:00（天候允許），原稿 €38.50／人的票價需出發前再核，不把舊價當確定價。
+- **12:30 左右**｜若走 Nordkette，山上 Seegrube 景觀餐廳午餐（原估人均 €18–22）；視上山與回程時間調整，不為了午餐錯過纜車。
+- **15:30**｜回市區 Café Munding 喝熱巧克力暖身（原估人均 €9–11）。
+- **18:00**｜晚餐：主選 Stiftskeller（週日營業；熱食時段依官網當日資訊）；備案 Ottoburg。**Gasthaus Anich 週日休息，D10 不安排。**
+- 💰 **D10 雙人預估約 NT$9,800**（以原稿 48h 卡與餐飲預算作參考；若改走 Stubai／Patscherkofel，必須重算門票與交通）。
+- 🎥 今日必拍：三段纜車爬升／Hafelekar 雪頂全景／Seegrube 山頂窗景／雪山回望因斯布魯克／回市區熱巧克力。
+
+### Day 10 檢核調整
+1. 天候決策明確化：用 48 小時預報決定 D10／D11 是否互換；強風、白牆或停駛就不硬上山。
+2. Nordkette 以官方各段營運時間安排，不再用單一「纜車末班」概括；Hafelekar 末班早於 Seegrube。
+3. Patscherkofel 原稿 09:00–16:00 修正為官方目前冬季 08:30–16:00；原稿 €38.50 價格仍需重新確認。
+4. Stiftskeller 可作週日晚餐；Gasthaus Anich 週日休息，從 D10 移除。
+5. Innsbruck Card 48 小時從 1/10 09:30 算至 1/12 09:30，不能誤認為涵蓋 1/12 全天。
+
+---
+
+## Day 11｜1/11（一）Swarovski 水晶世界・Bergisel 跳台・Anich 晚餐
+
+- **10:00–10:15**｜從 aDLERS Hotel 步行至 Innsbruck Hbf，提早到站找 Swarovski E-shuttle 上車點。
+- **10:20–10:48**｜🔒 Swarovski E-shuttle Innsbruck Hbf → Wattens（官方目前公開班表列 10:20 出發、10:48 抵達；持 Innsbruck Card 可免費搭接駁）。
+  - ⚠️ 官方目前頁面有列每日多班接駁，但 2027/1/11 仍須在出發前確認季節班表是否調整。
+- **11:00–12:15**｜Swarovski Kristallwelten 水晶奇幻世界：巨人噴泉、奇幻展間、Silent Light 冰雪房。水晶世界目前每日 09:00–19:00、最後入場 18:00；不要將開園時間與接駁時間混為一談。
+- **12:15–13:05**｜園區 Daniels Kristallwelten 午餐（原估人均 €20–24）。用餐後預留步行與候車緩衝，準備搭 13:35 回程。
+- **13:35–13:59**｜🔒 E-shuttle Wattens → Innsbruck Hbf。回程後步行／搭車前往 Bergisel。
+- **14:30–16:15**｜Bergisel 跳台（Zaha Hadid 設計、高空咖啡廳俯瞰全城；持 Innsbruck Card 可依條款免費入場）。週一冬季目前開放 09:00–17:00，建議 16:15 前離開，留時間前往晚餐。
+  - ☕ 若時間允許，在高空咖啡廳短暫喝咖啡（原估人均 €9–11）。**Schloss Ambras 與 Bergisel 是二選一，本日主線選 Bergisel，不再兩個都排。**
+- **17:30**｜晚餐：主選 Gasthaus Anich（Anichstraße 15，週一至週五營業；熱食時段 11:30–14:30、17:30–21:00，人均原估 €22–26）；備案 Die Wilderin 或 Fischerhäusl。
+- 💰 **D11 雙人預估約 NT$4,100**（原稿估算；已假設使用 D10 啟用的 48h Innsbruck Card）。若 D10 改走 Stubai 未買卡，D11 需另購水晶世界門票與接駁，費用另計。
+- 🎥 今日必拍：水晶世界巨人頭／鏡廳與 Silent Light／園區午餐玻璃窗景／Bergisel 跳台俯瞰雪山城市。
+
+### Day 11 檢核調整
+1. E-shuttle 改用官方目前班表可對上的 10:20 去程、13:35 回程；原稿 10:15 只作步行到車站時間，不是車輛發車時間。
+2. 修正原稿「參觀 11:00–13:30」與 12:45 午餐重疊的問題，改為 11:00–12:15 參觀、12:15–13:05 午餐，保留候車緩衝。
+3. 13:35 回程 13:59 抵達，才有較完整的 Bergisel 參觀窗口；若錯過而改搭 15:35 回程（約 15:59 抵達），就取消 Bergisel，改市區散步／咖啡，不要硬趕 17:00 關門。
+4. Bergisel 週一冬季開放至 17:00；Gasthaus Anich 週一熱食晚餐 17:30 開始，兩者之間預留移動時間。
+5. Bergisel 與 Schloss Ambras 擇一；原主線選 Bergisel。
+
+---
+
+## Day 12｜1/12（二）Innsbruck → Vienna → Budapest 轉乘日・車站外帶午餐・河景房夜景
+
+- **早上｜aDLERS Hotel 退房 → Innsbruck Hbf**。退房時間與行李處理依住宿確認信；確認第一段電子票已下載離線備份，並再次核對車次、月台與座位。
+- **第一段｜Innsbruck Hbf → Wien Hbf**（雙人已付款 €55.80）。
+  - **⚠️ 最高優先待補：** 原始行程資料沒有第一段車次編號、發車／抵達時間；原稿 Wagen 23／座位 37／35 也疑似抄錯，不能照抄。必須從電子票逐字補入。
+  - **轉乘底線：**預留至少 45–60 分鐘接 13:40 的 RJX 63。也就是第一段最好在 12:40 前抵達 Wien Hbf；12:40–12:55 是壓縮緩衝，晚於 12:55 就不宜假設銜接穩妥，應立即聯絡 ÖBB／出票方確認改票或替代方案。
+- **中午｜Wien Hbf 站內外帶午餐**（原估人均 €11–13），不離站、不坐下慢慢用餐，把時間留給轉乘與月台確認。
+- **13:40–約 16:35**｜🔒 RJX 63 Wien Hbf → Budapest-Keleti（雙人已付款 €35.80）。原行程寫 16:29 抵達，但目前公開 2027 班表資料顯示約 16:35；因已購票，實際抵達時間、車廂與座位一律以電子票為準，並在出發前再查 ÖBB SCOTTY。
+- **約 16:45–17:05**｜Budapest-Keleti 搭 M2 紅線至 Batthyány tér，再步行至 Park Plaza Budapest（Danube River View）。使用 BudapestGO 單程票目前官方票價 500 HUF／人；進站／上車前依 App 指示掃描或驗票，單程票不能當作可任意轉乘的 24 小時票。
+- **17:05–17:30**｜SPAR 採買：Batthyány tér 5–6 號門市（不是「市場大樓內」的描述）。官方公開平日營業時間 06:30–21:00；採買 2 天份飲水、水果與早餐，雙人原估約 5,500 HUF／NT$505。從 Batthyány tér 至飯店步行約 350 公尺。
+- **18:30**｜晚餐（留在布達岸，不跨河）：主選 Kacsa Restaurant（Fő utca 75，距飯店步行範圍較近，匈牙利家常菜／鴨料理；出發前確認訂位與營業）；備案 Czakó Kert（Czakó utca 15，同在布達岸，但比 Kacsa 遠一些，勿再標成飯店旁 3 分鐘路程）。若當天轉乘延誤，改在飯店附近簡單用餐。
+- 💰 **D12 雙人預估約 NT$2,750**（沿用原 Vlog 強化版預算；單程地鐵票按目前 500 HUF／人校正，最終以當時票價及外帶餐食為準）。
+- 🎥 今日必拍：火車窗外阿爾卑斯山麓轉維也納平原／Wien Hbf 轉乘／抵達布達佩斯夜色／河景房窗外國會大廈夜景。
+
+### Day 12 檢核調整
+1. 第一段 Innsbruck→Wien 電子票資訊仍未出現在主檔，這是全程最優先待補項目；未拿到車次時間前，不宣稱 RJX 63 一定接得上。
+2. 以 13:40 RJX 63 倒推轉乘緩衝：目標 12:40 前抵達 Wien Hbf；12:40–12:55 已偏緊，晚於 12:55 立即詢問出票方／ÖBB。
+3. RJX 63 的 16:29／16:35 抵達資訊有落差，回到電子票核對，出發前用 ÖBB SCOTTY 再看當天即時資訊。
+4. BudapestGO 單程票以目前官方 500 HUF／人修正原稿 550 HUF；確認驗票方式，不能把單程票誤當轉乘票。
+5. SPAR 更正為 Batthyány tér 5–6 號獨立門市；Park Plaza 距 Batthyány tér 約 350 公尺。
+6. Kacsa Restaurant 作抵達日晚餐較近的首選；Czakó Kert 保留布達岸備案，但不再寫成飯店旁餐廳。
+
+---
+
+## Day 13｜1/13（三）Budapest・漁人堡晨光・塞切尼溫泉・多瑙河夜遊船・吉普賽音樂晚餐
+
+- **09:15–11:45**｜啟用 BudapestGO 24h 券（2,750 HUF／人，用到 D14 早上去車站）；飯店步行 10 分鐘上山拍漁人堡晨光（避開 10:30 後團客，下層與主要拱廊免費）→ 馬提亞斯教堂外觀 → 布達城堡 Savoy Terrace 俯瞰鏈橋。
+- **12:00–13:30**｜景觀午餐：主選 Aranybástya（漁人堡旁景觀餐廳，正對多瑙河與國會大廈，人均 11,000–13,000 HUF／NT$1,010–1,200）。
+  - ⚠️ 景觀桌須預約，訂位須書面確認室內靠窗桌，列為出發前待辦。
+  - 備案：21 Hungarian Kitchen（城堡區超人氣現代匈牙利菜，人均 7,500–9,500 HUF／NT$690–875）。
+- **13:50–16:30**｜Széchenyi 塞切尼戶外溫泉：平日現場票 13,200 HUF／人（約 NT$1,215）。
+  - ⚠️ 務必自備泳衣、拖鞋與飯店毛巾（現場買毛巾＋拖鞋多花超過 NT$1,000！）。
+  - 🆕 先繞去步行 5 分鐘的 House of Music Hungary（匈牙利音樂之家）免費拍藤本壯介黃金穿孔屋頂，再進溫泉一路泡到黃昏點燈冒白煙。
+- **17:15–18:15**｜💎 Legenda 多瑙河夜間遊船：€25／人（約 NT$895），從水面近距離拍黃金國會大廈。
+- **19:00**｜晚餐：主選 Paprika Kitchen & Bar（18 Zrínyi St，現場吉普賽音樂，須訂位並確認當晚樂手，人均 10,000–12,000 HUF／NT$920–1,105）。
+  - ⚠️ 吉普賽音樂須先確認當晚有沒有樂手；Spinoza 每晚有鋼琴，但 Klezmer 只在週五，1/13 是週三，不要當 Klezmer 晚餐。
+  - 升級選項：晚餐改 TwentySix（Király u. 26，26°C 玻璃叢林餐廳，含 15% 服務費人均約 15,000–18,000 HUF，當日約 NT$10,300，比原版多約 NT$1,000）。
+  - 備案：Menza Étterem（人均 6,500–8,500 HUF／NT$600–780）或 Spinoza（每晚鋼琴演奏，人均 8,500–11,000 HUF／NT$780–1,010）；奢華打卡備案 New York Café（24K 金箔拿鐵 4,900 HUF、主餐約 €30–44，排隊極久僅作備案）。
+- **21:00**｜🆕 Vlog 夜生活：免費走進布達佩斯始祖廢墟酒吧 Szimpla Kert（Kazinczy u. 14）拍霓虹魔幻空間，點杯匈牙利生啤或紅酒（1,200–1,900 HUF／人，別點 5,500 HUF 調酒）。
+- 💰 **D13 雙人預估約 NT$9,300**（Gemini Vlog 版數字：交通 NT$506＋門票體驗 NT$4,220＋全日餐飲與廢墟酒吧 NT$4,574；升級 TwentySix 玻璃叢林晚餐約 NT$10,300）。
+- 🎥 今日必拍：漁人堡晨光／塞切尼戶外溫泉蒸氣／音樂之家黃金屋頂／多瑙河夜遊船黃金國會大廈／Paprika 吉普賽音樂現場／Szimpla 廢墟酒吧霓虹。
+
+### Day 13 修改對照（相對 Gemini 版）
+1. 順序大更正：早上是漁人堡晨光（09:15–11:45），午餐後才去溫泉（13:50–16:30）——先前寫反了（早上溫泉、下午漁人堡）。
+2. 補上 BudapestGO 24h 券（2,750 HUF／人，D13 09:30 啟用，用到 D14 早上）與漁人堡避開 10:30 後團客、免費區域。
+3. 午餐補 Aranybástya 人均（11,000–13,000 HUF）與備案 21 Hungarian Kitchen；景觀桌須書面確認。
+4. 溫泉補票價（平日現場票 13,200 HUF／人）與自備泳衣／拖鞋／飯店毛巾提醒；補上溫泉前先繞去音樂之家黃金屋頂（步行 5 分鐘，免費）。
+5. 補上 17:15–18:15 Legenda 多瑙河夜間遊船（€25／人）——先前漏掉整段。
+6. 晚餐補 Paprika 人均（10,000–12,000 HUF）、TwentySix 價格（15,000–18,000 HUF 含 15% 服務費）、備案 Menza／Spinoza／New York Café。
+7. New York Café 改為晚餐奢華打卡備案（排隊極久），不再是下午順路咖啡。
+8. Szimpla Kert 改為 21:00 夜生活必拍（生啤／紅酒 1,200–1,900 HUF，別點 5,500 HUF 調酒）。
+9. 住宿補上 Park Plaza Budapest 河景房。
+
+---
+
+## Day 14｜1/14（四）Budapest → Vienna 移動日・Demel 煎餅窗・最美圖書館・歌劇院
+
+- **09:30–12:20**｜🔒 RJX 62 Budapest-Keleti → Wien Hbf（已付款 €35.80，Wagen 23，座位 48／42，Ruhezone 靜音車廂）。
+  - ⚠️ 出發前以電子票與 ÖBB 最新查詢核對車次與時間。
+- **12:30–13:30**｜放行李＋首站超市採買：WienMobil App 啟用數位 24h 券（€9.70／人），搭 D 號電車抵飯店（Hotel Am Konzerthaus MGallery）；順路於 Wien Hbf INTERSPAR 或飯店旁 SPAR Gourmet 買水與奧地利伴手禮（雙人約 €25／NT$895）。
+- **13:45–14:45**｜🆕 YT 爆紅街拍午餐：Café Demel 外帶窗（Kohlmarkt 14），免排 30 分鐘，隔著玻璃拍廚師現煎焦糖皇帝煎餅 Kaiserschmarrn（外帶 €7.90／份），配旁邊咖啡當輕午餐（人均 €13–16／NT$465–575；內用含咖啡甜點約 €18–20）。
+- **15:00–16:00**｜奧地利國家圖書館大廳 Prunksaal（€11／人）——最美圖書館，Vlog 必拍。
+- **16:15–17:15**｜聖史蒂芬大教堂 → Graben 大街散步。
+  - ☕ 順路可拍：抹茶熊咖啡（Kärntner Str. 47，每杯飲料送一隻小熊玩偶），Graben 散步順路，不另排時間。
+- **17:30**｜歌劇前晚餐：主選 Pürstner（Riemergasse 10）或 Gasthaus Pöschl（Weihburggasse 17），經典維也納炸豬排（人均 €25–30／NT$895–1,075）；備案 Schnitzelwirt（高 CP 超大份量炸豬排，€14–18／NT$500–645）。
+  - ⚠️ 歌劇 19:00 開演，晚餐 17:30 準時入座，建議先訂位。
+- **19:00–22:15**｜💎 國家歌劇院《被出賣的新娘》：預購官網平價坐票（約 €35／人，不用罰站 3 小時）。
+  - ⚠️ 歌劇票未鎖定，列為出發前待辦，越早買越好。
+- 💰 **D14 雙人預估：交通 NT$695＋門票與歌劇坐票 NT$3,294＋餐飲與超市採買 NT$3,961＝約 NT$7,950。**
+- 🎥 今日必拍：Demel 外帶窗現煎煎餅／Prunksaal 圖書館大廳／聖史蒂芬南塔／歌劇院入場。
+
+### Day 14 修改對照（相對 Gemini 版）
+1. 補上 RJX62 車次細節（Wagen 23，座位 48／42，Ruhezone）與出發前核對提醒。
+2. 補上 WienMobil 數位 24h 券（€9.70／人）＋D 號電車、超市採買（INTERSPAR／SPAR Gourmet，雙人約 €25）與住宿 Hotel Am Konzerthaus MGallery。
+3. 午餐更正為 Café Demel 外帶窗（Kaiserschmarrn €7.90／份，人均 €13–16）——先前誤寫 Palmenhaus；Palmenhaus 玻璃屋頂午餐因當天已排滿（Demel＋圖書館＋歌劇）未排入，若行程有空檔可作自由選項。
+4. 補上 Prunksaal 國家圖書館大廳（€11／人，15:00–16:00）——先前漏掉。
+5. 補上歌劇院《被出賣的新娘》19:00–22:15（平價坐票約 €35／人，需預購）——先前漏掉整段，這是當天最大亮點。
+6. 晚餐維持 Pürstner 主選，備案 Pöschl／Schnitzelwirt；標註 17:30 準時入座（歌劇 19:00 開演）。
+7. 抹茶熊咖啡改為 Graben 散步順路可拍，不另排時間。
+
+---
+
+## Day 15｜1/15（五）Vienna・美泉宮＋上美景宮・阿嬤咖啡館・清燉牛肉收尾
+
+- **09:30**｜搭地鐵 U4 直達美泉宮（D14 啟用的 24h 券有效至 13:00）。
+- **10:00–11:45**｜美泉宮 Schönbrunn（State Apartments 時段票 €30／人）＋免費花園軸線與 Gloriette 遠景（室內禁拍）。
+  - ⚠️ 兩宮時段票先訂（列為出發前待辦）；若交通延誤，保留一座宮殿室內參觀，另一座拍外觀。
+- **12:00–13:15**｜🆕 YT 爆紅故事性午餐：Vollpension（Schleifmühlgasse 16，由真奧地利阿嬤烘焙的手作蛋糕＋鹹派簡餐，客廳風裝潢在 YouTube 超高人氣，人均 €18–24／NT$645–860）；備案 Naschmarkt 市場暖氣餐廳 NENI／Umar Fisch（人均 €20–26／NT$715–930）或 Café Sperl（€16–22／NT$575–790）。
+- **13:30–16:30**｜補買數位單程票（€3.00／人）至上美景宮 Upper Belvedere（€23／人）看克林姆《The Kiss》＋花園倒影；步行 8 分鐘回飯店放東西。
+- **18:30**｜💎 蜜月最終夜收尾大餐：主選 Plachutta Wollzeile（維也納國菜清燉牛肉 Tafelspitz，喝熱湯收尾，人均 €42–48／NT$1,505–1,720，必訂位）；備案 Figlmüller（比臉大百年炸豬排，€26–32／NT$930–1,145）。
+- 💰 **D15 雙人預估：交通 NT$430＋門票 NT$3,795＋餐飲 NT$4,775＝約 NT$9,000。**
+- 🎥 今日必拍：美泉宮黃色宮殿＋花園／上美景宮克林姆《吻》／Vollpension 阿嬤咖啡館／Plachutta 清燉牛肉。
+
+### Day 15 修改對照（相對 Gemini 版）
+1. 午餐更正為 Vollpension 阿嬤咖啡館（人均 €18–24）——先前寫「區間簡餐」是錯的；Vollpension 是正餐，不再是下午茶。
+2. 晚餐更正為 Plachutta Wollzeile 清燉牛肉（人均 €42–48，必訂位）——先前寫 Pöschl 是錯的；Pöschl 是 Day 14 晚餐備案，不在這天。
+3. 補上美泉宮 State Apartments 時段票 €30／人、上美景宮 €23／人、24h 券用到 13:00、之後補單程票 €3.00／人。
+4. 兩宮時段票列為出發前待辦；延誤時一宮室內、一宮外觀的取捨寫明。
+5. 晚餐備案 Figlmüller（比臉大炸豬排，€26–32）。
+
+---
+
+## Day 16｜1/16（六）Vienna 回程日・專車直達機場・統一退稅・VIE 12:25 起飛
+
+- **08:30–09:00**｜飯店直接叫 Uber／Bolt 直達 VIE 機場（約 25 分鐘、€42／車 ≈ NT$1,500）。
+  - ⚠️ 避開 S-Bahn 施工（市區鐵路施工至 2027/10/31，CAT 改巴士、S7 縮短），這天不搭火車去機場。
+- **09:00–11:30**｜報到、歐盟三國統一辦退稅海關蓋章、機場早午餐（人均 €14／NT$500）。
+- **12:25**｜🔒 東方航空起飛返台（1/17 14:00 抵台）。
+- 💰 **D16 雙人預估：交通 NT$1,504＋餐飲 NT$996＝約 NT$2,500。**
+- 🎥 今日必拍：不用拍，好好回家。
+
+### Day 16 修改對照（相對 Gemini 版）
+1. 回機場改 08:30 飯店叫 Uber／Bolt 直達（€42／車，約 25 分鐘）——先前寫 Railjet／REX7 是錯的；Gemini 版明確寫避開 S-Bahn 施工。
+2. 補上 09:00–11:30 報到＋歐盟三國統一退稅海關蓋章＋機場早午餐（人均 €14）。
+3. 出發時間提早到 08:30（先前寫 09:00 退房太晚）。
+
+---
+
+## 花費總表（優化後，雙人，NT$）
+
+| 天 | 日期 | 內容 | 預估 |
+|---|---|---|---|
+| D01 | 1/1 五 | 布拉格抵達日 | 5,100 |
+| D02 | 1/2 六 | 布拉格城堡區 | 7,000 |
+| D03 | 1/3 日 | 猶太區＋DOX＋Letná | 4,400 |
+| D04 | 1/4 一 | 布拉格市中心＋高堡 | 5,200 |
+| D05 | 1/5 二 | Prague→Český Krumlov | 4,200–4,350 |
+| D06 | 1/6 三 | CK→Salzburg（三王節） | 2,550 |
+| D07 | 1/7 四 | 薩爾斯堡要塞日 | 5,150 |
+| D08 | 1/8 五 | Hallstatt 一日遊 | 6,600 |
+| D09 | 1/9 六 | Salzburg→Innsbruck | 6,000 |
+| D10 | 1/10 日 | 因斯布魯克雪山日 | 9,800 |
+| D11 | 1/11 一 | Swarovski 水晶世界 | 4,100 |
+| D12 | 1/12 二 | Innsbruck→Vienna→Budapest | 2,750 |
+| D13 | 1/13 三 | Budapest | 9,300 |
+| D14 | 1/14 四 | Budapest→Vienna | 7,950 |
+| D15 | 1/15 五 | Vienna 兩宮 | 9,000 |
+| D16 | 1/16 六 | Vienna 回程 | 2,500 |
+| **16 天每日小計** | | | **約 91,675** |
+| 固定費用（機票＋15 晚住宿＋CK Shuttle＋MOYA＋4 段 ÖBB＋當地稅） | | | 133,154 |
+| 保險＋eSIM＋雜費 | | | 6,500 |
+| **總計** | | | **約 NT$231,329** |
+
+- 對照：Gemini 版總計 NT$231,604（優化後少約 NT$275，主因 D06 午餐改吃 CK 備糧省 NT$1,250，D09 午餐改 Stiftskeller 多 NT$750，D05 加買 1/6 午餐多約 NT$225）。
+- ⚠️ 數字差異待查：Gemini 對話後段 HTML v2 摘要寫總計約 NT$232,504，與文字版 NT$231,604 差 NT$900；本表以文字版 NT$231,604 為準，差異原因待查（可能是 HTML 版計入某項升級或不同匯率）。先前寫「Manus 版總計 NT$232,504」可能誤植，Manus 版總計待再核對。
+- 預算 NT$250,000，優化後餘約 NT$18,671。
+- 另計（未含在總計內）：D04 國家博物館門票（若進館，雙人約 NT$1,058）；D02 奢華升級 420／Fly Vista（約多 NT$1,200–2,500）；D13 升級 TwentySix（約多 NT$1,000）；D10 走 Stubai 路線（D10 約 NT$7,600＋公車票，D11 另加約 NT$2,720）。
+
+---
+
+## 出發前待辦總表（行程全部定案後一起處理，不要先買、不要催）
+
+### 🎟️ 交通票券
+1. 1/5 RegioJet 巴士（Prague → Český Krumlov，目標 10:00 早班，Na Knížecí 上車、Špičák 下車，約 250 CZK／人；FlixBus 備案）——還沒買。
+2. 1/12 第一段 Innsbruck → Wien Hbf 車次與發車／抵達時間——以電子票補入；確認抵達後至少留 45–60 分鐘接 RJX63（13:40）；若不足，聯絡 ÖBB／出票方。
+3. 1/8 Hallstatt 火車與 2027 渡船班表、末班船——出發前再查（不可用 2026 班表）；渡船只收現金，備歐元現鈔。
+4. 1/11 Swarovski E-shuttle 時刻——出發前再核（10:15 從 Innsbruck Hbf 搭車，核對 10:20／10:40 班次；憑 48h 卡免費）。
+5. 1/16 回機場：飯店叫 Uber／Bolt 直達 VIE（€42／車，約 25 分鐘），當天叫即可，不用預約；市區鐵路施工至 2027/10/31，S-Bahn／CAT 不可靠，這天不搭火車去機場。
+6. 回程機票 NT$20,270 是否 2 人總價——待向 Gemini 確認。
+7. CK Shuttle voucher——出發前確認已收到（訂單 421926；抵達時間與上下車點以確認信為準）。
+
+### 🍽️ 餐廳訂位與確認
+8. Krčma Šatlava（1/5 18:00 晚餐）——寫信訂位。
+9. Bärenwirt（1/6 18:30 晚餐）——信已於 2026-12-03 00:59 從 brook606700@gmail.com 寄出（問三王節是否開門＋訂位），等對方回信；若沒開，吃備糧或找另一間確認有開的。
+10. weitsicht 12 樓窗邊位（1/9 18:00 晚餐）——提早訂位（週六熱門）。
+11. Aranybástya 景觀桌（1/13 午餐）——訂位要室內靠窗看國會大廈。
+12. Paprika 吉普賽音樂（1/13 晚餐）——訂位並確認當晚樂手。
+13. 國家歌劇院《被出賣的新娘》平價坐票（1/14 19:00，約 €35／人）——預購，越早買越好（未鎖定）。
+14. Plachutta Wollzeile（1/15 晚餐，蜜月最終夜）——必訂位；Pürstner／Gasthaus Pöschl（1/14 歌劇前晚餐）——建議預約。
+15. KRO Kitchen 元旦營業＋訂位（1/1 晚餐）；Lokál Dlouhááá 元旦訂位（1/1 午餐）。
+16. 其餘標註「必訂位」的餐廳（Kuchyň、Výtopna、Terasa U Prince、U Kroka、Café Imperial 等）——出發前一併確認。
+
+### 🎫 景點門票
+17. Schönbrunn State Apartments（€30／人）＋Upper Belvedere（€23／人）時段票（1/15）——先訂時段。
+18. Széchenyi 溫泉門票（1/13，平日現場票 13,200 HUF／人）——現場買票即可，記得自備泳衣、拖鞋與飯店毛巾；Legenda 多瑙河夜遊船（1/13 17:15，€25／人）——出發前確認班次／預訂。
+19. Innsbruck Card 48h（€79／人）——D10 當天早上啟用（走 Nordkette 路線才買；走 Stubai 則不買）。
+20. 漁人堡、Széchenyi、Paprika、Aranybástya——待購／待預約，不宣稱已訂。
+
+### ✅ 出發前 48–72 小時再查
+21. D10／D11 天氣（48 小時氣象定雪山／水晶世界互換）＋Nordkette／Stubai 纜車公告、Top of Tyrol 開放。
+22. 要塞纜車（1/7）營運與排隊；Hallstatt 渡船末班船；各餐廳 2027/1 特別營業時間。
+23. BudapestGO 24h 券（2,750 HUF／人，1/13 09:30 啟用，用到 1/14 早上）——當天 App 買。
