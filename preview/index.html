@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#f7f1e3" />
+  <title>Brook & Cherry｜2027 中歐冬季蜜月</title>
+  <meta name="description" content="Brook & Cherry 2027 中歐冬季蜜月｜16 天 15 夜，走過捷克、奧地利與匈牙利。每日手繪地圖、旅程總覽與出發前重要提醒。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --paper: #f7f1e3;
+      --paper-card: #fffcf5;
+      --paper-soft: #efe6d3;
+      --ink: #3c291d;
+      --muted: #765c4a;
+      --terracotta: #c85b42;
+      --terracotta-dark: #a6432d;
+      --sage: #6a8262;
+      --sage-soft: #e8eee3;
+      --gold: #b88c4a;
+      --border: rgba(130, 96, 68, .22);
+      --shadow: 0 14px 36px rgba(60, 41, 29, .10);
+      --radius: 20px;
+      --max: 1120px;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html { scroll-behavior: smooth; scroll-padding-top: 92px; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background-color: var(--paper);
+      background-image:
+        radial-gradient(circle at 12% 8%, rgba(200,91,66,.07), transparent 32%),
+        radial-gradient(circle at 87% 18%, rgba(106,130,98,.09), transparent 34%),
+        radial-gradient(circle at 50% 90%, rgba(184,140,74,.07), transparent 45%);
+      font-family: "Noto Sans TC", system-ui, -apple-system, sans-serif;
+      line-height: 1.7;
+    }
+    a { color: inherit; }
+    button, input { font: inherit; }
+    .wrap { width: min(var(--max), calc(100% - 32px)); margin: 0 auto; }
+    .topbar {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(247,241,227,.92);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+    }
+    .topbar-inner { min-height: 62px; display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; min-width: 0; }
+    .brand-mark {
+      width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center;
+      background: var(--terracotta); color: #fffaf1; font-family: "LXGW WenKai TC", serif;
+      font-size: 13px; font-weight: 700; flex-shrink: 0; box-shadow: 0 4px 12px rgba(200,91,66,.22);
+    }
+    .brand-name { font-family: "LXGW WenKai TC", serif; font-weight: 700; font-size: 17px; white-space: nowrap; }
+    .brand-sub { display: block; font: 10px/1.2 "Noto Sans TC", sans-serif; letter-spacing: .13em; color: var(--muted); }
+    .nav { display: flex; gap: 5px; align-items: center; overflow-x: auto; scrollbar-width: none; }
+    .nav::-webkit-scrollbar { display: none; }
+    .nav a { text-decoration: none; white-space: nowrap; color: var(--muted); font-size: 12px; font-weight: 700; padding: 7px 10px; border-radius: 999px; }
+    .nav a:hover { background: var(--paper-soft); color: var(--ink); }
+    .nav .nav-main { background: var(--ink); color: var(--paper-card); }
+    .hero { padding: 42px 0 28px; }
+    .hero-grid { display: grid; grid-template-columns: minmax(0,1.2fr) minmax(280px,.8fr); gap: 30px; align-items: center; }
+    .eyebrow { color: var(--terracotta); font-size: 11px; font-weight: 800; letter-spacing: .22em; text-transform: uppercase; display: flex; align-items: center; gap: 9px; }
+    .eyebrow:before { content: ""; width: 28px; height: 1px; background: var(--terracotta); }
+    h1, h2, h3, .script { font-family: "LXGW WenKai TC", "Noto Serif TC", serif; }
+    h1 { margin: 12px 0 10px; font-size: clamp(36px,6vw,66px); line-height: 1.14; letter-spacing: -.035em; font-weight: 700; }
+    h1 .amp { color: var(--terracotta); font-style: italic; }
+    .hero-lead { max-width: 600px; margin: 0; font-size: 15px; color: var(--muted); line-height: 1.9; }
+    .hero-date { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+    .date-pill { border: 1px solid var(--border); border-radius: 999px; background: rgba(255,252,245,.72); color: var(--muted); padding: 6px 12px; font-size: 12px; font-weight: 700; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 23px; }
+    .btn { display: inline-flex; justify-content: center; align-items: center; gap: 8px; border: 1px solid var(--border); border-radius: 999px; padding: 10px 17px; text-decoration: none; font-size: 13px; font-weight: 800; background: var(--paper-card); color: var(--ink); transition: .18s ease; }
+    .btn:hover { transform: translateY(-2px); border-color: var(--terracotta); }
+    .btn-primary { color: #fffaf2; background: var(--terracotta); border-color: var(--terracotta); box-shadow: 0 7px 18px rgba(200,91,66,.2); }
+    .btn-primary:hover { background: var(--terracotta-dark); color: #fff; }
+    .hero-art { position: relative; max-width: 390px; margin: 0 auto; padding: 11px; background: var(--paper-card); border: 1px solid var(--border); border-radius: 24px; box-shadow: var(--shadow); transform: rotate(1.2deg); }
+    .hero-art img { display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover; border-radius: 15px; background: var(--paper-soft); }
+    .art-caption { display: flex; justify-content: space-between; gap: 10px; align-items: center; padding: 11px 4px 2px; font-size: 11px; font-weight: 700; color: var(--muted); }
+    .art-caption strong { color: var(--ink); font-family: "LXGW WenKai TC", serif; font-size: 15px; }
+    .stamp { position: absolute; top: -15px; right: -16px; border: 1px solid rgba(106,130,98,.55); border-radius: 50%; width: 76px; height: 76px; display: grid; place-items: center; color: var(--sage); background: rgba(247,241,227,.95); font: 700 11px/1.35 "LXGW WenKai TC", serif; text-align: center; transform: rotate(9deg); }
+    .stats { display: grid; grid-template-columns: repeat(4,1fr); border: 1px solid var(--border); border-radius: 18px; background: rgba(255,252,245,.72); margin-top: 34px; overflow: hidden; }
+    .stat { padding: 15px 12px; text-align: center; border-right: 1px solid var(--border); }
+    .stat:last-child { border-right: 0; }
+    .stat b { display: block; font: 700 27px/1.2 "LXGW WenKai TC", serif; color: var(--terracotta); }
+    .stat span { color: var(--muted); font-size: 11px; font-weight: 700; }
+    .section { padding: 48px 0; }
+    .section-head { display: flex; align-items: end; justify-content: space-between; gap: 18px; margin-bottom: 20px; }
+    .kicker { color: var(--terracotta); font-size: 10px; font-weight: 800; letter-spacing: .2em; }
+    h2 { margin: 3px 0 0; font-size: clamp(25px,3.4vw,36px); line-height: 1.3; }
+    .section-note { max-width: 470px; margin: 0; color: var(--muted); font-size: 12px; }
+    .route-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 13px; }
+    .route-card { position: relative; overflow: hidden; border: 1px solid var(--border); border-radius: 17px; min-height: 172px; background: var(--paper-card); box-shadow: 0 7px 20px rgba(60,41,29,.055); }
+    .route-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .22; filter: saturate(.75); }
+    .route-card:after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg,rgba(255,252,245,.98) 0%,rgba(255,252,245,.88) 58%,rgba(255,252,245,.36) 100%); }
+    .route-content { position: relative; z-index: 1; padding: 17px; min-height: 172px; display: flex; flex-direction: column; align-items: flex-start; }
+    .route-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; width: 100%; }
+    .route-day { color: var(--terracotta); font-size: 10px; font-weight: 800; letter-spacing: .1em; }
+    .route-flag { font-size: 17px; }
+    .route-card h3 { margin: 7px 0 2px; font-size: 21px; line-height: 1.25; }
+    .route-card p { margin: 0; color: var(--muted); font-size: 11.5px; }
+    .hotel-name { margin-top: auto !important; padding-top: 11px; color: var(--ink) !important; font-weight: 700; }
+    .route-card .daytrip { color: var(--sage) !important; font-weight: 800; }
+    .map-banner { margin-top: 18px; border-radius: 18px; padding: 20px 22px; background: var(--ink); color: #fffaf1; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .map-banner h3 { margin: 0 0 3px; font-size: 20px; }
+    .map-banner p { margin: 0; font-size: 12px; color: rgba(255,250,241,.72); }
+    .map-banner .btn { flex-shrink: 0; background: #fffaf1; color: var(--ink); border-color: #fffaf1; }
+    .paper-panel { border: 1px solid var(--border); border-radius: var(--radius); background: rgba(255,252,245,.78); box-shadow: 0 8px 24px rgba(60,41,29,.045); }
+    .notice-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 13px; }
+    .notice { padding: 19px; position: relative; }
+    .notice-top { display: flex; align-items: center; gap: 9px; margin-bottom: 8px; }
+    .notice-icon { width: 34px; height: 34px; display: grid; place-items: center; background: var(--paper-soft); border-radius: 11px; font-size: 17px; flex-shrink: 0; }
+    .notice h3 { font-size: 18px; margin: 0; }
+    .notice p { font-size: 12.5px; color: var(--muted); margin: 0; line-height: 1.75; }
+    .notice .status { margin-left: auto; font-size: 10px; font-weight: 800; padding: 3px 8px; border-radius: 999px; color: var(--sage); background: var(--sage-soft); white-space: nowrap; }
+    .notice.warn .status { color: var(--terracotta-dark); background: #f8e8e1; }
+    .notice a { color: var(--terracotta-dark); font-weight: 700; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    .notice.wide { grid-column: 1/-1; }
+    .focus-strip { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; margin-top: 14px; }
+    .focus { background: var(--sage-soft); border: 1px solid rgba(106,130,98,.16); border-radius: 16px; padding: 15px; }
+    .focus:nth-child(2) { background: #f8ece5; border-color: rgba(200,91,66,.13); }
+    .focus:nth-child(3) { background: #f3eddf; border-color: rgba(184,140,74,.18); }
+    .focus b { display: block; font-size: 12px; margin-bottom: 4px; }
+    .focus p { margin: 0; font-size: 11.5px; color: var(--muted); }
+    .todo-layout { display: grid; grid-template-columns: minmax(0,1.3fr) minmax(250px,.7fr); gap: 16px; align-items: start; }
+    .todo-box { padding: 21px; }
+    .todo-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+    .todo-heading h3 { margin: 0; font: 700 21px "LXGW WenKai TC", serif; }
+    .todo-count { color: var(--terracotta); font-size: 12px; font-weight: 800; white-space: nowrap; }
+    .progress { height: 7px; background: var(--paper-soft); border-radius: 99px; overflow: hidden; margin-bottom: 15px; }
+    .progress span { display: block; height: 100%; width: 0; background: var(--sage); border-radius: inherit; transition: width .2s ease; }
+    .todo-group-title { color: var(--terracotta); font-size: 10px; font-weight: 800; letter-spacing: .16em; margin: 16px 0 7px; }
+    .todo-item { display: flex; align-items: flex-start; gap: 10px; padding: 10px 0; border-bottom: 1px dashed rgba(130,96,68,.17); font-size: 12.5px; color: var(--ink); }
+    .todo-item:last-child { border-bottom: 0; }
+    .todo-item input { accent-color: var(--sage); width: 17px; height: 17px; margin: 2px 0 0; flex-shrink: 0; cursor: pointer; }
+    .todo-item small { display: block; color: var(--muted); font-size: 10.5px; margin-top: 2px; line-height: 1.5; }
+    .todo-item.done .todo-text { color: #8a8a7d; text-decoration: line-through; }
+    .side-note { padding: 20px; background: var(--paper-card); }
+    .side-note h3 { margin: 0 0 8px; font-size: 20px; }
+    .side-note p { margin: 0 0 12px; color: var(--muted); font-size: 12px; }
+    .side-note ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 11.5px; }
+    .side-note li { margin: 7px 0; }
+    .timeline { display: grid; grid-template-columns: repeat(4,1fr); gap: 10px; }
+    .time-card { padding: 16px; }
+    .time-card .date { color: var(--terracotta); font-size: 10px; font-weight: 800; letter-spacing: .12em; }
+    .time-card h3 { font-size: 17px; margin: 5px 0; }
+    .time-card p { margin: 0; color: var(--muted); font-size: 11px; }
+    .source-note { margin-top: 18px; padding: 14px 17px; color: var(--muted); font-size: 10.5px; line-height: 1.8; }
+    .source-note a { color: var(--terracotta-dark); font-weight: 700; text-underline-offset: 3px; }
+    footer { border-top: 1px solid var(--border); padding: 25px 16px 34px; text-align: center; color: var(--muted); font-size: 11px; }
+    footer strong { display: block; color: var(--ink); font: 700 18px "LXGW WenKai TC", serif; margin-bottom: 3px; }
+    .top-link { position: fixed; right: 17px; bottom: 17px; z-index: 30; width: 42px; height: 42px; display: grid; place-items: center; border-radius: 50%; text-decoration: none; color: #fff; background: var(--terracotta); box-shadow: 0 7px 18px rgba(60,41,29,.2); opacity: .92; }
+    @media (max-width: 850px) {
+      .hero-grid { grid-template-columns: minmax(0,1fr) minmax(220px,.72fr); gap: 20px; }
+      .route-grid { grid-template-columns: repeat(2,1fr); }
+      .timeline { grid-template-columns: repeat(2,1fr); }
+    }
+    @media (max-width: 640px) {
+      .wrap { width: min(100% - 24px, var(--max)); }
+      .topbar-inner { display: block; padding: 9px 0 7px; }
+      .brand { margin-bottom: 7px; }
+      .nav { margin: 0 -2px; }
+      .nav a { padding: 6px 9px; font-size: 11px; }
+      .hero { padding: 28px 0 18px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 22px; }
+      .hero-art { width: min(78%,320px); }
+      h1 { font-size: 43px; }
+      .hero-lead { font-size: 13px; }
+      .stats { margin-top: 23px; }
+      .stat { padding: 12px 5px; }
+      .stat b { font-size: 22px; }
+      .stat span { font-size: 9.5px; }
+      .section { padding: 34px 0; }
+      .section-head { display: block; }
+      .section-note { margin-top: 7px; }
+      .route-grid { grid-template-columns: 1fr 1fr; gap: 9px; }
+      .route-card, .route-content { min-height: 155px; }
+      .route-content { padding: 13px; }
+      .route-card h3 { font-size: 17px; }
+      .route-card p { font-size: 10px; }
+      .hotel-name { font-size: 10px !important; }
+      .map-banner { display: block; padding: 18px; }
+      .map-banner .btn { margin-top: 13px; }
+      .notice-grid { grid-template-columns: 1fr; }
+      .notice.wide { grid-column: auto; }
+      .notice { padding: 16px; }
+      .focus-strip { grid-template-columns: 1fr; }
+      .todo-layout { grid-template-columns: 1fr; }
+      .todo-box { padding: 17px; }
+      .timeline { grid-template-columns: 1fr 1fr; }
+      .time-card { padding: 13px; }
+      .time-card h3 { font-size: 15px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *:before, *:after { transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top" aria-label="回到首頁">
+        <span class="brand-mark">B&C</span>
+        <span><span class="brand-name">Brook <span style="color:var(--terracotta)">♡</span> Cherry</span><span class="brand-sub">EUROPE · WINTER HONEYMOON</span></span>
+      </a>
+      <nav class="nav" aria-label="網站導覽">
+        <a href="#route">旅程路線</a>
+        <a href="#important">重要提醒</a>
+        <a href="#checklist">出發檢查</a>
+        <a href="#decision">行程關鍵點</a>
+        <a class="nav-main" href="../itinerary.html">每日手繪地圖 ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div>
+            <div class="eyebrow">A little winter, a lifetime together</div>
+            <h1>2027 中歐<br /><span class="amp">冬季</span>蜜月旅行</h1>
+            <p class="hero-lead">從布拉格的紅色屋頂出發，走進雪色山城、湖畔小鎮與多瑙河夜色。這是一趟為兩個人留下的 16 天旅程，也是一份可以隨身查看的旅行手冊。</p>
+            <div class="hero-date">
+              <span class="date-pill">2027.01.01 — 01.16</span>
+              <span class="date-pill">🇨🇿 捷克</span>
+              <span class="date-pill">🇦🇹 奧地利</span>
+              <span class="date-pill">🇭🇺 匈牙利</span>
+            </div>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="../itinerary.html">🗺️ 開始每日行程</a>
+              <a class="btn" href="#important">先看重要提醒 ↓</a>
+            </div>
+          </div>
+          <div class="hero-art">
+            <img src="https://brook606700.github.io/2027EURO/maps/day01.jpg" alt="Day 1 布拉格手繪水彩行程地圖" />
+            <span class="stamp">16 DAYS<br />15 NIGHTS<br />♡ TOGETHER</span>
+            <div class="art-caption"><strong>冬日的第一站 · 布拉格</strong><span>DAY 01 / 16</span></div>
+          </div>
+        </div>
+        <div class="stats" aria-label="旅程摘要">
+          <div class="stat"><b>16</b><span>旅行天數</span></div>
+          <div class="stat"><b>15</b><span>住宿夜數</span></div>
+          <div class="stat"><b>3</b><span>國家</span></div>
+          <div class="stat"><b>6</b><span>住宿城市</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="route">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="kicker">THE ROUTE</div><h2>一路往西，收藏六座城市</h2></div>
+          <p class="section-note">以六個住宿據點串起 16 天旅程；哈爾施塔特安排為薩爾斯堡出發的一日往返，不在當地過夜。</p>
+        </div>
+        <div class="route-grid">
+          <article class="route-card"><img src="https://brook606700.github.io/2027EURO/maps/day01.jpg" alt="" /><div class="route-content"><div class="route-top"><span class="route-day">DAY 01 — 04 · 4 NIGHTS</span><span class="route-flag">🇨🇿</span></div><h3>布拉格 Prague</h3><p>紅屋頂、舊城、查理大橋</p><p class="hotel-name">Hotel Royal Prague</p></div></article>
+          <article class="route-card"><img src="https://brook606700.github.io/2027EURO/maps/day05.jpg" alt="" /><div class="route-content"><div class="route-top"><span class="route-day">DAY 05 · 1 NIGHT</span><span class="route-flag">🇨🇿</span></div><h3>庫倫洛夫 Český Krumlov</h3><p>河灣小鎮、彩繪塔、斗篷橋</p><p class="hotel-name">Castle View Apartments</p></div></article>
+          <article class="route-card"><img src="https://brook606700.github.io/2027EURO/maps/day07.jpg" alt="" /><div class="route-content"><div class="route-top"><span class="route-day">DAY 06 — 08 · 3 NIGHTS</span><span class="route-flag">🇦🇹</span></div><h3>薩爾斯堡 Salzburg</h3><p>音樂之城、要塞與湖區</p><p class="hotel-name">arte Hotel Salzburg</p></div></article>
+          <article class="route-card"><img src="https://brook606700.github.io/2027EURO/maps/day08.jpg" alt="" /><div class="route-content"><div class="route-top"><span class="route-day">DAY 08 · DAY TRIP</span><span class="route-flag">🇦🇹</span></div><h3>哈爾施塔特 Hallstatt</h3><p>湖畔雪村、尖塔教堂、湖景散步</p><p class="hotel-name daytrip">當日往返薩爾斯堡</p></div></article>
+          <article class="route-card"><img src="https://brook606700.github.io/2027EURO/maps/day10.jpg" alt="" /><div class="route-content"><div class="route-top"><span class="route-day">DAY 09 — 11 · 3 NIGHTS</span><span class="route-flag">🇦🇹</span></div><h3>因斯布魯克 Innsbruck</h3><p>北鏈山、因河彩色屋、水晶世界</p><p class="hotel-name">aDLERS Innsbruck</p></div></article>
+          <article class="route-card"><img src="https://brook606700.github.io/2027EURO/maps/day13.jpg" alt="" /><div class="route-content"><div class="route-top"><span class="route-day">DAY 12 — 13 · 2 NIGHTS</span><span class="route-flag">🇭🇺</span></div><h3>布達佩斯 Budapest</h3><p>溫泉、漁人堡、多瑙河夜遊</p><p class="hotel-name">Park Plaza Budapest</p></div></article>
+          <article class="route-card"><img src="https://brook606700.github.io/2027EURO/maps/day14.jpg" alt="" /><div class="route-content"><div class="route-top"><span class="route-day">DAY 14 — 16 · 2 NIGHTS</span><span class="route-flag">🇦🇹</span></div><h3>維也納 Vienna</h3><p>歌劇、皇宮、美景宮，旅程終章</p><p class="hotel-name">Hotel Am Konzerthaus MGallery</p></div></article>
+        </div>
+        <div class="map-banner">
+          <div><h3>16 天，每一天都有一張手繪地圖</h3><p>景點順序、當日導航、下榻飯店與防雷貼士集中在每日地圖集。</p></div>
+          <a class="btn" href="../itinerary.html">瀏覽 16 天地圖集 ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="important">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="kicker">BEFORE YOU GO</div><h2>出發前，這幾件事最重要</h2></div>
+          <p class="section-note">以下依 2026/12/13 可取得的最新資料整理。涉及邊境、航空與班表的規則可能變動，出發前請再以官方公告與票券為準。</p>
+        </div>
+        <div class="notice-grid">
+          <article class="paper-panel notice warn">
+            <div class="notice-top"><span class="notice-icon">🛂</span><h3>護照與申根入境</h3><span class="status">出發前確認</span></div>
+            <p>台灣普通護照須含身分證字號；護照簽發未滿 10 年，並且在預定離開申根區後仍至少有效 3 個月。首次從布拉格進入申根時，EES 已全面運作，可能需要拍攝臉部照片及採集指紋，請預留入境時間。<br /><a href="https://www.eeas.europa.eu/taiwan/travel-study_en" target="_blank" rel="noopener">台灣旅客申根規定</a>　·　<a href="https://travel-europe.europa.eu/ees/faq" target="_blank" rel="noopener">EES 官方說明</a></p>
+          </article>
+          <article class="paper-panel notice warn">
+            <div class="notice-top"><span class="notice-icon">🇪🇺</span><h3>ETIAS 最新狀態</h3><span class="status">持續追蹤</span></div>
+            <p>截至 2026/12/13，歐盟 ETIAS 官方網站仍顯示「尚未開始運作、尚未受理申請」。出發前再查一次官方頁面；未正式開放前不要在第三方網站付費申請或提供護照資料。<br /><a href="https://travel-europe.europa.eu/en/etias/faq" target="_blank" rel="noopener">ETIAS 官方 FAQ</a></p>
+          </article>
+          <article class="paper-panel notice warn">
+            <div class="notice-top"><span class="notice-icon">🔋</span><h3>中國轉機段：行動電源</h3><span class="status">務必檢查</span></div>
+            <p>回程包含西安 → 上海的中國境內航段。中國民航局現行公告禁止攜帶沒有 CCC 標誌、標誌不清晰或屬召回批次的行動電源搭乘境內航班。出發前確認標誌清楚、型號未列入召回；並再次核對最新規定與航空公司要求。<br /><a href="https://www.caac.gov.cn/English/News/202507/t20250709_227894.html" target="_blank" rel="noopener">中國民航局公告</a></p>
+          </article>
+          <article class="paper-panel notice warn">
+            <div class="notice-top"><span class="notice-icon">🧳</span><h3>托運行李額度</h3><span class="status">仍待核對</span></div>
+            <p>目前訂位資料顯示兩位旅客各有 1 件托運行李，但摘要未顯示每件重量上限。請以實際承運航空公司的電子機票／行李規則確認公斤數、尺寸及是否直掛台北；不要只憑訂位平台摘要判斷。</p>
+          </article>
+          <article class="paper-panel notice">
+            <div class="notice-top"><span class="notice-icon">🧾</span><h3>歐盟退稅：文件分開、離境驗證</h3><span class="status">機場辦理</span></div>
+            <p>捷克、奧地利、匈牙利的退稅單依購買店家及退稅公司分別保管，不是三國共用一張退稅單。最後由維也納離開歐盟前，須完成海關出口驗證；托運行李內的商品先驗證再托運，手提行李商品依機場指示於安檢後／登機門附近驗證。發票、退稅單與商品要能互相對應。<br /><a href="https://europa.eu/youreurope/citizens/consumers/shopping/vat/" target="_blank" rel="noopener">EU 退稅規則</a>　·　<a href="https://viennaairport.com/en/passengers/airport/vat_refund" target="_blank" rel="noopener">維也納機場退稅流程</a></p>
+          </article>
+          <article class="paper-panel notice">
+            <div class="notice-top"><span class="notice-icon">💳</span><h3>刷卡與現金</h3><span class="status">旅途中留意</span></div>
+            <p>捷克刷卡選 CZK、匈牙利選 HUF、奧地利選 EUR；刷卡機若詢問要以台幣或當地幣別結帳，選當地幣別並拒絕 DCC 動態匯率。仍準備少量歐元現金，薩爾斯堡 Augustiner Bräustübl 等店家只收現金。</p>
+          </article>
+          <article class="paper-panel notice">
+            <div class="notice-top"><span class="notice-icon">🧤</span><h3>冬季山區裝備</h3><span class="status">隨身準備</span></div>
+            <p>因斯布魯克北鏈山海拔高，準備防風保暖層、手套、毛帽、太陽眼鏡與防滑鞋底。布達佩斯溫泉日記得帶泳衣、拖鞋及快乾毛巾；相機與手機低溫耗電較快，可多備一顆符合航規的備用電池。</p>
+          </article>
+          <article class="paper-panel notice">
+            <div class="notice-top"><span class="notice-icon">📱</span><h3>網路、票券與離線備份</h3><span class="status">出發前整理</span></div>
+            <p>歐盟 SIM 已購買，出發前先確認啟用方式、流量與漫遊範圍。把 ÖBB 電子票、住宿確認、餐廳訂位、保險保單及回程登機資料存入手機離線檔案；Google Maps 收藏點與重要地址也先下載離線備用。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="checklist">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="kicker">CHECK BEFORE DEPARTURE</div><h2>出發前檢查清單</h2></div>
+          <p class="section-note">勾選狀態會保存在目前瀏覽器，方便兩人出發前逐項確認；不會回傳網站，也不會寫入公開行程資料。</p>
+        </div>
+        <div class="todo-layout">
+          <div class="paper-panel todo-box">
+            <div class="todo-heading"><h3>還需要完成／再確認</h3><span class="todo-count" id="todoCount">0 / 10 已完成</span></div>
+            <div class="progress"><span id="todoProgress"></span></div>
+            <div class="todo-group-title">優先處理 · 近期有期限</div>
+            <label class="todo-item"><input class="todo-check" type="checkbox" data-id="hallstatt" /><span class="todo-text">12/15 複核 Hallstatt 2027 火車、渡船新班表並決定購票方式<small>目前班表仍屬暫定；Attnang-Puchheim 轉乘時間很短，請確認月台與備案。14:45 巴士回程路線也要查當日公告。</small></span></label>
+            <label class="todo-item"><input class="todo-check" type="checkbox" data-id="insurance" /><span class="todo-text">完成旅平險投保並下載電子保單<small>目前紀錄為尚未付款；核對海外醫療、緊急救援、行程延誤與法定傳染病保障條款。</small></span></label>
+            <label class="todo-item"><input class="todo-check" type="checkbox" data-id="dinner" /><span class="todo-text">確認 1/6 三王節薩爾斯堡晚餐最終店家與訂位回覆<small>假日店家營業與回信狀態需再次確認；不要把行程表上的餐廳名稱直接當成已訂位。</small></span></label>
+            <label class="todo-item"><input class="todo-check" type="checkbox" data-id="arany" /><span class="todo-text">12/30 起預訂 1/13 Aranybástya 午餐<small>規劃時間 12:00、兩位；偏好室內靠窗座位。尚未取得確認前保持待訂狀態。</small></span></label>
+            <div class="todo-group-title">出發前整理</div>
+            <label class="todo-item"><input class="todo-check" type="checkbox" data-id="baggage" /><span class="todo-text">確認兩件托運行李各自的公斤數與尺寸限制<small>每位旅客各 1 件；目前訂位摘要沒有顯示重量上限。</small></span></label>
+            <label class="todo-item"><input class="todo-check" type="checkbox" data-id="obb" /><span class="todo-text">把 ÖBB 電子車票及所有訂位憑證下載到手機離線資料夾<small>尤其 1/9 Salzburg → Innsbruck，以及 1/12 Innsbruck → Wien → Budapest 的車票。</small></span></label>
+            <label class="todo-item"><input class="todo-check" type="checkbox" data-id="powerbank" /><span class="todo-text">檢查回程中國境內段使用的行動電源 CCC 標誌與型號<small>標誌須清楚，並於出發前再查中國民航局最新限制及召回清單。</small></span></label>
+            <label class="todo-item"><input class="todo-check" type="checkbox" data-id="entry" /><span class="todo-text">出發前再次確認護照效期、EES／ETIAS 最新狀態<small>尤其 ETIAS 以歐盟官方網站當日公告為準，不使用非官方代辦網站。</small></span></label>
+            <label class="todo-item"><input class="todo-check" type="checkbox" data-id="refund" /><span class="todo-text">整理各國 Tax Free 表單、原始發票與退稅商品<small>按店家／退稅公司分袋，維也納離開 EU 前完成海關出口驗證。</small></span></label>
+            <label class="todo-item"><input class="todo-check" type="checkbox" data-id="sim" /><span class="todo-text">測試歐盟 SIM 啟用方式，並下載離線地圖<small>SIM 已購買；確認何時啟用、漫遊涵蓋及手機雙卡設定。</small></span></label>
+          </div>
+          <aside class="paper-panel side-note">
+            <h3>旅途中三個決策提醒</h3>
+            <p>這些不是固定行程，而是為了避免天候、交通或預約延誤影響後面的安排。</p>
+            <ul>
+              <li><strong>1/8｜因斯布魯克天氣決策</strong><br />查看未來 48 小時預報，決定 1/10 北鏈山與 1/11 水晶世界是否互換；晚餐預約不動。</li>
+              <li><strong>1/13｜布達佩斯遊船</strong><br />16:15 左右離開布達城區，前往碼頭準備 17:20 夜遊船；不要把漁人堡行程拖到最後一刻。</li>
+              <li><strong>1/14｜維也納歌劇夜</strong><br />先回飯店換裝，再 17:30 用餐；18:25 前離開餐廳，預留寄放大衣與入場時間，19:00 歌劇開演。</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="decision">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="kicker">DON'T MISS THESE</div><h2>幾個容易踩雷的日子</h2></div>
+          <p class="section-note">每日完整景點、交通順序與 Google Maps 定位仍以 16 天地圖集為主；這裡只保留最容易影響整天節奏的提醒。</p>
+        </div>
+        <div class="timeline">
+          <article class="paper-panel time-card"><div class="date">JAN 02 · DAY 02</div><h3>布拉格城堡冬季時間</h3><p>聖維特大教堂冬季 09:00–16:00；城堡區行程不要排到 15:30 之後，保留安全緩衝。</p></article>
+          <article class="paper-panel time-card"><div class="date">JAN 06 · DAY 06</div><h3>三王節假日</h3><p>奧地利商店與超市多休息，前一天先備好午餐與飲水；晚餐以實際確認回覆為準。</p></article>
+          <article class="paper-panel time-card"><div class="date">JAN 08 · DAY 08</div><h3>Hallstatt 交通不能想當然</h3><p>火車轉渡船與回程巴士班表需依最新公告；目前票券及班次規劃仍有待複核。</p></article>
+          <article class="paper-panel time-card"><div class="date">JAN 10–11 · DAY 10–11</div><h3>北鏈山看天氣</h3><p>山頂能見度決定先走哪一天；若遇大霧或強風，與水晶世界行程互換。</p></article>
+          <article class="paper-panel time-card"><div class="date">JAN 13 · DAY 13</div><h3>多瑙河夜遊船</h3><p>17:20 船班是當晚節奏核心；提前離開城堡區，留出走到碼頭與排隊時間。</p></article>
+          <article class="paper-panel time-card"><div class="date">JAN 14 · DAY 14</div><h3>歌劇院遲到風險</h3><p>用餐後要準時離席；大衣寄放及進場緩衝先安排好，不要把晚餐吃得太晚。</p></article>
+          <article class="paper-panel time-card"><div class="date">JAN 15 · DAY 15</div><h3>美泉宮離場時間</h3><p>依最新版行程，約 11:25–11:30 離開宮殿，才能接上 12:15 的 Vollpension 午餐。</p></article>
+          <article class="paper-panel time-card"><div class="date">JAN 16 · DAY 16</div><h3>回程機場與退稅</h3><p>08:30 專車前往 VIE；托運商品先做出口驗證，再辦理托運與後續登機流程。</p></article>
+        </div>
+        <div class="focus-strip">
+          <div class="focus"><b>交通票券不要太早啟用</b><p>布拉格、布達佩斯與維也納的市區票券要依跨日使用範圍計算啟用時間，購買前再核對有效期與票種。</p></div>
+          <div class="focus"><b>訂位確認信才是準據</b><p>餐廳、遊船及付費景點的訂位狀態，以最新確認信／電子票為準；行程表的標籤只是整理提示。</p></div>
+          <div class="focus"><b>冬季交通預留彈性</b><p>雪、結冰、列車月台變更與山區纜車停駛都有可能發生；重要轉乘不要用滿每一分鐘。</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:8px">
+      <div class="wrap">
+        <div class="paper-panel source-note">
+          <strong>資料基準日：2026/12/13。</strong> 重要法規與機場流程參考歐盟官方、歐盟駐台機構、中國民航局及維也納機場公告。此頁是旅程整理工具，不取代航空公司、鐵路、景點或餐廳當日公告；若票券、確認信與此頁文字不同，以最新正式憑證為準。<br />
+          官方查詢：<a href="https://www.eeas.europa.eu/taiwan/travel-study_en" target="_blank" rel="noopener">EU Taiwan Travel</a> · <a href="https://travel-europe.europa.eu/en/etias/faq" target="_blank" rel="noopener">ETIAS</a> · <a href="https://travel-europe.europa.eu/ees/faq" target="_blank" rel="noopener">EES</a> · <a href="https://www.caac.gov.cn/English/News/202507/t20250709_227894.html" target="_blank" rel="noopener">CAAC</a> · <a href="https://viennaairport.com/en/passengers/airport/vat_refund" target="_blank" rel="noopener">Vienna Airport VAT Refund</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <strong>Brook <span style="color:var(--terracotta)">♡</span> Cherry</strong>
+    2027 中歐冬季蜜月 · 2027.01.01 — 01.16<br />
+    Made with love, maps & a little winter magic.
+  </footer>
+  <a class="top-link" href="#top" aria-label="回到頁首">↑</a>
+
+  <script>
+    (function () {
+      const KEY = 'bc-2027-euro-home-checklist-v1';
+      const checks = Array.from(document.querySelectorAll('.todo-check'));
+      const count = document.getElementById('todoCount');
+      const bar = document.getElementById('todoProgress');
+      let saved = {};
+      try { saved = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (_) { saved = {}; }
+      checks.forEach((box) => {
+        box.checked = Boolean(saved[box.dataset.id]);
+        box.closest('.todo-item').classList.toggle('done', box.checked);
+        box.addEventListener('change', () => {
+          saved[box.dataset.id] = box.checked;
+          try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (_) {}
+          box.closest('.todo-item').classList.toggle('done', box.checked);
+          update();
+        });
+      });
+      function update() {
+        const done = checks.filter((box) => box.checked).length;
+        count.textContent = `${done} / ${checks.length} 已完成`;
+        bar.style.width = `${checks.length ? (done / checks.length) * 100 : 0}%`;
+      }
+      update();
+    })();
+  </script>
+</body>
+</html>
