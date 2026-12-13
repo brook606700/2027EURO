@@ -1,9 +1,9 @@
-2027 EURO 中歐蜜月網站檔案檢查｜公開隱私版 v7
-資料基準：2026-12-13
-主頁：index.html（單頁 HTML/CSS/JavaScript）
-地圖：16 天公開景點 Google Maps 動線；不使用舊版含住宿標記地圖
-文件：舊版含個人訂位與住宿資訊的文件已從目前公開分支移除
-部署：GitHub Pages / main / root
-公開版省略：旅客全名、私人聯絡方式、航班編號、PNR、住宿名稱與地址、訂位／訂單代碼、票券識別碼、QR Code、保險識別資料及證件資料。
-住宿：只顯示城市與入住日期，不顯示飯店名稱、地址或訂單資訊。
-互動：每日切換、行程搜尋、Google Maps 公開景點動線、出發清單本機勾選。
+2027EURO public site inventory
+
+/index.html              GitHub Pages single-page app with dynamic 16-day SVG route maps
+/README.md               Site and privacy notes
+/CHANGELOG.md             v7 integration and itinerary update notes
+/SITE_INVENTORY.txt       This inventory
+/.nojekyll                GitHub Pages static-site marker
+
+No private booking confirmations, PNRs, ticket IDs, traveller contact data, identity documents, or flight numbers are included.
