@@ -1,8 +1,10 @@
 2027EURO public site inventory
 
-/index.html              GitHub Pages single-page app with dynamic 16-day SVG route maps
+/index.html              GitHub Pages hand-drawn watercolor 16-day map gallery
+/assets/trip-data.js     16-day itinerary and Google Maps navigation data
+/maps/day01.jpg ~ day16.jpg  Daily hand-drawn watercolor route posters
 /README.md               Site and privacy notes
-/CHANGELOG.md             v7 integration and itinerary update notes
+/CHANGELOG.md             Site revision notes
 /SITE_INVENTORY.txt       This inventory
 /.nojekyll                GitHub Pages static-site marker
 
