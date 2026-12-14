@@ -4,7 +4,7 @@
  if(page==="maps"){
    const cards=[...document.querySelectorAll(".day-card")], buttons=[...document.querySelectorAll("[data-filter]")], search=document.querySelector("#day-search");
    let selected="all";
-   const filter=()=>{const q=(search?.value||"").trim().toLowerCase();let count=0;cards.forEach(c=>{const match=(selected==="all"||c.dataset.city===selected)&&(!q||c.dataset.search.includes(q));c.hidden=!match;if(match)count++;});const n=document.querySelector("#map-count");if(n)n.textContent=count;};
+   const filter=()=>{const q=(search?.value||"").trim().toLowerCase();let count=0;cards.forEach(c=>{const match=(selected==="all"||c.dataset.city===selected)&&(!q||c.dataset.search.includes(q));c.hidden=!match;if(match)count++;});const n=document.querySelector("#map-count");if(n)n.textContent=count;const empty=document.querySelector(".empty-state");if(empty)empty.style.display=count?"none":"block";};
    buttons.forEach(b=>b.addEventListener("click",()=>{selected=b.dataset.filter;buttons.forEach(x=>x.classList.toggle("active",x===b));filter();}));
    search?.addEventListener("input",filter);
    const box=document.querySelector(".lightbox");
