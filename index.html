@@ -3,1006 +3,2581 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>2027 中歐冬季蜜月手繪地圖集 ♡ 16 天水彩全覽</title>
-  <meta name="description" content="2027 中歐冬季蜜月 16 天手繪水彩行程地圖集｜布拉格、庫倫洛夫、薩爾斯堡、哈爾施塔特、因斯布魯克、布達佩斯、維也納" />
+  <title>2027 中歐冬季蜜月旅誌 ♡ 16 天手繪地圖與完整攻略</title>
+  <meta name="description" content="2027.01.01–01.16 中歐冬季蜜月 16 天完整手繪地圖、交通住宿、美食餐廳、冬季行李打包清單與行前防雷攻略。" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700;900&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --paper: #f7f1e3;
-      --paper-card: #fffcf5;
-      --paper-soft: #efe6d3;
-      --ink: #3c291d;
-      --ink-muted: #765c4a;
-      --terracotta: #c85b42;
-      --terracotta-dark: #a6432d;
-      --sage: #6a8262;
-      --gold: #b88c4a;
-      --border: rgba(130, 96, 68, 0.22);
-      --shadow: 0 14px 36px rgba(60, 41, 29, 0.13);
-      --radius: 18px;
+      --bg: #FAF6F0;
+      --bg-soft: #F3ECE1;
+      --surface: #FFFDF9;
+      --surface-2: #F7F1E8;
+      --ink: #1E2D3D;
+      --ink-soft: #546270;
+      --ink-mute: #828E9A;
+      --gold: #C29552;
+      --gold-soft: #EFE3CE;
+      --rose: #B85D4B;
+      --rose-soft: #F7E5E1;
+      --sage: #486E5A;
+      --sage-soft: #E3EFE8;
+      --navy: #243A52;
+      --navy-soft: #E4ECF3;
+      --amber: #B7791F;
+      --amber-soft: #FDF3DF;
+      --border: rgba(30, 45, 61, 0.10);
+      --border-strong: rgba(30, 45, 61, 0.18);
+      --shadow-sm: 0 2px 10px rgba(30, 45, 61, 0.05);
+      --shadow-md: 0 10px 30px rgba(30, 45, 61, 0.08);
+      --shadow-lg: 0 20px 50px rgba(30, 45, 61, 0.14);
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --nav-height: 68px;
+      --bottom-nav-height: 66px;
     }
 
-    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; -webkit-tap-highlight-color: transparent; }
     body {
-      margin: 0;
-      min-height: 100vh;
-      color: var(--ink);
-      font-family: "Noto Sans TC", system-ui, -apple-system, sans-serif;
-      background-color: var(--paper);
+      font-family: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background-color: var(--bg);
       background-image:
-        radial-gradient(circle at 15% 10%, rgba(200, 91, 66, 0.06), transparent 36%),
-        radial-gradient(circle at 85% 20%, rgba(106, 130, 98, 0.08), transparent 40%),
-        radial-gradient(circle at 50% 90%, rgba(184, 140, 74, 0.07), transparent 45%);
+        radial-gradient(circle at 12% 8%, rgba(194, 149, 82, 0.11), transparent 36%),
+        radial-gradient(circle at 88% 12%, rgba(184, 93, 75, 0.09), transparent 34%),
+        radial-gradient(circle at 50% 90%, rgba(72, 110, 90, 0.07), transparent 42%);
+      color: var(--ink);
+      line-height: 1.65;
+      min-height: 100vh;
+      overflow-x: hidden;
     }
 
-    /* Sticky minimalist header */
+    h1, h2, h3, .serif {
+      font-family: "Noto Serif TC", Georgia, serif;
+      letter-spacing: 0.02em;
+    }
+
+    /* ===== Top Navigation Bar ===== */
     .topbar {
       position: sticky;
       top: 0;
-      z-index: 40;
-      background: rgba(247, 241, 227, 0.92);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
+      z-index: 100;
+      height: var(--nav-height);
+      background: rgba(250, 246, 240, 0.90);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border);
     }
-
     .topbar-inner {
-      max-width: 1040px;
+      max-width: 1220px;
+      height: 100%;
       margin: 0 auto;
-      padding: 10px 14px 8px;
-    }
-
-    .brand-row {
+      padding: 0 20px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 8px;
+      gap: 14px;
     }
-
-    .brand-title {
-      display: flex;
-      align-items: baseline;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .brand-title h1 {
-      margin: 0;
-      font-family: "LXGW WenKai TC", serif;
-      font-size: clamp(17px, 2.5vw, 22px);
-      font-weight: 700;
-      letter-spacing: 0.02em;
-      color: var(--ink);
-    }
-
-    .brand-dates {
-      font-size: 12px;
-      color: var(--ink-muted);
-      font-weight: 500;
-    }
-
-    .header-actions {
+    .brand {
       display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+      cursor: pointer;
       flex-shrink: 0;
     }
-
-    .btn-pill {
-      appearance: none;
-      border: 1px solid var(--border);
-      background: var(--paper-card);
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--navy) 0%, #395573 100%);
+      color: #F7E8CC;
+      display: grid;
+      place-items: center;
+      font-family: "Playfair Display", serif;
+      font-weight: 700;
+      font-size: 16px;
+      box-shadow: 0 4px 12px rgba(36, 58, 82, 0.22);
+      flex-shrink: 0;
+    }
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+    .brand-title {
+      font-family: "Noto Serif TC", serif;
+      font-weight: 700;
+      font-size: 15.5px;
       color: var(--ink);
+    }
+    .brand-sub {
+      font-size: 10.5px;
+      color: var(--ink-mute);
+      letter-spacing: 0.05em;
+    }
+
+    .desktop-nav {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      background: rgba(255, 253, 249, 0.78);
+      padding: 4px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      overflow-x: auto;
+    }
+    .nav-btn {
+      border: none;
+      background: transparent;
+      color: var(--ink-soft);
       font-family: inherit;
-      font-size: 12.5px;
-      font-weight: 600;
-      padding: 6px 11px;
+      font-size: 13.5px;
+      font-weight: 500;
+      padding: 8px 13px;
       border-radius: 999px;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
       gap: 5px;
-      transition: all 0.18s ease;
-      text-decoration: none;
+      transition: all 0.2s ease;
       white-space: nowrap;
     }
-
-    .btn-pill:hover {
-      border-color: var(--terracotta);
-      color: var(--terracotta);
-      transform: translateY(-1px);
+    .nav-btn:hover {
+      color: var(--ink);
+      background: rgba(194, 149, 82, 0.12);
+    }
+    .nav-btn.active {
+      background: var(--navy);
+      color: #FFFDF9;
+      box-shadow: 0 4px 12px rgba(36, 58, 82, 0.22);
     }
 
-    .btn-pill.active {
-      background: var(--terracotta);
-      border-color: var(--terracotta);
-      color: #fff;
+    /* ===== Mobile Bottom Tab Bar (6 Tabs) ===== */
+    .mobile-bottom-nav {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 120;
+      background: rgba(255, 253, 249, 0.96);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-top: 1px solid var(--border);
+      padding: 6px 4px calc(6px + env(safe-area-inset-bottom));
+      grid-template-columns: repeat(6, 1fr);
+      gap: 2px;
+      box-shadow: 0 -6px 24px rgba(30, 45, 61, 0.08);
     }
-
-    /* City pills & 16-day strip */
-    .scroll-row {
-      display: flex;
-      gap: 6px;
-      overflow-x: auto;
-      scrollbar-width: none;
-      padding-bottom: 4px;
-    }
-    .scroll-row::-webkit-scrollbar { display: none; }
-
-    .city-chip {
-      border: 1px solid var(--border);
-      background: rgba(255, 252, 245, 0.72);
-      color: var(--ink-muted);
-      font-size: 12px;
-      font-weight: 600;
-      padding: 4px 10px;
-      border-radius: 999px;
-      cursor: pointer;
-      white-space: nowrap;
-      transition: all 0.16s ease;
-    }
-
-    .city-chip:hover { color: var(--ink); border-color: var(--gold); }
-    .city-chip.active {
-      background: var(--ink);
-      color: #fffcf5;
-      border-color: var(--ink);
-    }
-
-    .day-strip {
-      margin-top: 6px;
-      padding-top: 6px;
-      border-top: 1px dashed rgba(130, 96, 68, 0.16);
-    }
-
-    .day-btn {
-      border: 1px solid transparent;
+    .m-nav-btn {
+      border: none;
       background: transparent;
-      color: var(--ink-muted);
+      color: var(--ink-mute);
       font-family: inherit;
-      font-size: 12px;
-      padding: 5px 10px;
-      border-radius: 11px;
+      font-size: 10.5px;
+      font-weight: 500;
+      padding: 6px 1px;
+      border-radius: 10px;
       cursor: pointer;
-      white-space: nowrap;
-      display: inline-flex;
+      display: flex;
       flex-direction: column;
       align-items: center;
-      line-height: 1.15;
-      transition: all 0.16s ease;
+      gap: 2px;
+      transition: all 0.18s ease;
+    }
+    .m-nav-btn .ico { font-size: 17px; line-height: 1; }
+    .m-nav-btn.active {
+      color: var(--navy);
+      font-weight: 700;
+      background: var(--navy-soft);
     }
 
-    .day-btn .d-num { font-weight: 700; font-size: 12.5px; }
-    .day-btn .d-date { font-size: 10.5px; opacity: 0.82; }
-    .day-btn:hover { background: var(--paper-soft); color: var(--ink); }
-    .day-btn.active {
-      background: var(--terracotta);
-      color: #fff;
-      box-shadow: 0 4px 12px rgba(200, 91, 66, 0.28);
-    }
-
-    /* Main container */
-    main {
-      max-width: 1040px;
+    /* ===== Layout Container ===== */
+    .container {
+      max-width: 1220px;
       margin: 0 auto;
-      padding: 16px 14px 48px;
+      padding: 24px 20px 64px;
+    }
+    .tab-panel {
+      display: none;
+      animation: fadeUp 0.26s ease;
+    }
+    .tab-panel.active { display: block; }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
     }
 
-    /* Single Day Poster View */
-    .stage-grid {
+    /* ===== Shared UI Components ===== */
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .section-title {
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .section-desc {
+      font-size: 14px;
+      color: var(--ink-soft);
+      margin-top: 2px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .filter-pill {
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink-soft);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 500;
+      font-family: inherit;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .filter-pill:hover {
+      border-color: var(--gold);
+      color: var(--ink);
+    }
+    .filter-pill.active {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #FFFDF9;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .badge-ok { background: var(--sage-soft); color: var(--sage); }
+    .badge-warn { background: var(--amber-soft); color: var(--amber); }
+    .badge-rose { background: var(--rose-soft); color: var(--rose); }
+    .badge-navy { background: var(--navy-soft); color: var(--navy); }
+    .badge-gold { background: var(--gold-soft); color: #8B6224; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 15px;
+      border-radius: 12px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      white-space: nowrap;
+    }
+    .btn:hover {
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-sm);
+      border-color: var(--gold);
+    }
+    .btn-primary {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #FFFDF9;
+    }
+    .btn-primary:hover {
+      background: #1B2C3E;
+      border-color: #1B2C3E;
+    }
+    .btn-gold {
+      background: linear-gradient(135deg, #C99D5A, #B3833D);
+      border-color: transparent;
+      color: #FFFDF9;
+    }
+    .btn-gold:hover { opacity: 0.94; }
+    .btn-sm { padding: 6px 11px; font-size: 12px; border-radius: 10px; }
+
+    /* ===== TAB 1: HOME ===== */
+    .hero {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      padding: 40px 36px;
+      background:
+        radial-gradient(circle at 85% 20%, rgba(194, 149, 82, 0.28), transparent 45%),
+        radial-gradient(circle at 10% 90%, rgba(184, 93, 75, 0.22), transparent 45%),
+        linear-gradient(135deg, #1E2E40 0%, #2C435B 55%, #374F63 100%);
+      color: #FFFDF9;
+      box-shadow: var(--shadow-lg);
+      margin-bottom: 24px;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(255,255,255,0.08) 1px, transparent 1px);
+      background-size: 24px 24px;
+      pointer-events: none;
+      opacity: 0.45;
+    }
+    .hero-inner {
+      position: relative;
+      z-index: 1;
       display: grid;
-      grid-template-columns: minmax(0, 1fr);
-      gap: 16px;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 253, 249, 0.13);
+      border: 1px solid rgba(255, 253, 249, 0.22);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      color: #F7E8CC;
+      margin-bottom: 14px;
+    }
+    .hero h1 {
+      font-size: clamp(28px, 4vw, 40px);
+      line-height: 1.25;
+      margin-bottom: 12px;
+      font-weight: 900;
+    }
+    .hero p {
+      color: rgba(255, 253, 249, 0.84);
+      font-size: 15px;
+      max-width: 560px;
+      margin-bottom: 22px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .hero-btn-light {
+      background: #FFFDF9;
+      color: var(--navy);
+      border: none;
+    }
+    .hero-btn-ghost {
+      background: rgba(255, 253, 249, 0.12);
+      color: #FFFDF9;
+      border: 1px solid rgba(255, 253, 249, 0.28);
+    }
+    .hero-btn-ghost:hover { background: rgba(255, 253, 249, 0.22); border-color: rgba(255,253,249,0.5); }
+
+    .countdown-box {
+      background: rgba(255, 253, 249, 0.10);
+      border: 1px solid rgba(255, 253, 249, 0.20);
+      backdrop-filter: blur(10px);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      text-align: center;
+    }
+    .countdown-label {
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      color: #F3DEC0;
+      margin-bottom: 6px;
+    }
+    .countdown-num {
+      font-family: "Playfair Display", serif;
+      font-size: 46px;
+      font-weight: 700;
+      line-height: 1.1;
+      color: #FFFDF9;
+    }
+    .countdown-sub {
+      font-size: 13px;
+      color: rgba(255, 253, 249, 0.8);
+      margin-top: 6px;
+      margin-bottom: 14px;
+    }
+    .hero-mini-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 253, 249, 0.16);
+    }
+    .mini-stat strong { display: block; font-size: 18px; font-family: "Playfair Display", serif; color: #F7E8CC; }
+    .mini-stat span { font-size: 11px; color: rgba(255, 253, 249, 0.72); }
+
+    .quick-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+    .quick-card {
+      padding: 16px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      position: relative;
+      overflow: hidden;
+    }
+    .quick-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--gold);
+    }
+    .quick-ico {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      font-size: 19px;
+      margin-bottom: 2px;
+    }
+    .quick-card h3 { font-size: 15.5px; color: var(--ink); }
+    .quick-card p { font-size: 12.5px; color: var(--ink-soft); line-height: 1.5; }
+
+    .route-ribbon {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+    .city-stop {
+      padding: 16px 14px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .city-stop:hover {
+      transform: translateY(-2px);
+      border-color: var(--gold);
+      box-shadow: var(--shadow-md);
+    }
+    .city-stop-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: var(--ink-mute);
+      font-weight: 600;
+    }
+    .city-stop h4 { font-size: 16px; font-family: "Noto Serif TC", serif; color: var(--ink); }
+    .city-stop .city-en { font-size: 11px; color: var(--gold); font-weight: 600; letter-spacing: 0.04em; }
+    .city-stop .city-hotel { font-size: 12px; color: var(--ink-soft); margin-top: 2px; }
+
+    .glance-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+    .glance-card {
+      padding: 14px 15px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .glance-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+    .glance-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+    .glance-day { font-family: "Playfair Display", serif; font-weight: 700; font-size: 14px; color: var(--navy); }
+    .glance-date { font-size: 12px; color: var(--ink-mute); }
+    .glance-title { font-size: 14px; font-weight: 700; color: var(--ink); line-height: 1.4; }
+    .glance-sub { font-size: 12px; color: var(--ink-soft); line-height: 1.45; }
+
+    /* ===== TAB 2: DAILY MAPS ===== */
+    .map-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .day-strip {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 4px 2px 12px;
+      scrollbar-width: thin;
+      margin-bottom: 14px;
+    }
+    .day-chip {
+      flex: 0 0 auto;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink-soft);
+      border-radius: 14px;
+      padding: 8px 13px;
+      cursor: pointer;
+      font-family: inherit;
+      text-align: left;
+      transition: all 0.18s ease;
+      min-width: 90px;
+    }
+    .day-chip:hover { border-color: var(--gold); color: var(--ink); }
+    .day-chip.active {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #FFFDF9;
+      box-shadow: 0 6px 16px rgba(36, 58, 82, 0.24);
+    }
+    .day-chip .d-num { font-size: 12px; font-weight: 700; display: block; }
+    .day-chip .d-city { font-size: 11px; opacity: 0.82; display: block; margin-top: 1px; }
+
+    .map-layout {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 20px;
       align-items: start;
     }
-
-    @media (min-width: 900px) {
-      .stage-grid {
-        grid-template-columns: minmax(0, 1.45fr) minmax(290px, 0.85fr);
-        gap: 20px;
-      }
-    }
-
-    .poster-card {
-      background: var(--paper-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 10px;
-      box-shadow: var(--shadow);
+    .map-stage-card { padding: 16px; position: relative; }
+    .map-frame {
       position: relative;
-    }
-
-    .poster-frame {
-      position: relative;
-      border-radius: 12px;
+      border-radius: 14px;
       overflow: hidden;
-      background: var(--paper);
-      cursor: zoom-in;
-      aspect-ratio: 4 / 5;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      min-height: 360px;
       display: flex;
       align-items: center;
       justify-content: center;
+      cursor: zoom-in;
+      touch-action: pan-y;
     }
-
-    .poster-frame img {
+    .map-frame img {
       width: 100%;
-      height: 100%;
-      object-fit: contain;
+      height: auto;
       display: block;
-      transition: transform 0.25s ease;
+      transition: opacity 0.25s ease;
     }
-
-    .poster-frame:hover img { transform: scale(1.01); }
-
-    .zoom-hint {
+    .map-zoom-hint {
       position: absolute;
-      right: 10px;
-      bottom: 10px;
-      background: rgba(60, 41, 29, 0.78);
-      color: #fffcf5;
-      font-size: 12px;
-      font-weight: 600;
-      padding: 6px 11px;
+      right: 12px;
+      bottom: 12px;
+      background: rgba(30, 45, 61, 0.78);
+      color: #FFFDF9;
+      padding: 6px 12px;
       border-radius: 999px;
+      font-size: 12px;
       backdrop-filter: blur(6px);
       pointer-events: none;
     }
-
-    .poster-missing {
-      padding: 36px 24px;
+    .map-fallback-box {
+      padding: 40px 24px;
       text-align: center;
-      color: var(--ink-muted);
-      line-height: 1.7;
-      font-size: 14px;
+      color: var(--ink-soft);
+      display: none;
     }
-
-    .poster-missing code {
-      background: var(--paper-soft);
-      padding: 2px 6px;
-      border-radius: 6px;
-      color: var(--terracotta-dark);
-      font-weight: 700;
-    }
-
-    .poster-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      margin-top: 10px;
-      padding: 2px 4px 0;
-    }
-
-    .nav-btn {
-      border: 1px solid var(--border);
-      background: var(--paper);
-      color: var(--ink);
-      font-family: inherit;
-      font-size: 13px;
-      font-weight: 600;
-      padding: 7px 13px;
-      border-radius: 12px;
-      cursor: pointer;
-      transition: all 0.16s ease;
-    }
-    .nav-btn:hover:not(:disabled) {
-      border-color: var(--terracotta);
-      color: var(--terracotta);
-      background: var(--paper-card);
-    }
-    .nav-btn:disabled { opacity: 0.35; cursor: not-allowed; }
-
-    /* Side / Bottom Maps & Info Panel */
-    .side-panel {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .panel-box {
-      background: var(--paper-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 15px 16px;
-      box-shadow: 0 8px 24px rgba(60, 41, 29, 0.06);
-    }
-
-    .day-heading {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 8px;
-      margin-bottom: 6px;
-    }
-
-    .day-heading h2 {
-      margin: 0;
-      font-family: "LXGW WenKai TC", serif;
-      font-size: 22px;
-      color: var(--ink);
-    }
-
-    .city-badge {
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--terracotta);
-      background: rgba(200, 91, 66, 0.1);
-      padding: 3px 9px;
-      border-radius: 999px;
-    }
-
-    .hotel-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      padding: 9px 11px;
-      border-radius: 12px;
-      background: var(--paper);
-      border: 1px dashed rgba(130, 96, 68, 0.28);
-      margin-top: 8px;
-    }
-
-    .hotel-meta {
-      font-size: 13px;
-      line-height: 1.35;
-    }
-    .hotel-meta strong { display: block; color: var(--ink); }
-    .hotel-meta span { font-size: 11.5px; color: var(--ink-muted); }
-
-    .section-label {
-      font-size: 12.5px;
-      font-weight: 700;
-      color: var(--ink-muted);
-      letter-spacing: 0.04em;
-      margin: 0 0 10px;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .maps-list {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .map-link {
+    .map-fallback-box.show { display: block; }
+    .map-pager {
+      margin-top: 14px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      padding: 9px 11px;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      background: #fff;
-      color: var(--ink);
-      text-decoration: none;
-      transition: all 0.16s ease;
     }
-
-    .map-link:hover {
-      border-color: var(--terracotta);
-      background: #fff8f5;
-      transform: translateX(2px);
-    }
-
-    .map-left {
-      display: flex;
-      align-items: center;
-      gap: 9px;
-      min-width: 0;
-    }
-
-    .stop-num {
-      width: 24px;
-      height: 24px;
-      border-radius: 50%;
-      background: var(--terracotta);
-      color: #fff;
-      font-size: 12px;
+    .pager-status {
+      font-family: "Playfair Display", serif;
       font-weight: 700;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-
-    .stop-num.hotel { background: var(--sage); }
-
-    .stop-text {
-      min-width: 0;
-    }
-
-    .stop-name {
-      font-size: 13.5px;
-      font-weight: 700;
-      color: var(--ink);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .stop-sub {
-      font-size: 11.5px;
-      color: var(--ink-muted);
-    }
-
-    .gmap-cta {
-      font-size: 11.5px;
-      font-weight: 700;
-      color: var(--terracotta);
-      background: rgba(200, 91, 66, 0.1);
-      padding: 4px 8px;
-      border-radius: 8px;
-      flex-shrink: 0;
-    }
-
-    .tip-item {
-      padding: 8px 0;
-      border-bottom: 1px dashed rgba(130, 96, 68, 0.2);
-      font-size: 12.5px;
-      line-height: 1.5;
-    }
-    .tip-item:last-child { border-bottom: none; padding-bottom: 0; }
-    .tip-item strong { display: block; color: var(--ink); margin-bottom: 2px; }
-    .tip-item p { margin: 0; color: var(--ink-muted); }
-
-    /* Gallery 16-Day Grid View */
-    .gallery-view { display: none; }
-    .gallery-view.open { display: block; }
-    .single-view.hidden { display: none; }
-
-    .gallery-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
-      gap: 14px;
-    }
-
-    .gallery-card {
-      background: var(--paper-card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      overflow: hidden;
-      cursor: pointer;
-      box-shadow: 0 6px 18px rgba(60, 41, 29, 0.08);
-      transition: transform 0.18s ease, box-shadow 0.18s ease;
-    }
-
-    .gallery-card:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 12px 28px rgba(60, 41, 29, 0.15);
-    }
-
-    .gallery-thumb {
-      aspect-ratio: 4 / 5;
-      background: var(--paper);
-      overflow: hidden;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .gallery-thumb img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    .gallery-cap {
-      padding: 9px 11px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      font-size: 12.5px;
-      font-weight: 700;
-    }
-    .gallery-cap span { font-weight: 500; color: var(--ink-muted); font-size: 11.5px; }
-
-    /* Fullscreen Zoom & Pan Lightbox */
-    .lightbox {
-      position: fixed;
-      inset: 0;
-      z-index: 100;
-      background: rgba(24, 17, 12, 0.94);
-      display: none;
-      flex-direction: column;
-      user-select: none;
-      touch-action: none;
-    }
-    .lightbox.open { display: flex; }
-
-    .lb-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 10px 14px;
-      color: #fff;
-      background: rgba(0, 0, 0, 0.35);
-      z-index: 2;
-      gap: 8px;
-    }
-
-    .lb-title {
-      font-family: "LXGW WenKai TC", serif;
       font-size: 15px;
-      font-weight: 700;
+      color: var(--navy);
     }
 
-    .lb-controls {
+    .day-detail-card {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .day-detail-card h2 { font-size: 22px; line-height: 1.3; color: var(--ink); }
+    .day-theme { font-size: 14px; color: var(--ink-soft); margin-top: 4px; }
+
+    .hotel-box {
+      background: linear-gradient(135deg, #FBF6EE, #F4EBDD);
+      border: 1px solid rgba(194, 149, 82, 0.30);
+      border-radius: 14px;
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .hotel-box-info strong { display: block; font-size: 15px; color: var(--ink); }
+    .hotel-box-info span { font-size: 12px; color: var(--ink-soft); }
+
+    .sub-block-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 10px;
       display: flex;
       align-items: center;
       gap: 6px;
     }
-
-    .lb-btn {
-      border: 1px solid rgba(255, 255, 255, 0.25);
-      background: rgba(255, 255, 255, 0.12);
-      color: #fff;
-      font-family: inherit;
-      font-size: 13px;
-      font-weight: 600;
-      padding: 5px 10px;
-      border-radius: 9px;
-      cursor: pointer;
-      text-decoration: none;
-    }
-    .lb-btn:hover { background: rgba(255, 255, 255, 0.24); }
-
-    .lb-stage {
-      flex: 1;
-      position: relative;
-      overflow: hidden;
+    .stops-list { display: flex; flex-direction: column; gap: 8px; }
+    .stop-link {
       display: flex;
       align-items: center;
-      justify-content: center;
-      cursor: grab;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 13px;
+      border-radius: 12px;
+      background: var(--surface-2);
+      border: 1px solid transparent;
+      color: var(--ink);
+      text-decoration: none;
+      transition: all 0.16s ease;
     }
-    .lb-stage:active { cursor: grabbing; }
-
-    .lb-stage img {
-      max-width: 96vw;
-      max-height: 86vh;
-      object-fit: contain;
-      transform-origin: center center;
-      will-change: transform;
-      pointer-events: none;
+    .stop-link:hover {
+      background: #FFFDF9;
+      border-color: var(--gold);
+      transform: translateX(2px);
+    }
+    .stop-left { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .stop-time {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--navy);
+      background: rgba(36, 58, 82, 0.08);
+      padding: 2px 8px;
       border-radius: 6px;
-      box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+      flex-shrink: 0;
+    }
+    .stop-name {
+      font-size: 13.5px;
+      font-weight: 600;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .stop-go { font-size: 12px; color: var(--gold); font-weight: 700; flex-shrink: 0; }
+
+    .tips-list { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .tips-list li {
+      font-size: 13.5px;
+      color: var(--ink-soft);
+      padding: 10px 13px;
+      background: var(--rose-soft);
+      border-left: 3px solid var(--rose);
+      border-radius: 0 10px 10px 0;
+      line-height: 1.55;
+    }
+
+    /* 16-Day Thumbnail Wall */
+    .wall-panel { display: none; }
+    .wall-panel.show { display: block; }
+    .wall-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    .wall-card { overflow: hidden; cursor: pointer; transition: all 0.2s ease; }
+    .wall-card:hover { transform: translateY(-3px); border-color: var(--gold); box-shadow: var(--shadow-md); }
+    .wall-thumb {
+      aspect-ratio: 16 / 10;
+      background: var(--surface-2);
+      overflow: hidden;
+      display: grid;
+      place-items: center;
+    }
+    .wall-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .wall-meta { padding: 11px 13px; }
+    .wall-meta strong { display: block; font-size: 14px; color: var(--ink); }
+    .wall-meta span { font-size: 12px; color: var(--ink-soft); }
+
+    /* ===== TAB 3: TRANSPORT & STAYS ===== */
+    .split-grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-bottom: 24px; }
+    .flight-card { padding: 20px; display: flex; flex-direction: column; gap: 12px; }
+    .flight-route {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 14px;
+      background: var(--surface-2);
+      border-radius: 12px;
+    }
+    .airport-code { font-family: "Playfair Display", serif; font-size: 26px; font-weight: 700; color: var(--navy); line-height: 1.1; }
+    .airport-time { font-size: 13px; font-weight: 600; color: var(--ink); }
+    .airport-sub { font-size: 11.5px; color: var(--ink-mute); }
+    .flight-line {
+      flex: 1;
+      text-align: center;
+      font-size: 12px;
+      color: var(--gold);
+      font-weight: 600;
+      border-bottom: 1.5px dashed rgba(194, 149, 82, 0.55);
+      padding-bottom: 4px;
+    }
+
+    .transit-timeline { display: flex; flex-direction: column; gap: 12px; margin-bottom: 28px; }
+    .transit-item { padding: 16px 18px; display: grid; grid-template-columns: 115px 1fr auto; gap: 16px; align-items: center; }
+    .transit-date strong { display: block; font-size: 15px; color: var(--navy); }
+    .transit-main h4 { font-size: 15.5px; color: var(--ink); margin-bottom: 3px; }
+    .transit-main p { font-size: 13px; color: var(--ink-soft); }
+
+    .hotel-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 28px; }
+    .hotel-card { padding: 18px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; }
+    .hotel-card h4 { font-size: 16.5px; color: var(--ink); margin-top: 6px; }
+    .hotel-card p { font-size: 13px; color: var(--ink-soft); margin-top: 4px; }
+    .hotel-card-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-top: 10px; border-top: 1px solid var(--border); }
+
+    .app-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+    .app-card { padding: 15px; }
+    .app-card strong { display: block; font-size: 14.5px; color: var(--navy); margin-bottom: 4px; }
+    .app-card p { font-size: 12.5px; color: var(--ink-soft); line-height: 1.5; }
+
+    /* ===== TAB 4: DINING ===== */
+    .dining-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .dining-card { padding: 17px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px; transition: transform 0.18s ease, box-shadow 0.18s ease; }
+    .dining-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); border-color: var(--gold); }
+    .dining-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .dining-when { font-size: 12px; font-weight: 700; color: var(--navy); }
+    .dining-name { font-size: 16.5px; font-weight: 700; color: var(--ink); margin-top: 4px; }
+    .dining-dish { font-size: 13px; color: var(--ink-soft); margin-top: 3px; }
+    .dining-note { font-size: 12px; color: var(--rose); background: var(--rose-soft); padding: 6px 10px; border-radius: 8px; margin-top: 6px; }
+    .dining-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-top: 10px; border-top: 1px solid var(--border); }
+
+    /* ===== TAB 5: PACKING LIST ===== */
+    .packing-summary {
+      padding: 20px 22px;
+      margin-bottom: 18px;
+      background: linear-gradient(135deg, #FFFDF9 0%, #FBF5EA 100%);
+    }
+    .packing-summary-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .packing-stats {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .add-item-bar {
+      display: grid;
+      grid-template-columns: 1fr 180px auto;
+      gap: 10px;
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px dashed var(--border-strong);
+    }
+    .text-input, .select-input {
+      width: 100%;
+      padding: 9px 13px;
+      border-radius: 11px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 13.5px;
+      outline: none;
+      transition: border-color 0.16s ease;
+    }
+    .text-input:focus, .select-input:focus { border-color: var(--gold); }
+
+    .packing-groups {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    .pack-group-card {
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .pack-group-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+    .pack-group-head h3 {
+      font-size: 17px;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .pack-items-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .pack-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: var(--surface-2);
+      cursor: pointer;
+      transition: all 0.16s ease;
+      position: relative;
+    }
+    .pack-row:hover { background: #F1E9DC; }
+    .pack-row input[type="checkbox"] {
+      width: 19px;
+      height: 19px;
+      margin-top: 2px;
+      accent-color: var(--sage);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .pack-row-body { flex: 1; min-width: 0; }
+    .pack-row-top {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .pack-name {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .pack-note {
+      font-size: 12.5px;
+      color: var(--ink-soft);
+      margin-top: 2px;
+      line-height: 1.45;
+    }
+    .pack-row.done { opacity: 0.56; background: rgba(72, 110, 90, 0.08); }
+    .pack-row.done .pack-name { text-decoration: line-through; color: var(--sage); }
+    .pack-del-btn {
+      border: none;
+      background: transparent;
+      color: var(--ink-mute);
+      font-size: 14px;
+      cursor: pointer;
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+    .pack-del-btn:hover { color: var(--rose); background: var(--rose-soft); }
+
+    /* ===== TAB 6: REMINDERS & CHECKLIST ===== */
+    .checklist-card { padding: 20px 22px; margin-bottom: 24px; }
+    .progress-bar-wrap { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+    .progress-track { flex: 1; height: 9px; background: var(--bg-soft); border-radius: 999px; overflow: hidden; }
+    .progress-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--gold), var(--sage)); border-radius: 999px; transition: width 0.25s ease; }
+    .progress-text { font-size: 13px; font-weight: 700; color: var(--navy); white-space: nowrap; }
+
+    .check-list { display: flex; flex-direction: column; gap: 10px; }
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 13px 14px;
+      border-radius: 12px;
+      background: var(--surface-2);
+      cursor: pointer;
+      transition: background 0.16s ease;
+    }
+    .check-item:hover { background: #F1E9DC; }
+    .check-item input[type="checkbox"] { width: 19px; height: 19px; margin-top: 2px; accent-color: var(--sage); cursor: pointer; flex-shrink: 0; }
+    .check-item.done { opacity: 0.60; }
+    .check-item.done .check-title { text-decoration: line-through; }
+    .check-title { font-size: 14.5px; font-weight: 700; color: var(--ink); display: block; }
+    .check-desc { font-size: 13px; color: var(--ink-soft); margin-top: 2px; display: block; }
+
+    .rules-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-bottom: 24px; }
+    .rule-card { padding: 20px; }
+    .rule-card h3 { font-size: 17px; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+    .rule-card ul { padding-left: 18px; display: flex; flex-direction: column; gap: 7px; font-size: 13.5px; color: var(--ink-soft); }
+    .rule-card li strong { color: var(--ink); }
+
+    /* ===== Lightbox Modal ===== */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 300;
+      background: rgba(16, 24, 34, 0.94);
+      display: none;
+      flex-direction: column;
+    }
+    .lightbox.open { display: flex; }
+    .lb-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 18px;
+      color: #FFFDF9;
+      background: rgba(16, 24, 34, 0.72);
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      flex-wrap: wrap;
+    }
+    .lb-title { font-weight: 700; font-size: 14px; }
+    .lb-controls { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .lb-btn {
+      border: 1px solid rgba(255,255,255,0.22);
+      background: rgba(255,255,255,0.10);
+      color: #FFFDF9;
+      padding: 6px 11px;
+      border-radius: 8px;
+      font-size: 13px;
+      cursor: pointer;
+      text-decoration: none;
+      font-family: inherit;
+    }
+    .lb-btn:hover { background: rgba(255,255,255,0.22); }
+    .lb-canvas { flex: 1; overflow: auto; display: grid; place-items: center; padding: 16px; cursor: grab; }
+    .lb-canvas img {
+      max-width: 94vw;
+      max-height: 82vh;
+      transform-origin: center center;
+      transition: transform 0.15s ease;
+      border-radius: 10px;
+      box-shadow: 0 18px 50px rgba(0,0,0,0.5);
+      user-select: none;
+      -webkit-user-drag: none;
     }
 
     footer {
       text-align: center;
-      font-size: 12px;
-      color: var(--ink-muted);
-      padding: 0 14px 32px;
+      padding: 28px 16px 40px;
+      font-size: 12.5px;
+      color: var(--ink-mute);
+      border-top: 1px solid var(--border);
+      margin-top: 24px;
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 1080px) {
+      .hero-inner { grid-template-columns: 1fr; }
+      .quick-grid { grid-template-columns: repeat(3, 1fr); }
+      .route-ribbon { grid-template-columns: repeat(3, 1fr); }
+      .glance-grid { grid-template-columns: repeat(2, 1fr); }
+      .map-layout { grid-template-columns: 1fr; }
+      .hotel-grid, .dining-grid { grid-template-columns: repeat(2, 1fr); }
+      .wall-grid { grid-template-columns: repeat(3, 1fr); }
+      .app-grid { grid-template-columns: repeat(2, 1fr); }
+      .packing-groups { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 820px) {
+      .desktop-nav { display: none; }
+      .mobile-bottom-nav { display: grid; }
+      body { padding-bottom: calc(var(--bottom-nav-height) + env(safe-area-inset-bottom)); }
+      .container { padding: 16px 14px 36px; }
+      .hero { padding: 26px 20px; }
+      .quick-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+      .quick-grid .quick-card:last-child { grid-column: 1 / -1; }
+      .route-ribbon { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+      .glance-grid { grid-template-columns: 1fr; }
+      .split-grid-2, .hotel-grid, .dining-grid, .rules-grid { grid-template-columns: 1fr; }
+      .transit-item { grid-template-columns: 1fr; gap: 8px; }
+      .wall-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+      .map-frame { min-height: 240px; }
+      .hotel-box { flex-direction: column; align-items: flex-start; }
+      .add-item-bar { grid-template-columns: 1fr; }
     }
   </style>
 </head>
 <body>
+
+  <!-- Top Bar -->
   <header class="topbar">
     <div class="topbar-inner">
-      <div class="brand-row">
-        <div class="brand-title">
-          <h1>2027 中歐蜜月手繪地圖集 ♡</h1>
-          <span class="brand-dates">2027.01.01 — 01.16 · 16 天水彩全覽</span>
-        </div>
-        <div class="header-actions">
-          <button id="btnGallery" class="btn-pill" type="button">🗂️ 16 天縮圖牆</button>
-          <button id="btnOpenZoom" class="btn-pill" type="button">🔍 放大看圖</button>
+      <div class="brand" onclick="switchTab('home')">
+        <div class="brand-mark">27</div>
+        <div class="brand-text">
+          <span class="brand-title">2027 中歐冬季蜜月旅誌 ♡</span>
+          <span class="brand-sub">PRAGUE · SALZBURG · INNSBRUCK · BUDAPEST · VIENNA</span>
         </div>
       </div>
 
-      <div id="cityRow" class="scroll-row" aria-label="城市快速切換"></div>
-      <div id="dayStrip" class="scroll-row day-strip" aria-label="每日行程切換"></div>
+      <nav class="desktop-nav" aria-label="主分頁選單">
+        <button class="nav-btn active" data-tab="home">🏠 首頁</button>
+        <button class="nav-btn" data-tab="maps">🗺️ 每日地圖</button>
+        <button class="nav-btn" data-tab="transit">🚄 交通住宿</button>
+        <button class="nav-btn" data-tab="dining">🍽️ 美食餐廳</button>
+        <button class="nav-btn" data-tab="packing">🧳 行李清單</button>
+        <button class="nav-btn" data-tab="reminders">⚠️ 重要提醒</button>
+      </nav>
     </div>
   </header>
 
-  <main>
-    <!-- Single Day View -->
-    <section id="singleView" class="single-view">
-      <div class="stage-grid">
-        <div class="poster-card">
-          <div id="posterFrame" class="poster-frame" title="點擊放大檢視（支援雙指縮放與拖曳）">
-            <img id="posterImg" src="" alt="" />
-            <div id="posterMissing" class="poster-missing" style="display:none;"></div>
-            <div class="zoom-hint">🔍 點圖放大 · 雙指縮放</div>
+  <main class="container">
+
+    <!-- ==================== TAB 1: 首頁 ==================== -->
+    <section id="tab-home" class="tab-panel active">
+      <div class="hero">
+        <div class="hero-inner">
+          <div>
+            <div class="hero-eyebrow">❄️ 2027.01.01 — 01.16 · 16 天中歐冬日蜜月</div>
+            <h1>中歐三國六城<br/>手繪水彩蜜月攻略</h1>
+            <p>橫跨捷克、奧地利、匈牙利，整合 16 張每日手繪水彩路線圖、跨國火車接駁、6 間精選飯店、美食訂位、中歐冬季行李清單與防雷提醒。手機隨開即走。</p>
+            <div class="hero-actions">
+              <button class="btn hero-btn-light" onclick="openDay(1)">🗺️ 進入 Day 1 地圖</button>
+              <button class="btn hero-btn-ghost" onclick="switchTab('packing')">🧳 打開行李打包清單</button>
+              <button class="btn hero-btn-ghost" onclick="switchTab('reminders')">⚠️ 行前重要提醒</button>
+            </div>
           </div>
-          <div class="poster-bar">
-            <button id="btnPrev" class="nav-btn" type="button">← 前一日</button>
-            <span id="dayCounter" style="font-size:12.5px;font-weight:700;color:var(--ink-muted);">Day 1 / 16</span>
-            <button id="btnNext" class="nav-btn" type="button">下一日 →</button>
+
+          <div class="countdown-box">
+            <div class="countdown-label" id="cdLabel">距離出發倒數</div>
+            <div class="countdown-num" id="cdNumber">--</div>
+            <div class="countdown-sub" id="cdSub">2026/12/31 23:45 TPE → PRG</div>
+            <div class="hero-mini-stats">
+              <div class="mini-stat"><strong>16</strong><span>天行程</span></div>
+              <div class="mini-stat"><strong>6</strong><span>座城市</span></div>
+              <div class="mini-stat"><strong id="homePackStat">0%</strong><span>行李進度</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Shortcuts -->
+      <div class="quick-grid">
+        <div class="card quick-card" onclick="switchTab('maps')">
+          <div class="quick-ico" style="background:var(--navy-soft)">🗺️</div>
+          <h3>每日手繪地圖</h3>
+          <p>16 天水彩全覽、雙指縮放、縮圖牆與各站一鍵導航。</p>
+        </div>
+        <div class="card quick-card" onclick="switchTab('transit')">
+          <div class="quick-ico" style="background:var(--gold-soft)">🚄</div>
+          <h3>交通與 6 間住宿</h3>
+          <p>航班、ÖBB 高速列車、RegioJet、接駁與飯店位置。</p>
+        </div>
+        <div class="card quick-card" onclick="switchTab('dining')">
+          <div class="quick-ico" style="background:var(--rose-soft)">🍽️</div>
+          <h3>美食與訂位狀態</h3>
+          <p>已確認訂位、現場候位與待搶訂景觀餐廳總表。</p>
+        </div>
+        <div class="card quick-card" onclick="switchTab('packing')">
+          <div class="quick-ico" style="background:var(--sage-soft)">🧳</div>
+          <h3>行李打包清單</h3>
+          <p>依中歐零下雪地、溫泉與歌劇院量身打造勾選表。</p>
+        </div>
+        <div class="card quick-card" onclick="switchTab('reminders')">
+          <div class="quick-ico" style="background:var(--amber-soft)">⚠️</div>
+          <h3>行前防雷提醒</h3>
+          <p>12/15 班表、12/30 搶訂位、現金場景與機場退稅。</p>
+        </div>
+      </div>
+
+      <!-- 6-City Route Ribbon -->
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">📍 六城路線總覽</h2>
+          <p class="section-desc">點擊任一城市，直接跳轉至該城首日手繪地圖</p>
+        </div>
+      </div>
+      <div class="route-ribbon">
+        <div class="card city-stop" onclick="openDay(1)">
+          <div class="city-stop-top"><span>D1–D4</span><span class="badge badge-navy">4 晚</span></div>
+          <h4>布拉格</h4>
+          <div class="city-en">PRAGUE · 捷克</div>
+          <div class="city-hotel">Hotel Royal Prague</div>
+        </div>
+        <div class="card city-stop" onclick="openDay(5)">
+          <div class="city-stop-top"><span>D5</span><span class="badge badge-gold">1 晚</span></div>
+          <h4>庫倫洛夫</h4>
+          <div class="city-en">ČESKÝ KRUMLOV · 捷克</div>
+          <div class="city-hotel">Castle View Apartments</div>
+        </div>
+        <div class="card city-stop" onclick="openDay(6)">
+          <div class="city-stop-top"><span>D6–D8</span><span class="badge badge-ok">3 晚</span></div>
+          <h4>薩爾斯堡</h4>
+          <div class="city-en">SALZBURG · 含哈爾施塔特</div>
+          <div class="city-hotel">arte Hotel Salzburg</div>
+        </div>
+        <div class="card city-stop" onclick="openDay(9)">
+          <div class="city-stop-top"><span>D9–D11</span><span class="badge badge-navy">3 晚</span></div>
+          <h4>因斯布魯克</h4>
+          <div class="city-en">INNSBRUCK · 阿爾卑斯</div>
+          <div class="city-hotel">aDLERS Hotel</div>
+        </div>
+        <div class="card city-stop" onclick="openDay(12)">
+          <div class="city-stop-top"><span>D12–D13</span><span class="badge badge-rose">2 晚</span></div>
+          <h4>布達佩斯</h4>
+          <div class="city-en">BUDAPEST · 匈牙利</div>
+          <div class="city-hotel">Park Plaza Budapest</div>
+        </div>
+        <div class="card city-stop" onclick="openDay(14)">
+          <div class="city-stop-top"><span>D14–D16</span><span class="badge badge-gold">2 晚</span></div>
+          <h4>維也納</h4>
+          <div class="city-en">VIENNA · 奧地利返台</div>
+          <div class="city-hotel">Hotel Am Konzerthaus</div>
+        </div>
+      </div>
+
+      <!-- 16-Day Glance -->
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">🗓️ 16 天行程一覽</h2>
+          <p class="section-desc">快速瀏覽每日主軸，點卡片直接開啟當日地圖與站點導航</p>
+        </div>
+      </div>
+      <div class="glance-grid" id="homeGlanceGrid"></div>
+    </section>
+
+    <!-- ==================== TAB 2: 每日地圖 ==================== -->
+    <section id="tab-maps" class="tab-panel">
+      <div class="map-toolbar">
+        <div>
+          <h2 class="section-title">🗺️ 每日手繪水彩地圖</h2>
+          <p class="section-desc">鍵盤 ← / → 或手機左右滑動快速翻頁，點圖可全螢幕縮放與下載原圖</p>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button class="btn" id="toggleWallBtn" onclick="toggleWall()">🗂️ 16 天縮圖牆</button>
+          <button class="btn btn-primary" onclick="openLightbox()">🔍 放大看圖</button>
+        </div>
+      </div>
+
+      <div class="day-strip" id="dayStrip"></div>
+
+      <div class="wall-panel" id="wallPanel">
+        <div class="wall-grid" id="wallGrid"></div>
+      </div>
+
+      <div class="map-layout" id="singleDayView">
+        <div class="card map-stage-card">
+          <div class="map-frame" id="mapFrame" onclick="openLightbox()">
+            <img id="mainMapImg" src="" alt="每日手繪路線圖" />
+            <div class="map-fallback-box" id="mapFallback">
+              <div style="font-size:32px; margin-bottom:8px;">🎨</div>
+              <strong>正在載入水彩手繪地圖…</strong>
+              <p style="font-size:13px; margin-top:6px;" id="mapFallbackMsg">自動偵測專案內 16 張地圖檔</p>
+            </div>
+            <div class="map-zoom-hint">🔍 點圖放大 · 雙指縮放</div>
+          </div>
+          <div class="map-pager">
+            <button class="btn" onclick="stepDay(-1)">← 前一日</button>
+            <span class="pager-status" id="pagerStatus">Day 1 / 16</span>
+            <button class="btn" onclick="stepDay(1)">下一日 →</button>
           </div>
         </div>
 
-        <aside class="side-panel">
-          <div class="panel-box">
-            <div class="day-heading">
-              <h2 id="dayTitle">Day 1｜1/1 (五)</h2>
-              <span id="cityBadge" class="city-badge">布拉格</span>
-            </div>
-            <div class="hotel-row">
-              <div class="hotel-meta">
-                <strong id="hotelName">Hotel Royal Prague</strong>
-                <span id="hotelArea">下榻飯店</span>
-              </div>
-              <a id="hotelMapBtn" class="btn-pill" target="_blank" rel="noopener noreferrer">📍 導航</a>
-            </div>
+        <div class="card day-detail-card">
+          <div>
+            <span class="badge badge-navy" id="dayCityBadge">布拉格</span>
+            <h2 id="dayTitle" style="margin-top:8px;">Day 1｜1/1 (五)</h2>
+            <p class="day-theme" id="dayTheme"></p>
           </div>
 
-          <div class="panel-box">
-            <div class="section-label">🗺️ 當日各站一鍵開 Google Maps</div>
-            <div id="mapsList" class="maps-list"></div>
+          <div class="hotel-box">
+            <div class="hotel-box-info">
+              <span>🏨 當晚下榻飯店</span>
+              <strong id="dayHotelName">Hotel Royal Prague</strong>
+              <span id="dayHotelArea">Karlín 區</span>
+            </div>
+            <a class="btn btn-gold btn-sm" id="dayHotelMap" href="#" target="_blank" rel="noopener">📍 導航</a>
           </div>
 
-          <div class="panel-box">
-            <div class="section-label">✨ 今日重點防雷與貼士</div>
-            <div id="tipsList"></div>
+          <div>
+            <div class="sub-block-title">🗺️ 當日各站一鍵開 Google Maps</div>
+            <div class="stops-list" id="dayStopsList"></div>
           </div>
-        </aside>
+
+          <div>
+            <div class="sub-block-title">✨ 今日重點防雷與貼士</div>
+            <ul class="tips-list" id="dayTipsList"></ul>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- 16-Day Gallery Wall -->
-    <section id="galleryView" class="gallery-view">
-      <div id="galleryGrid" class="gallery-grid"></div>
+    <!-- ==================== TAB 3: 交通住宿 ==================== -->
+    <section id="tab-transit" class="tab-panel">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">🚄 交通與住宿總覽</h2>
+          <p class="section-desc">所有航班、跨城火車／接駁、6 間住宿與市區交通 App 整理（已隱藏訂位個資）</p>
+        </div>
+      </div>
+
+      <div class="pill-row" id="transitFilters">
+        <button class="filter-pill active" data-tfilter="all">全部顯示</button>
+        <button class="filter-pill" data-tfilter="flights">✈️ 去回程航班</button>
+        <button class="filter-pill" data-tfilter="trains">🚄 跨城火車與接駁</button>
+        <button class="filter-pill" data-tfilter="hotels">🏨 6 間住宿飯店</button>
+        <button class="filter-pill" data-tfilter="local">🚋 市區交通 App</button>
+      </div>
+
+      <div class="transit-block" data-tcat="flights">
+        <h3 class="sub-block-title" style="font-size:17px; margin-bottom:12px;">✈️ 去回程航班</h3>
+        <div class="split-grid-2">
+          <div class="card flight-card">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span class="badge badge-ok">去程直飛 · 華航 CI 067</span>
+              <span style="font-size:12.5px; color:var(--ink-mute);">2026/12/31 (四) — 2027/01/01 (五)</span>
+            </div>
+            <div class="flight-route">
+              <div>
+                <div class="airport-code">TPE</div>
+                <div class="airport-time">23:45 出發</div>
+                <div class="airport-sub">桃園機場 T1</div>
+              </div>
+              <div class="flight-line">A350-900 · 14h 40m ✈️</div>
+              <div style="text-align:right;">
+                <div class="airport-code">PRG</div>
+                <div class="airport-time">07:25 (+1) 抵達</div>
+                <div class="airport-sub">布拉格機場 T1</div>
+              </div>
+            </div>
+            <p style="font-size:13px; color:var(--ink-soft);">入境領行李後開啟 eSIM，用 PID Lítačka 買 90 分鐘票（46 CZK）搭 59 號無軌電車轉地鐵進城。</p>
+          </div>
+
+          <div class="card flight-card">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span class="badge badge-navy">回程兩轉 · 東方航空</span>
+              <span style="font-size:12.5px; color:var(--ink-mute);">2027/01/16 (六) — 01/17 (日)</span>
+            </div>
+            <div class="flight-route">
+              <div>
+                <div class="airport-code">VIE</div>
+                <div class="airport-time">12:25 出發</div>
+                <div class="airport-sub">維也納機場 T3</div>
+              </div>
+              <div class="flight-line">MU 5064 → XIY → MU 2295 → PVG → MU 5007</div>
+              <div style="text-align:right;">
+                <div class="airport-code">TPE</div>
+                <div class="airport-time">14:00 (+1) 抵達</div>
+                <div class="airport-sub">桃園機場 T2</div>
+              </div>
+            </div>
+            <p style="font-size:13px; color:var(--ink-soft);">08:30 叫車出發、09:00 抵機場辦退稅。中轉：西安 T5 (05:50–08:00) → 上海浦東 T1 (10:20–12:10)。1/15 先辦線上報到。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="transit-block" data-tcat="trains">
+        <h3 class="sub-block-title" style="font-size:17px; margin-bottom:12px;">🚄 跨城移動與接駁時間軸</h3>
+        <div class="transit-timeline" id="transitTimeline"></div>
+      </div>
+
+      <div class="transit-block" data-tcat="hotels">
+        <h3 class="sub-block-title" style="font-size:17px; margin-bottom:12px;">🏨 6 間精選下榻飯店</h3>
+        <div class="hotel-grid" id="hotelGrid"></div>
+      </div>
+
+      <div class="transit-block" data-tcat="local">
+        <h3 class="sub-block-title" style="font-size:17px; margin-bottom:12px;">🚋 市區交通與必裝 App</h3>
+        <div class="app-grid">
+          <div class="card app-card">
+            <strong>🇨🇿 PID Lítačka（布拉格）</strong>
+            <p>買 90 分鐘票（46 CZK／人）覆蓋機場 59 號電車＋地鐵 A/B 線。務必上車前 60 秒啟用！</p>
+          </div>
+          <div class="card app-card">
+            <strong>🇦🇹 ÖBB Tickets（奧地利）</strong>
+            <p>跨城 RJX 列車票皆存於 App。1/8 哈爾施塔特班表 12/15 查票，渡船 Stefanie €4 只收現金。</p>
+          </div>
+          <div class="card app-card">
+            <strong>🏔️ Innsbruck Card 48h</strong>
+            <p>€79／人。僅於晴天走 Nordkette 北山纜車時購買（含水晶世界＋E-shuttle＋跳台）；改冰川則不買。</p>
+          </div>
+          <div class="card app-card">
+            <strong>🇭🇺 BudapestGO ＋ Bolt</strong>
+            <p>D12 買單程票搭 M2 紅線；D13 13:00 啟用 24h 券。夜遊船下船後與維也納機場接送善用 Bolt／Uber。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: 美食餐廳 ==================== -->
+    <section id="tab-dining" class="tab-panel">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">🍽️ 美食餐廳與訂位總表</h2>
+          <p class="section-desc">完整彙整 16 天已確認餐廳、現場候位名店與待搶訂景觀餐廳</p>
+        </div>
+      </div>
+
+      <div class="pill-row" id="diningCityFilters"></div>
+      <div class="pill-row" id="diningStatusFilters" style="margin-top:-8px;">
+        <button class="filter-pill active" data-sfilter="all">全部狀態</button>
+        <button class="filter-pill" data-sfilter="confirmed">✅ 已確認訂位</button>
+        <button class="filter-pill" data-sfilter="pending">⏳ 待確認／待搶訂</button>
+        <button class="filter-pill" data-sfilter="walkin">🚶 現場候位／咖啡外帶</button>
+      </div>
+
+      <div class="dining-grid" id="diningGrid"></div>
+    </section>
+
+    <!-- ==================== TAB 5: 行李打包清單 ==================== -->
+    <section id="tab-packing" class="tab-panel">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">🧳 中歐冬季行李打包清單</h2>
+          <p class="section-desc">針對 1 月零下雪地（簡易冰爪）、布達佩斯溫泉、維也納國家歌劇院與跨國拍攝需求量身配置，勾選進度自動記憶於本機。</p>
+        </div>
+        <button class="btn btn-sm" onclick="resetPacking()">↺ 重設打包勾選</button>
+      </div>
+
+      <!-- Progress + Filter + Add Custom Item -->
+      <div class="card packing-summary">
+        <div class="packing-summary-top">
+          <div class="packing-stats">
+            <span class="badge badge-navy" id="packBadgeCount">已打包 0 / 0</span>
+            <span class="badge badge-rose" id="packRemainBadge">尚餘 0 項未確認</span>
+          </div>
+          <label style="display:inline-flex; align-items:center; gap:7px; font-size:13px; font-weight:600; color:var(--navy); cursor:pointer;">
+            <input type="checkbox" id="onlyUncheckedToggle" onchange="renderPacking()" style="width:16px; height:16px; accent-color:var(--navy);" />
+            只顯示尚未勾選項目
+          </label>
+        </div>
+
+        <div class="progress-bar-wrap" style="margin-bottom:14px;">
+          <div class="progress-track"><div class="progress-fill" id="packProgressFill"></div></div>
+          <span class="progress-text" id="packProgressText">0%</span>
+        </div>
+
+        <div class="pill-row" id="packingCategoryFilters" style="margin-bottom:0;"></div>
+
+        <div class="add-item-bar">
+          <input type="text" id="customPackInput" class="text-input" placeholder="新增自訂行李項目（例如：伴手禮清單、空拍機備用槳葉…）" onkeydown="if(event.key==='Enter') addCustomPackItem()" />
+          <select id="customPackCat" class="select-input">
+            <option value="snow">❄️ 雪地防寒與防滑</option>
+            <option value="special">🎭 歌劇院與溫泉專屬</option>
+            <option value="docs">📄 證件、現金與退稅</option>
+            <option value="tech">🔌 3C、歐規轉接與攝影</option>
+            <option value="care">🧴 保養、藥品與實用小物</option>
+          </select>
+          <button class="btn btn-primary" onclick="addCustomPackItem()">＋ 加入清單</button>
+        </div>
+      </div>
+
+      <!-- Packing Categories Grid -->
+      <div class="packing-groups" id="packingGroups"></div>
+    </section>
+
+    <!-- ==================== TAB 6: 重要提醒 ==================== -->
+    <section id="tab-reminders" class="tab-panel">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">⚠️ 重要提醒與行前待辦</h2>
+          <p class="section-desc">打勾進度自動儲存在本機瀏覽器，出發前逐項核銷零失誤</p>
+        </div>
+        <button class="btn btn-sm" onclick="resetChecklist()">↺ 重設勾選</button>
+      </div>
+
+      <div class="card checklist-card">
+        <div class="progress-bar-wrap">
+          <div class="progress-track"><div class="progress-fill" id="checkProgressFill"></div></div>
+          <span class="progress-text" id="checkProgressText">0 / 0 完成</span>
+        </div>
+        <div class="check-list" id="checkListContainer"></div>
+      </div>
+
+      <div class="section-head" style="margin-top:8px;">
+        <div>
+          <h2 class="section-title">🎫 已購重點活動與門票時間</h2>
+          <p class="section-desc">入場窗口與服裝規範提示（電子票券請離線存於手機 Wallet / PDF）</p>
+        </div>
+      </div>
+      <div class="split-grid-2" style="margin-bottom:24px;">
+        <div class="card rule-card">
+          <h3>🎪 D6 · 1/6 15:00 Winterfest《MOYA》</h3>
+          <ul>
+            <li><strong>地點：</strong>Volksgarten Salzburg（薩爾斯堡）</li>
+            <li><strong>動線：</strong>CK Shuttle 抵達後先寄放行李、吃備糧，再步行／搭車前往演出場地。</li>
+          </ul>
+        </div>
+        <div class="card rule-card">
+          <h3>🚢 D13 · 1/13 17:20 Legenda 多瑙河遊船</h3>
+          <ul>
+            <li><strong>登船碼頭：</strong>Dock 7, Vigadó tér（布達佩斯）</li>
+            <li><strong>提醒：</strong>泡完塞切尼溫泉先回飯店吹髮換裝，提前 15–20 分鐘至碼頭出示電子憑證。</li>
+          </ul>
+        </div>
+        <div class="card rule-card">
+          <h3>🎭 D14 · 1/14 19:00 維也納國家歌劇院</h3>
+          <ul>
+            <li><strong>劇目：</strong>《被出賣的新娘 The Bartered Bride》（19:00–22:15）</li>
+            <li><strong>規範：</strong>18:30 入場寄放厚外套、著正式服裝；<strong>演出期間嚴禁拍照錄影</strong>。Pürstner 晚餐須 18:15 前離席。</li>
+          </ul>
+        </div>
+        <div class="card rule-card">
+          <h3>🖼️ D15 · 1/15 14:00 上美景宮 Upper Belvedere</h3>
+          <ul>
+            <li><strong>重點：</strong>克林姆名作《吻 The Kiss》與巴洛克花園水池倒影。</li>
+            <li><strong>入場窗：</strong>指定時段為 14:00，<strong>僅有 15 分鐘入場緩衝</strong>，Vollpension 午餐 13:00 左右須結束移動。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">🛡️ 中歐冬季實戰防雷守則</h2>
+        </div>
+      </div>
+      <div class="rules-grid">
+        <div class="card rule-card">
+          <h3>📅 冬季假日與營業地雷</h3>
+          <ul>
+            <li><strong>1/1 元旦（捷克）：</strong>多數餐廳公休，布拉格舊城廣場聖誕市集開到 1/6；午餐已鎖定 Mincovna。</li>
+            <li><strong>1/6 三王節（奧地利國定假日）：</strong>薩爾斯堡超市與商場幾乎公休，<strong>1/5 晚間於 CK 先買隔日備糧</strong>。</li>
+            <li><strong>提早打烊名店：</strong>Hallstatt Seewirt Zauner 熱廚只到 14:30；Innsbruck Markthalle 週六 13:00 關門。</li>
+            <li><strong>冬季歲修：</strong>避免安排未確認開放之冬季關閉設施（如哈爾施塔特鹽礦等）。</li>
+          </ul>
+        </div>
+
+        <div class="card rule-card">
+          <h3>💶 現金必備場景與刷卡守則</h3>
+          <ul>
+            <li><strong>刷卡一律選當地幣別：</strong>捷克選 <strong>CZK</strong>、奧地利選 <strong>EUR</strong>、匈牙利選 <strong>HUF</strong>，拒絕刷台幣（DCC 匯差極高）。</li>
+            <li><strong>只收現金／必備歐元處：</strong>Hallstatt 渡船 Stefanie（單程 €4／人只收現金）、薩爾斯堡 Augustiner 修道院啤酒館、公廁零錢。</li>
+            <li><strong>小額歐元準備：</strong>建議 1/7 晚間即備妥隔日渡船零錢，避免現場找不開。</li>
+          </ul>
+        </div>
+
+        <div class="card rule-card">
+          <h3>📸 冬季日照、拍攝與低溫攻略</h3>
+          <ul>
+            <li><strong>超早日落：</strong>1 月中歐約 <strong>16:12–16:30 日落</strong>，15:15–16:45 是黃金光與藍調精華窗，戶外大景優先排早晚。</li>
+            <li><strong>電池保暖：</strong>零下環境相機與空拍機電池掉電快，備用電池放羽絨外套內袋貼身保暖。</li>
+            <li><strong>高空天氣備案：</strong>D10 雪山／D11 水晶世界於 1/8 依官方 Webcam 與風況決定是否對調，絕不硬上白牆。</li>
+          </ul>
+        </div>
+
+        <div class="card rule-card">
+          <h3>🛃 D16 維也納機場 (VIE) 退稅 SOP</h3>
+          <ul>
+            <li><strong>08:30 準時出發：</strong>從飯店叫 Uber／Bolt，目標 09:00 抵達 VIE T3，預留 3 小時餘裕。</li>
+            <li><strong>托運退稅品：</strong>先帶行李與退稅單找海關蓋章驗證，<strong>驗證完成再交航空公司托運</strong>。</li>
+            <li><strong>手提退稅品：</strong>先過安檢，再於管制區內海關窗口驗證並辦理退稅（退卡或領現金）。</li>
+            <li><strong>單據整理：</strong>1/15 晚間將護照、退稅單、發票與商品集中分裝，避免現場手忙腳亂。</li>
+          </ul>
+        </div>
+      </div>
     </section>
   </main>
 
   <footer>
-    2027 中歐冬季蜜月手繪地圖集 · 捷克 / 奧地利 / 匈牙利 · 鍵盤 <code>←</code> <code>→</code> 可快速翻頁
+    2027 中歐冬季蜜月旅誌 · 捷克 / 奧地利 / 匈牙利 · 16 天手繪水彩全覽<br/>
+    桌機支援鍵盤 <code>←</code> <code>→</code> 翻頁 · 手機支援左右滑動切換地圖
   </footer>
 
-  <!-- Fullscreen Zoom Lightbox -->
-  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="水彩全圖放大檢視">
+  <!-- Mobile Bottom Navigation (6 Tabs) -->
+  <nav class="mobile-bottom-nav" aria-label="行動端分頁選單">
+    <button class="m-nav-btn active" data-tab="home"><span class="ico">🏠</span><span>首頁</span></button>
+    <button class="m-nav-btn" data-tab="maps"><span class="ico">🗺️</span><span>地圖</span></button>
+    <button class="m-nav-btn" data-tab="transit"><span class="ico">🚄</span><span>交通</span></button>
+    <button class="m-nav-btn" data-tab="dining"><span class="ico">🍽️</span><span>美食</span></button>
+    <button class="m-nav-btn" data-tab="packing"><span class="ico">🧳</span><span>行李</span></button>
+    <button class="m-nav-btn" data-tab="reminders"><span class="ico">⚠️</span><span>提醒</span></button>
+  </nav>
+
+  <!-- Full-Screen Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
     <div class="lb-bar">
-      <span id="lbTitle" class="lb-title">Day 1</span>
+      <span class="lb-title" id="lbTitle">Day 1｜布拉格</span>
       <div class="lb-controls">
-        <button id="lbZoomOut" class="lb-btn" type="button">－</button>
-        <button id="lbReset" class="lb-btn" type="button">100%</button>
-        <button id="lbZoomIn" class="lb-btn" type="button">＋</button>
-        <a id="lbDownload" class="lb-btn" download>⬇ 原圖</a>
-        <button id="lbClose" class="lb-btn" type="button">✕ 關閉</button>
+        <button class="lb-btn" onclick="stepDay(-1); syncLightbox()">←</button>
+        <button class="lb-btn" onclick="stepDay(1); syncLightbox()">→</button>
+        <button class="lb-btn" onclick="zoomLightbox(-0.25)">－</button>
+        <span id="lbZoomPct" style="font-size:13px; min-width:44px; text-align:center;">100%</span>
+        <button class="lb-btn" onclick="zoomLightbox(0.25)">＋</button>
+        <button class="lb-btn" onclick="resetZoom()">1:1</button>
+        <a class="lb-btn" id="lbDownload" href="#" download>⬇ 原圖</a>
+        <button class="lb-btn" onclick="closeLightbox()">✕ 關閉</button>
       </div>
     </div>
-    <div id="lbStage" class="lb-stage">
-      <img id="lbImg" src="" alt="" />
+    <div class="lb-canvas" id="lbCanvas" onclick="if(event.target===this) closeLightbox()">
+      <img id="lbImg" src="" alt="放大預覽" />
     </div>
   </div>
 
-  <script src="assets/trip-data.js"></script>
   <script>
-    (function () {
-      const DATA = window.TRIP_MAPS;
-      const days = DATA.days;
-      const cities = DATA.cities;
+    // ==================== DATA ====================
+    const gmap = (q) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
 
-      const el = {
-        cityRow: document.getElementById('cityRow'),
-        dayStrip: document.getElementById('dayStrip'),
-        singleView: document.getElementById('singleView'),
-        galleryView: document.getElementById('galleryView'),
-        galleryGrid: document.getElementById('galleryGrid'),
-        btnGallery: document.getElementById('btnGallery'),
-        btnOpenZoom: document.getElementById('btnOpenZoom'),
-        posterFrame: document.getElementById('posterFrame'),
-        posterImg: document.getElementById('posterImg'),
-        posterMissing: document.getElementById('posterMissing'),
-        dayCounter: document.getElementById('dayCounter'),
-        btnPrev: document.getElementById('btnPrev'),
-        btnNext: document.getElementById('btnNext'),
-        dayTitle: document.getElementById('dayTitle'),
-        cityBadge: document.getElementById('cityBadge'),
-        hotelName: document.getElementById('hotelName'),
-        hotelArea: document.getElementById('hotelArea'),
-        hotelMapBtn: document.getElementById('hotelMapBtn'),
-        mapsList: document.getElementById('mapsList'),
-        tipsList: document.getElementById('tipsList'),
-        lightbox: document.getElementById('lightbox'),
-        lbTitle: document.getElementById('lbTitle'),
-        lbStage: document.getElementById('lbStage'),
-        lbImg: document.getElementById('lbImg'),
-        lbZoomIn: document.getElementById('lbZoomIn'),
-        lbZoomOut: document.getElementById('lbZoomOut'),
-        lbReset: document.getElementById('lbReset'),
-        lbDownload: document.getElementById('lbDownload'),
-        lbClose: document.getElementById('lbClose')
-      };
+    const DAYS = [
+      {
+        day: 1, date: "1/1 (五)", city: "布拉格", country: "捷克",
+        theme: "抵達布拉格・舊城聖誕市集・查理大橋藍調",
+        hotel: "Hotel Royal Prague", hotelArea: "Karlín 區（地鐵 B 線 Křižíkova）",
+        hotelQuery: "Hotel Royal Prague",
+        stops: [
+          { time: "07:25", name: "布拉格機場 PRG T1（CI 067 抵達）", q: "Václav Havel Airport Prague Terminal 1" },
+          { time: "09:30", name: "Hotel Royal Prague 寄放行李", q: "Hotel Royal Prague" },
+          { time: "12:00", name: "舊城廣場 Old Town Square 聖誕市集", q: "Old Town Square Prague" },
+          { time: "13:00", name: "午餐：Restaurace Mincovna（已確認）", q: "Restaurace Mincovna Prague" },
+          { time: "15:40", name: "查理大橋 ＋ Kampa 河岸日落藍調", q: "Charles Bridge Prague" },
+          { time: "18:30", name: "晚餐：KRO Karlín（備案 Lokál Hamburk）", q: "KRO Karlín Sokolovská 79 Prague" }
+        ],
+        tips: [
+          "下飛機用 PID Lítačka App 買 90 分鐘票（46 CZK／人），上車前 60 秒啟用，59 號車轉地鐵 A→B 線至 Křižíkova。",
+          "1/1 元旦多店公休，舊城廣場聖誕市集開到 1/6；日落約 16:12，15:40 前務必站定查理大橋與 Kampa 河岸。"
+        ]
+      },
+      {
+        day: 2, date: "1/2 (六)", city: "布拉格", country: "捷克",
+        theme: "布拉格城堡全覽・天文鐘整點・火車主題晚餐",
+        hotel: "Hotel Royal Prague", hotelArea: "Karlín 區",
+        hotelQuery: "Hotel Royal Prague",
+        stops: [
+          { time: "09:45", name: "Nový Svět 新世界彩色小巷", q: "Nový Svět Prague" },
+          { time: "10:20", name: "布拉格城堡主區（聖維特大教堂・黃金巷）", q: "Prague Castle" },
+          { time: "12:30", name: "午餐：Kuchyň（已確認）", q: "Kuchyň Hradčanské náměstí Prague" },
+          { time: "13:25", name: "小城區 Malá Strana → 查理大橋漫步", q: "Malá Strana Prague" },
+          { time: "15:00", name: "舊城廣場天文鐘整點表演", q: "Prague Astronomical Clock" },
+          { time: "16:30", name: "下午茶：Café Louvre 熱巧克力", q: "Café Louvre Prague" },
+          { time: "18:30", name: "晚餐：Výtopna Railway Restaurant（已確認）", q: "Výtopna Railway Restaurant Wenceslas Square Prague" }
+        ],
+        tips: [
+          "地鐵 B→A 至 Malostranská，再轉 22 號電車到 Pohořelec，從高處順坡玩下來最省力。",
+          "城堡冬季開放時間為 09:00–16:00；Kuchyň 午餐後預留 70–80 分鐘邊走邊拍回舊城趕 15:00 天文鐘。"
+        ]
+      },
+      {
+        day: 3, date: "1/3 (日)", city: "布拉格", country: "捷克",
+        theme: "猶太區建築・DOX 木造飛艇・五橋夕景",
+        hotel: "Hotel Royal Prague", hotelArea: "Karlín 區",
+        hotelQuery: "Hotel Royal Prague",
+        stops: [
+          { time: "09:30", name: "Josefov 猶太區・西班牙會堂・Pařížská 街", q: "Spanish Synagogue Prague" },
+          { time: "11:45", name: "午餐：Supernova Bakehouse（備案 Vnitroblock）", q: "Supernova Bakehouse Holešovice Prague" },
+          { time: "13:10", name: "DOX 當代藝術中心 ＋ Gulliver 木造飛艇", q: "DOX Centre for Contemporary Art Prague" },
+          { time: "15:45", name: "Hanavský Pavilion 俯瞰伏爾塔瓦河五橋夕景", q: "Hanavský Pavilion Prague" },
+          { time: "17:30", name: "晚餐：U Medvídků（已確認）", q: "U Medvídků Prague" }
+        ],
+        tips: [
+          "DOX Gulliver 木造飛艇戶外平台冬季遇結冰可能管制，出發前先確認當天開放狀態。",
+          "日落約 16:14，15:45 抵達 Hanavský Pavilion 卡位拍五橋黃金光轉藍調。"
+        ]
+      },
+      {
+        day: 4, date: "1/4 (一)", city: "布拉格", country: "捷克",
+        theme: "帝國咖啡早午餐・無限書塔・高堡夕景與屋頂夜景",
+        hotel: "Hotel Royal Prague", hotelArea: "Karlín 區",
+        hotelQuery: "Hotel Royal Prague",
+        stops: [
+          { time: "11:45", name: "早午餐：Café Imperial（已確認）", q: "Café Imperial Prague" },
+          { time: "12:30", name: "瓦茨拉夫廣場・國家博物館外觀", q: "National Museum Prague" },
+          { time: "13:00", name: "市立圖書館 Idiom 無限書塔", q: "Municipal Library of Prague Idiom" },
+          { time: "14:00", name: "17 號河岸電車 ＋ Dancing House 跳舞的房子", q: "Dancing House Prague" },
+          { time: "14:50", name: "Vyšehrad 高堡全景與藍調", q: "Vyšehrad Prague" },
+          { time: "17:30", name: "晚餐：U Kroka 捷克家常菜（已確認）", q: "U Kroka Prague" },
+          { time: "20:00", name: "夜景小酌：Terasa U Prince（已確認）", q: "Terasa U Prince Prague" }
+        ],
+        tips: [
+          "Idiom 無限書塔週一 13:00 開門，排隊若超過 30 分鐘果斷跳過，把時間留給高堡夕景。",
+          "今晚打包整理，明天上午 10:00 搭 RegioJet 前往庫倫洛夫。"
+        ]
+      },
+      {
+        day: 5, date: "1/5 (二)", city: "庫倫洛夫", country: "捷克",
+        theme: "前進童話小鎮 CK・斗篷橋河灣・中世紀地窖炭烤",
+        hotel: "Castle View Apartments", hotelArea: "庫倫洛夫老城區",
+        hotelQuery: "Castle View Apartments Český Krumlov",
+        stops: [
+          { time: "10:00", name: "RegioJet 巴士（Prague Na Knížecí 月台 1）", q: "Na Knížecí bus station Prague" },
+          { time: "12:35", name: "抵達 Český Krumlov Špičák 站", q: "Český Krumlov Špičák" },
+          { time: "12:50", name: "老城快餐：MLS Crêperie ／ Kolektiv Café", q: "MLS Crêperie Český Krumlov" },
+          { time: "14:20", name: "城堡第五庭院・斗篷橋・Seminární zahrada 河灣", q: "Cloak Bridge Český Krumlov" },
+          { time: "15:30", name: "Latrán 彩色屋巷弄藍調漫步", q: "Latrán Český Krumlov" },
+          { time: "18:00", name: "晚餐：Krčma Šatlava 中世紀地窖炭烤（已確認）", q: "Krčma v Šatlavské ulici Český Krumlov" }
+        ],
+        tips: [
+          "城堡戶外第五庭院、斗篷橋與河灣觀景台全年免費開放；石板路拉行李建議靠平緩側行進。",
+          "重要：明天 1/6 是奧地利三王節（商店多公休），今晚務必在 CK 買好隔日麵包、水果等備糧！"
+        ]
+      },
+      {
+        day: 6, date: "1/6 (三)", city: "薩爾斯堡", country: "奧地利",
+        theme: "跨國專車直達薩爾斯堡・Winterfest《MOYA》演出",
+        hotel: "arte Hotel Salzburg", hotelArea: "薩爾斯堡中央車站旁",
+        hotelQuery: "arte Hotel Salzburg",
+        stops: [
+          { time: "08:15", name: "Castle View Apartments 退房確認接駁車", q: "Castle View Apartments Český Krumlov" },
+          { time: "09:10", name: "CK Shuttle 私人接駁前往薩爾斯堡", q: "arte Hotel Salzburg" },
+          { time: "12:45", name: "arte Hotel Salzburg 寄放行李＋吃備糧", q: "arte Hotel Salzburg" },
+          { time: "15:00", name: "Winterfest《MOYA》當代馬戲演出（已購票）", q: "Volksgarten Salzburg" },
+          { time: "16:15", name: "回飯店正式 Check-in 整理休息", q: "arte Hotel Salzburg" },
+          { time: "18:30", name: "晚餐：Die Weinstube ／ Bärenwirt（確認中）", q: "Die Weinstube Salzburg" }
+        ],
+        tips: [
+          "1/6 為奧地利三王節國定假日，車站外超市幾乎公休，抵達後直接吃前一晚備好的輕食再去看秀。",
+          "arte Hotel 正式 Check-in 原則為 15:00 起，演出結束後回飯店辦理最順。"
+        ]
+      },
+      {
+        day: 7, date: "1/7 (四)", city: "薩爾斯堡", country: "奧地利",
+        theme: "米拉貝爾花園・高地要塞・僧侶山夕景與修道院啤酒館",
+        hotel: "arte Hotel Salzburg", hotelArea: "薩爾斯堡中央車站旁",
+        hotelQuery: "arte Hotel Salzburg",
+        stops: [
+          { time: "10:00", name: "米拉貝爾花園 Mirabell Garden", q: "Mirabell Palace and Gardens Salzburg" },
+          { time: "10:30", name: "My Mom's Bakery 外帶咖啡點心", q: "My Mom's Bakery Linzer Gasse 28 Salzburg" },
+          { time: "11:00", name: "霍恩薩爾斯堡要塞（搭 FestungsBahn 纜車）", q: "Hohensalzburg Fortress" },
+          { time: "12:45", name: "午餐：Zwettler's Wirtshaus", q: "Zwettler's Wirtshaus Salzburg" },
+          { time: "14:00", name: "主教座堂 → 糧食胡同 → 莫札特出生地外觀", q: "Getreidegasse Salzburg" },
+          { time: "15:00", name: "220GRAD Rupertinum 咖啡暖身", q: "220GRAD Rupertinum Salzburg" },
+          { time: "15:45", name: "僧侶山 Mönchsberg 夕景（搭山壁電梯）", q: "MönchsbergAufzug Salzburg" },
+          { time: "17:15", name: "晚餐：Augustiner Bräustübl Mülln 修道院啤酒館", q: "Augustiner Bräu Kloster Mülln Salzburg" }
+        ],
+        tips: [
+          "Augustiner 修道院啤酒館務必準備歐元現金；同時順便準備好明天哈爾施塔特渡船零錢（€4／單程只收現金）。",
+          "日落約 16:30，15:45 前上僧侶山能拍到老城與要塞同框的絕美暖光。"
+        ]
+      },
+      {
+        day: 8, date: "1/8 (五)", city: "哈爾施塔特", country: "奧地利",
+        theme: "世界最美湖畔小鎮一日遊・明信片視角與湖畔烤魚",
+        hotel: "arte Hotel Salzburg", hotelArea: "薩爾斯堡中央車站旁",
+        hotelQuery: "arte Hotel Salzburg",
+        stops: [
+          { time: "上午", name: "Salzburg Hbf → Attnang-Puchheim 轉乘火車", q: "Salzburg Hauptbahnhof" },
+          { time: "10:45", name: "Hallstatt Bahnhof 搭 Stefanie 渡船進村", q: "Hallstatt Schiffstation" },
+          { time: "11:05", name: "北側 Classic Viewpoint 明信片經典視角", q: "Viewpoint Hallstatt Gosaumühlstraße" },
+          { time: "12:15", name: "午餐：Seewirt Zauner（現場候位・熱廚至 14:30）", q: "Seewirt Zauner Hallstatt" },
+          { time: "13:15", name: "湖岸木屋・教堂・碼頭小巷漫步補拍", q: "Hallstatt Market Square" },
+          { time: "19:00", name: "回薩爾斯堡晚餐：Braurestaurant IMLAUER（已確認）", q: "Braurestaurant IMLAUER Salzburg" }
+        ],
+        tips: [
+          "Attnang-Puchheim 轉車務必選緩衝較長班次，避免 2–3 分鐘極限轉乘；渡船單程 €4 只收現金，務必先記好末班船時間。",
+          "哈爾施塔特斜坡遇低溫極易結暗冰，建議隨身帶簡易冰爪備用；今日同步確認因斯布魯克未來 48 小時天氣。"
+        ]
+      },
+      {
+        day: 9, date: "1/9 (六)", city: "因斯布魯克", country: "奧地利",
+        theme: "前進阿爾卑斯山城・金頂屋・彩屋雪山同框與 12F 景觀晚餐",
+        hotel: "aDLERS Hotel Innsbruck", hotelArea: "因斯布魯克車站旁高樓景觀",
+        hotelQuery: "aDLERS Hotel Innsbruck",
+        stops: [
+          { time: "08:56", name: "ÖBB RJX 660（Salzburg → 10:43 Innsbruck）", q: "Innsbruck Hauptbahnhof" },
+          { time: "10:50", name: "車站 MPREIS 補給乾糧 ＋ aDLERS 寄放行李", q: "aDLERS Hotel Innsbruck" },
+          { time: "11:45", name: "午餐：Markthalle 輕食（週六至 13:00）", q: "Markthalle Innsbruck" },
+          { time: "13:15", name: "金頂屋 Goldenes Dachl 外觀拍攝", q: "Golden Roof Innsbruck" },
+          { time: "13:45", name: "Maria-Theresien-Straße・凱旋門・安娜柱", q: "Maria-Theresien-Straße Innsbruck" },
+          { time: "15:15", name: "Innbrücke 河橋（彩色屋＋雪山經典同框）", q: "Innbrücke Innsbruck" },
+          { time: "16:00", name: "Waltherpark 鐵藝涼亭拍雪山藍調剪影", q: "Waltherpark Innsbruck" },
+          { time: "18:00", name: "晚餐：weitsicht（aDLERS 12F 窗邊位已確認）", q: "weitsicht Restaurant Innsbruck" }
+        ],
+        tips: [
+          "Markthalle 週六 13:00 打烊，11:45–12:45 進場最保險（備案 Café Katzung）。",
+          "車站 MPREIS 順手買好明天上雪山的飲水、水果與能量零食。"
+        ]
+      },
+      {
+        day: 10, date: "1/10 (日)", city: "因斯布魯克", country: "奧地利",
+        theme: "Nordkette 北山纜車登頂 2,256m・雪山景觀午餐",
+        hotel: "aDLERS Hotel Innsbruck", hotelArea: "因斯布魯克車站旁",
+        hotelQuery: "aDLERS Hotel Innsbruck",
+        stops: [
+          { time: "09:30", name: "確認官方 Webcam、風況與纜車公告", q: "Congress Station Hungerburgbahn Innsbruck" },
+          { time: "10:00", name: "Nordkette 北山纜車（Hungerburg→Seegrube→Hafelekar）", q: "Nordkettenbahnen Innsbruck" },
+          { time: "12:15", name: "午餐：Seegrube 2,000m 雪山景觀餐廳", q: "Restaurant Seegrube Innsbruck" },
+          { time: "15:30", name: "下午茶：Café Munding 熱巧克力暖身", q: "Café Munding Innsbruck" },
+          { time: "18:00", name: "晚餐：Stiftskeller 蒂羅爾傳統料理（已確認）", q: "Stiftskeller Innsbruck" }
+        ],
+        tips: [
+          "D10 與 D11 採彈性天氣互換機制：晴天走 Nordkette（可啟用 Innsbruck Card 48h）；若陰雪白牆則與 D11 水晶世界對調。",
+          "山頂 2,256m 體感極低，防風帽、手套、墨鏡、簡易冰爪與貼身備用電池必帶。"
+        ]
+      },
+      {
+        day: 11, date: "1/11 (一)", city: "因斯布魯克", country: "奧地利",
+        theme: "施華洛世奇水晶世界・Bergisel 奧運滑雪跳台",
+        hotel: "aDLERS Hotel Innsbruck", hotelArea: "因斯布魯克車站旁",
+        hotelQuery: "aDLERS Hotel Innsbruck",
+        stops: [
+          { time: "10:20", name: "搭 Swarovski E-shuttle 前往 Wattens", q: "Innsbruck Hauptbahnhof" },
+          { time: "10:50", name: "施華洛世奇水晶奇幻世界（Giant・Wonder Chambers）", q: "Swarovski Kristallwelten" },
+          { time: "12:30", name: "園區外帶咖啡與點心", q: "Swarovski Kristallwelten" },
+          { time: "15:15", name: "Bergisel 滑雪跳台觀景平台", q: "Bergisel Ski Jump Innsbruck" },
+          { time: "17:30", name: "選配晚餐：Gasthaus Anich（視胃口安排）", q: "Gasthaus Anich Innsbruck" }
+        ],
+        tips: [
+          "預先核對 Swarovski E-shuttle 冬季發車班次（約 10:20／10:40）；Bergisel 務必於 16:15 前離場避免山谷光線消失。",
+          "明早 08:17 搭長途跨國列車，今晚提早整理行李休息。"
+        ]
+      },
+      {
+        day: 12, date: "1/12 (二)", city: "布達佩斯", country: "匈牙利",
+        theme: "跨國鐵路大移動・開窗見國會大廈・匈牙利烤鴨饗宴",
+        hotel: "Park Plaza Budapest", hotelArea: "布達側 Batthyány tér 河岸第一排",
+        hotelQuery: "Park Plaza Budapest",
+        stops: [
+          { time: "08:17", name: "ÖBB RJX 765（Innsbruck → 12:32 Wien Hbf）", q: "Innsbruck Hauptbahnhof" },
+          { time: "12:32", name: "Wien Hbf 站內轉乘 68 分鐘（買簡餐、不離站）", q: "Wien Hauptbahnhof" },
+          { time: "13:40", name: "ÖBB RJX 63（Wien Hbf → 16:29 Budapest-Keleti）", q: "Budapest Keleti Railway Station" },
+          { time: "16:45", name: "BudapestGO 單程票搭 M2 紅線至 Batthyány tér", q: "Batthyány tér Budapest" },
+          { time: "17:20", name: "Park Plaza Check-in（開窗拍國會大廈河景）", q: "Park Plaza Budapest" },
+          { time: "18:30", name: "晚餐：Kacsa Restaurant 招牌烤鴨（已確認）", q: "Kacsa Restaurant Budapest" }
+        ],
+        tips: [
+          "Wien Hbf 轉乘 68 分鐘充裕，確認 RJX 63 月台後在站內買簡餐飲水，不要離開車站。",
+          "抵達 Park Plaza 推開河景房窗簾那一刻記得錄影，國會大廈正對面超震撼！"
+        ]
+      },
+      {
+        day: 13, date: "1/13 (三)", city: "布達佩斯", country: "匈牙利",
+        theme: "清晨漁人堡・塞切尼冬季溫泉・多瑙河夜遊船",
+        hotel: "Park Plaza Budapest", hotelArea: "布達側 Batthyány tér",
+        hotelQuery: "Park Plaza Budapest",
+        stops: [
+          { time: "08:00", name: "漁人堡・馬提亞斯教堂・布達城堡 Savoy Terrace", q: "Fisherman's Bastion Budapest" },
+          { time: "11:45", name: "景觀午餐：Aranybástya（12/30 開放訂位）", q: "Aranybástya Restaurant Budapest" },
+          { time: "13:25", name: "匈牙利音樂之家 House of Music 外觀建築", q: "House of Music Hungary" },
+          { time: "14:15", name: "Széchenyi 塞切尼溫泉（黃昏蒸氣光）", q: "Széchenyi Thermal Bath Budapest" },
+          { time: "16:15", name: "回 Park Plaza 放濕泳衣、吹髮換裝", q: "Park Plaza Budapest" },
+          { time: "17:20", name: "Legenda Danube Legend 多瑙河遊船（Dock 7）", q: "Legenda City Cruises Dock 7 Vigadó tér Budapest" },
+          { time: "19:00", name: "晚餐：Paprika Kitchen & Bar（已確認）", q: "Paprika Kitchen & Bar Zrínyi utca 18 Budapest" }
+        ],
+        tips: [
+          "13:00 啟用 BudapestGO 24h 券（剛好涵蓋隔天早上去車站）；泡溫泉記得帶泳衣、防滑拖鞋、快乾毛巾與防水袋。",
+          "遊船下船後直接叫 Bolt 前往 Paprika Kitchen & Bar 最省時不吹冷風。"
+        ]
+      },
+      {
+        day: 14, date: "1/14 (四)", city: "維也納", country: "奧地利",
+        theme: "前進音樂之都・巴洛克國圖・維也納國家歌劇院之夜",
+        hotel: "Hotel Am Konzerthaus Vienna - MGallery", hotelArea: "維也納市中心（D 號電車直達）",
+        hotelQuery: "Hotel Am Konzerthaus Vienna",
+        stops: [
+          { time: "09:30", name: "ÖBB RJX 62（Budapest → 12:20 Wien Hbf 靜音車廂）", q: "Wien Hauptbahnhof" },
+          { time: "12:20", name: "搭 D 號電車 → Hotel Am Konzerthaus 寄放行李", q: "Hotel Am Konzerthaus Vienna" },
+          { time: "13:20", name: "Café Demel 皇帝煎餅外帶窗", q: "Café Demel Vienna" },
+          { time: "14:10", name: "奧地利國家圖書館 Prunksaal 巴洛克大廳", q: "State Hall of the Austrian National Library" },
+          { time: "15:20", name: "聖史蒂芬大教堂 Stephansdom ＋ Graben 街區", q: "St. Stephen's Cathedral Vienna" },
+          { time: "17:30", name: "歌劇前晚餐：Gastwirtschaft Pürstner（已確認）", q: "Gastwirtschaft Pürstner Vienna" },
+          { time: "18:30", name: "維也納國家歌劇院《被出賣的新娘》（19:00 開演）", q: "Vienna State Opera" }
+        ],
+        tips: [
+          "16:05 準時回飯店 Check-in 換正式服裝；Pürstner 晚餐 18:15 前必須離席，確保 18:30 入場寄放厚外套。",
+          "歌劇演出（19:00–22:15）期間禁止拍照錄影，中場休息與大廳建築可自由留念。"
+        ]
+      },
+      {
+        day: 15, date: "1/15 (五)", city: "維也納", country: "奧地利",
+        theme: "美泉宮皇室巡禮・阿嬤咖啡館・上美景宮《吻》・清燉牛肉收官",
+        hotel: "Hotel Am Konzerthaus Vienna - MGallery", hotelArea: "維也納市中心",
+        hotelQuery: "Hotel Am Konzerthaus Vienna",
+        stops: [
+          { time: "09:15", name: "搭 U4 地鐵前往美泉宮", q: "Schönbrunn Palace Vienna" },
+          { time: "10:00", name: "美泉宮 Schönbrunn Palace 參觀 ＋ 花園軸線", q: "Schönbrunn Palace Vienna" },
+          { time: "12:15", name: "午餐：Vollpension 阿嬤咖啡館（已確認）", q: "Vollpension Schleifmühlgasse 16 Vienna" },
+          { time: "14:00", name: "上美景宮 Upper Belvedere《吻》（15 分鐘入場窗）", q: "Upper Belvedere Vienna" },
+          { time: "15:45", name: "上美景宮花園與水池倒影補拍", q: "Belvedere Palace Gardens Vienna" },
+          { time: "18:30", name: "最終夜晚餐：Plachutta Wollzeile（已確認）", q: "Plachutta Wollzeile Vienna" }
+        ],
+        tips: [
+          "上美景宮門票為 14:00 場次（15 分鐘入場窗口），Vollpension 抓 13:05 離開最穩妥。",
+          "今晚辦理東方航空線上報到，並將明早托運／手提退稅商品與發票分類裝箱。"
+        ]
+      },
+      {
+        day: 16, date: "1/16 (六)", city: "維也納 → 台北", country: "返程",
+        theme: "維也納機場退稅 SOP・滿載回憶返抵台灣",
+        hotel: "溫暖的家（1/17 14:00 抵 TPE T2）", hotelArea: "平安賦歸",
+        hotelQuery: "Vienna International Airport Terminal 3",
+        stops: [
+          { time: "07:30", name: "飯店早餐・護照、登機資料與退稅單總檢查", q: "Hotel Am Konzerthaus Vienna" },
+          { time: "08:30", name: "叫 Uber ／ Bolt 前往維也納機場（預估 €40–45）", q: "Vienna International Airport Terminal 3" },
+          { time: "09:00", name: "VIE T3 托運退稅驗證 → 報到托運 → 安檢手提退稅", q: "Vienna International Airport Terminal 3" },
+          { time: "12:25", name: "東方航空 MU 5064 起飛（經西安・上海轉機返台）", q: "Taiwan Taoyuan International Airport Terminal 2" }
+        ],
+        tips: [
+          "退稅順序絕不可顛倒：托運行李中的退稅品須先找海關驗證蓋章，再交航空公司托運；手提商品於安檢後驗證。",
+          "祝一路順風，1/17 14:00 平安返抵桃園機場第二航廈！"
+        ]
+      }
+    ];
 
-      const gmapsUrl = (q) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
+    const TRANSITS = [
+      { day: "D5 · 1/5 (二)", badge: "已購票", bClass: "badge-ok", title: "RegioJet 巴士｜布拉格 → 庫倫洛夫", desc: "10:00 Prague Na Knížecí (月台 1) → 12:35 Český Krumlov Špičák（車程 2h 35m，QR Code 登車）。", q: "Na Knížecí bus station Prague" },
+      { day: "D6 · 1/6 (三)", badge: "已付款", bClass: "badge-ok", title: "CK Shuttle 私人接駁｜庫倫洛夫 → 薩爾斯堡", desc: "09:10 庫倫洛夫飯店門到門接送 → 直達 arte Hotel Salzburg（確切抵達以 voucher 為準）。", q: "arte Hotel Salzburg" },
+      { day: "D8 · 1/8 (五)", badge: "12/15 訂票", bClass: "badge-warn", title: "ÖBB 火車＋渡船｜薩爾斯堡 ↔ 哈爾施塔特", desc: "Attnang-Puchheim 轉乘（務必選緩衝長班次）；Hallstatt 渡船 Stefanie €4 單程只收現金。", q: "Hallstatt Bahnhof" },
+      { day: "D9 · 1/9 (六)", badge: "已購票", bClass: "badge-ok", title: "ÖBB RJX 660｜薩爾斯堡 → 因斯布魯克", desc: "08:56 Salzburg Hbf → 10:43 Innsbruck Hbf（直達高速列車，車程 1h 47m）。", q: "Innsbruck Hauptbahnhof" },
+      { day: "D12 · 1/12 (二)", badge: "已購票", bClass: "badge-ok", title: "ÖBB RJX 765 ＋ RJX 63｜因斯布魯克 → 維也納 → 布達佩斯", desc: "08:17 Innsbruck → 12:32 Wien Hbf（站內轉乘 68 分鐘不離站）→ 13:40 RJX 63 → 16:29 Budapest-Keleti。", q: "Wien Hauptbahnhof" },
+      { day: "D14 · 1/14 (四)", badge: "已購票", bClass: "badge-ok", title: "ÖBB RJX 62｜布達佩斯 → 維也納", desc: "09:30 Budapest-Keleti → 12:20 Wien Hbf（靜音車廂 Ruhezone），抵達後轉 D 號電車進城。", q: "Wien Hauptbahnhof" },
+      { day: "D16 · 1/16 (六)", badge: "現場叫車", bClass: "badge-navy", title: "Uber ／ Bolt｜維也納飯店 → VIE T3 機場", desc: "08:30 準時從 Hotel Am Konzerthaus 出發，目標 09:00 抵達機場辦理退稅（預估 €40–45）。", q: "Vienna International Airport Terminal 3" }
+    ];
 
-      // Read initial day from hash (#day-3) or query (?day=3)
-      function getInitialDay() {
-        const hashMatch = location.hash.match(/day-?(\d+)/i);
-        if (hashMatch) {
-          const n = parseInt(hashMatch[1], 10);
-          if (n >= 1 && n <= days.length) return n;
+    const HOTELS = [
+      { dates: "1/1 – 1/5", nights: "4 晚", city: "布拉格", name: "Hotel Royal Prague", area: "Karlín 區・近地鐵 B 線 Křižíkova", desc: "新興質感街區，治安佳且美食咖啡廳密集，機場 59 號電車轉地鐵直達。", q: "Hotel Royal Prague" },
+      { dates: "1/5 – 1/6", nights: "1 晚", city: "庫倫洛夫", name: "Castle View Apartments", area: "老城核心區", desc: "步行即達城堡區與河灣觀景點，隔天 CK Shuttle 門到門接駁方便。", q: "Castle View Apartments Český Krumlov" },
+      { dates: "1/6 – 1/9", nights: "3 晚", city: "薩爾斯堡", name: "arte Hotel Salzburg", area: "中央火車站旁", desc: "高樓視野佳，前往哈爾施塔特與因斯布魯克搭車零負擔；15:00 Check-in。", q: "arte Hotel Salzburg" },
+      { dates: "1/9 – 1/12", nights: "3 晚", city: "因斯布魯克", name: "aDLERS Hotel Innsbruck", area: "車站旁地標飯店", desc: "房內與 12F weitsicht 餐廳擁阿爾卑斯雪山全景，樓下就是 MPREIS 超市。", q: "aDLERS Hotel Innsbruck" },
+      { dates: "1/12 – 1/14", nights: "2 晚", city: "布達佩斯", name: "Park Plaza Budapest", area: "布達側 Batthyány tér 河岸", desc: "M2 紅線直達，推窗正對多瑙河與匈牙利國會大廈，上漁人堡超近。", q: "Park Plaza Budapest" },
+      { dates: "1/14 – 1/16", nights: "2 晚", city: "維也納", name: "Hotel Am Konzerthaus Vienna - MGallery", area: "市中心音樂廳旁", desc: "Wien Hbf 搭 D 號電車直達，散步可到國家歌劇院、美景宮與 U4 地鐵。", q: "Hotel Am Konzerthaus Vienna" }
+    ];
+
+    const DINING = [
+      { day: "D1 · 1/1", time: "13:00 午餐", city: "布拉格", name: "Restaurace Mincovna", dish: "舊城廣場旁現代捷克料理・元旦營業", status: "confirmed", statusText: "✅ 已確認", note: "元旦少數確認營業之口碑名店", q: "Restaurace Mincovna Prague" },
+      { day: "D1 · 1/1", time: "18:30 晚餐", city: "布拉格", name: "KRO Karlín", dish: "Karlín 質感烤雞與現代歐陸餐酒", status: "pending", statusText: "⏳ 待回信確認", note: "備案：Lokál Hamburk（開至 23:00）／ Krystal Bistro", q: "KRO Karlín Sokolovská 79 Prague" },
+      { day: "D2 · 1/2", time: "12:30 午餐", city: "布拉格", name: "Kuchyň", dish: "城堡山腳高分景觀捷克家常鍋物", status: "confirmed", statusText: "✅ 已確認", note: "用餐時間 12:30–14:15，吃完步行下山趕 15:00 天文鐘", q: "Kuchyň Hradčanské náměstí Prague" },
+      { day: "D2 · 1/2", time: "16:30 午茶", city: "布拉格", name: "Café Louvre", dish: "百年羅浮咖啡館・濃郁熱巧克力", status: "walkin", statusText: "🚶 現場入座", note: "冬日暖身首選", q: "Café Louvre Prague" },
+      { day: "D2 · 1/2", time: "18:30 晚餐", city: "布拉格", name: "Výtopna Railway Restaurant", dish: "瓦茨拉夫廣場小火車送餐主題餐廳", status: "confirmed", statusText: "✅ 已確認", note: "拍 Vlog 趣味畫面必收", q: "Výtopna Railway Restaurant Wenceslas Square Prague" },
+      { day: "D3 · 1/3", time: "11:45 午餐", city: "布拉格", name: "Supernova Bakehouse", dish: "Holešovice 精品烘焙與輕食", status: "walkin", statusText: "🚶 現場入座", note: "備案：Vnitroblock 工業風咖啡空間", q: "Supernova Bakehouse Holešovice Prague" },
+      { day: "D3 · 1/3", time: "17:30 晚餐", city: "布拉格", name: "U Medvídků", dish: "百年釀酒廠餐廳・烤豬腳與黑啤", status: "confirmed", statusText: "✅ 已確認", note: "經典必吃捷克傳統啤酒館", q: "U Medvídků Prague" },
+      { day: "D4 · 1/4", time: "11:45 早午餐", city: "布拉格", name: "Café Imperial", dish: "世界最美陶瓷馬賽克百年咖啡廳", status: "confirmed", statusText: "✅ 已確認", note: "提早拍空景與彩繪天花板", q: "Café Imperial Prague" },
+      { day: "D4 · 1/4", time: "17:30 晚餐", city: "布拉格", name: "U Kroka", dish: "高堡腳下超高評分捷克家常菜", status: "confirmed", statusText: "✅ 已確認", note: "高堡拍完藍調步行即達", q: "U Kroka Prague" },
+      { day: "D4 · 1/4", time: "20:00 小酌", city: "布拉格", name: "Terasa U Prince", dish: "舊城廣場屋頂露台夜景酒吧", status: "confirmed", statusText: "✅ 已確認", note: "直望天文鐘與泰恩教堂夜景", q: "Terasa U Prince Prague" },
+      { day: "D5 · 1/5", time: "12:50 午餐", city: "庫倫洛夫", name: "MLS Crêperie ／ Kolektiv Café", dish: "老城快速可麗餅與精品咖啡", status: "walkin", statusText: "🚶 現場外帶", note: "若巴士延誤直接外帶邊走邊吃", q: "MLS Crêperie Český Krumlov" },
+      { day: "D5 · 1/5", time: "18:00 晚餐", city: "庫倫洛夫", name: "Krčma Šatlava", dish: "中世紀地窖明火炭烤豬肋排與豬腳", status: "confirmed", statusText: "✅ 已確認", note: "CK 必訪人氣地窖餐廳（備案 Na Louži）", q: "Krčma v Šatlavské ulici Český Krumlov" },
+      { day: "D6 · 1/6", time: "18:30 晚餐", city: "薩爾斯堡", name: "Die Weinstube ／ Bärenwirt", dish: "奧地利傳統酒館炸雞與鄉村料理", status: "pending", statusText: "⏳ 三王節確認中", note: "若無回信則改訂 St. Peter Stiftskulinarium", q: "Die Weinstube Salzburg" },
+      { day: "D7 · 1/7", time: "12:45 午餐", city: "薩爾斯堡", name: "Zwettler's Wirtshaus", dish: "老城道地奧地利炸豬排與燉牛肉", status: "walkin", statusText: "🚶 現場入座", note: "另有 My Mom's Bakery、220GRAD 咖啡暖身", q: "Zwettler's Wirtshaus Salzburg" },
+      { day: "D7 · 1/7", time: "17:15 晚餐", city: "薩爾斯堡", name: "Augustiner Bräustübl Mülln", dish: "400 年修道院木桶現打啤酒館", status: "walkin", statusText: "🚶 現場入座", note: "⚠️ 務必準備歐元現金！", q: "Augustiner Bräu Kloster Mülln Salzburg" },
+      { day: "D8 · 1/8", time: "12:15 午餐", city: "哈爾施塔特", name: "Seewirt Zauner", dish: "哈爾施塔特招牌現烤湖魚", status: "walkin", statusText: "🚶 不接受訂位", note: "熱廚只供應至 14:30，拍完北側視角即前往候位", q: "Seewirt Zauner Hallstatt" },
+      { day: "D8 · 1/8", time: "19:00 晚餐", city: "薩爾斯堡", name: "Braurestaurant IMLAUER", dish: "奧地利經典料理與精釀啤酒", status: "confirmed", statusText: "✅ 已確認", note: "回薩爾斯堡若列車延誤備案 Gasthof Alter Fuchs", q: "Braurestaurant IMLAUER Salzburg" },
+      { day: "D9 · 1/9", time: "11:45 午餐", city: "因斯布魯克", name: "Markthalle Innsbruck", dish: "河畔室內市集輕食與在地小吃", status: "walkin", statusText: "🚶 現場入座", note: "⚠️ 週六 13:00 打烊（備案 Café Katzung）", q: "Markthalle Innsbruck" },
+      { day: "D9 · 1/9", time: "18:00 晚餐", city: "因斯布魯克", name: "weitsicht (aDLERS 12F)", dish: "高空全景阿爾卑斯精緻西餐", status: "confirmed", statusText: "✅ 已確認窗邊位", note: "下榻飯店 12 樓，已確認保留窗邊景觀桌", q: "weitsicht Restaurant Innsbruck" },
+      { day: "D10 · 1/10", time: "12:15 午餐", city: "因斯布魯克", name: "Restaurant Seegrube", dish: "海拔 2,000m 雪山纜車站景觀午餐", status: "walkin", statusText: "🚶 現場入座", note: "下午下山去 Café Munding 喝熱巧克力", q: "Restaurant Seegrube Innsbruck" },
+      { day: "D10 · 1/10", time: "18:00 晚餐", city: "因斯布魯克", name: "Stiftskeller Innsbruck", dish: "老城拱頂酒窖蒂羅爾烤豬腳與啤酒", status: "confirmed", statusText: "✅ 已確認", note: "備案：Ottoburg", q: "Stiftskeller Innsbruck" },
+      { day: "D12 · 1/12", time: "18:30 晚餐", city: "布達佩斯", name: "Kacsa Restaurant", dish: "匈牙利招牌油封鴨腿與現場小提琴", status: "confirmed", statusText: "✅ 已確認", note: "原 Rosenstein 已取消改此家，離飯店超近", q: "Kacsa Restaurant Budapest" },
+      { day: "D13 · 1/13", time: "11:45 午餐", city: "布達佩斯", name: "Aranybástya", dish: "城堡山俯瞰多瑙河與國會大廈景觀餐", status: "pending", statusText: "⏳ 12/30 開放訂位", note: "⚠️ 官網限兩週內訂位，12/30 立刻寫信鎖定室內靠窗位！", q: "Aranybástya Restaurant Budapest" },
+      { day: "D13 · 1/13", time: "19:00 晚餐", city: "布達佩斯", name: "Paprika Kitchen & Bar", dish: "經典匈牙利紅椒燉牛肉與家常菜", status: "confirmed", statusText: "✅ 已確認", note: "Legenda 遊船下船後直接叫 Bolt 前往", q: "Paprika Kitchen & Bar Zrínyi utca 18 Budapest" },
+      { day: "D14 · 1/14", time: "13:20 甜點", city: "維也納", name: "Café Demel", dish: "皇室御用甜點店・現做皇帝煎餅", status: "walkin", statusText: "🚶 外帶窗排隊", note: "若排隊過長果斷縮短，勿耽誤國圖與換裝", q: "Café Demel Vienna" },
+      { day: "D14 · 1/14", time: "17:30 晚餐", city: "維也納", name: "Gastwirtschaft Pürstner", dish: "歌劇院周邊老字號維也納炸豬排", status: "confirmed", statusText: "✅ 已確認", note: "⚠️ 須於 18:15 前離席趕 19:00 國家歌劇院", q: "Gastwirtschaft Pürstner Vienna" },
+      { day: "D15 · 1/15", time: "12:15 午餐", city: "維也納", name: "Vollpension (Schleifmühlgasse)", dish: "人氣阿嬤手工蛋糕與復古溫馨午餐", status: "confirmed", statusText: "✅ 已確認", note: "13:05 左右出發，確保趕上 14:00 上美景宮入場窗", q: "Vollpension Schleifmühlgasse 16 Vienna" },
+      { day: "D15 · 1/15", time: "18:30 晚餐", city: "維也納", name: "Plachutta Wollzeile", dish: "維也納殿堂級清燉牛肉 Tafelspitz", status: "confirmed", statusText: "✅ 已確認", note: "18:30–20:30 蜜月最終夜完美收官", q: "Plachutta Wollzeile Vienna" }
+    ];
+
+    const PACKING_CATEGORIES = [
+      { id: "snow", icon: "❄️", title: "雪地防寒與防滑穿搭", desc: "1 月中歐零下氣溫・室內強暖氣洋蔥式搭配" },
+      { id: "special", icon: "🎭", title: "維也納歌劇院 ＆ 溫泉專屬", desc: "D13 塞切尼溫泉與 D14 國家歌劇院必備" },
+      { id: "docs", icon: "📄", title: "證件、現金與退稅整理", desc: "跨捷奧匈三國＋VIE 機場退稅" },
+      { id: "tech", icon: "🔌", title: "3C 電力、轉接頭與攝影", desc: "低溫護電・歐規插頭・防盜隨身配件" },
+      { id: "care", icon: "🧴", title: "乾燥保養、藥品與實用小物", desc: "歐陸暖氣房超乾・石板路日均萬步對策" }
+    ];
+
+    const DEFAULT_PACKING_ITEMS = [
+      // snow
+      { id: "p_spikes", cat: "snow", tag: "當地必備", tagClass: "badge-rose", name: "簡易冰爪／雪地防滑鞋套（附收納袋）", note: "哈爾施塔特結冰坡道、CK 石板路、布達城堡與因斯布魯克雪地防滑救命神器（記得托運勿放隨身）。" },
+      { id: "p_boots", cat: "snow", tag: "必備", tagClass: "badge-rose", name: "防水防滑保暖雪靴／登山鞋", note: "深齒紋鞋底＋出發前噴好防潑水噴霧，對抗融雪泥水與結冰石板路。" },
+      { id: "p_jacket", cat: "snow", tag: "必備", tagClass: "badge-rose", name: "防風防水羽絨／雪地外套（具內袋）", note: "Nordkette 2,256m 山頂強風極冷；外套內袋可用來幫備用相機電池保暖。" },
+      { id: "p_thermal", cat: "snow", tag: "必備", tagClass: "badge-rose", name: "美麗諾羊毛發熱衣 ＆ 發熱褲（各 2–3 套）", note: "歐洲火車、博物館與餐廳暖氣極強，內層透氣不悶汗、進室內脫外套就剛剛好。" },
+      { id: "p_midlayer", cat: "snow", tag: "必備", tagClass: "badge-navy", name: "中層毛衣／刷毛衣 ＆ 防風保暖長褲", note: "搭配蜜月拍照色系（米白、駝色、深藍、酒紅在雪景與紅屋頂最上鏡）。" },
+      { id: "p_gloves", cat: "snow", tag: "必備", tagClass: "badge-rose", name: "防風觸控保暖手套（可操作手機／相機）", note: "戶外拍藍調、拉行李與北山纜車必備，雙手才不會凍僵。" },
+      { id: "p_beanie", cat: "snow", tag: "必備", tagClass: "badge-navy", name: "蓋耳毛帽 ＋ 圍巾／防風脖圍", note: "橋面與河岸（查理大橋、多瑙河遊船）風大，頭部與頸部保暖體感差超多。" },
+      { id: "p_socks", cat: "snow", tag: "必備", tagClass: "badge-navy", name: "厚羊毛襪（5–6 雙）", note: "保暖吸汗，走萬步也較不易起水泡。" },
+      { id: "p_sunglasses", cat: "snow", tag: "雪山必備", tagClass: "badge-warn", name: "太陽眼鏡／防紫外線雪鏡", note: "D10 Nordkette 晴天雪地反光極強，沒戴墨鏡容易刺眼流淚。" },
+      { id: "p_warmers", cat: "snow", tag: "強烈建議", tagClass: "badge-gold", name: "貼式暖暖包 ＋ 足底暖暖包", note: "等夕陽、走哈爾施塔特與上雪山時貼在背心、腳底與口袋（托運較不佔手提空間）。" },
+
+      // special
+      { id: "p_opera_wear", cat: "special", tag: "D14 必備", tagClass: "badge-rose", name: "維也納國家歌劇院正式服裝", note: "襯衫／質感針織＋深色西裝褲或長洋裝、長大衣（劇院規定不可穿牛仔短褲、運動服或拖鞋）。" },
+      { id: "p_opera_shoes", cat: "special", tag: "D14 建議", tagClass: "badge-gold", name: "俐落皮鞋／素面深色短靴", note: "D14 歌劇院與 D9 weitsicht、D15 Plachutta 正式場合兼顧體面與保暖。" },
+      { id: "p_swimsuit", cat: "special", tag: "D13 必備", tagClass: "badge-rose", name: "泳衣／泳褲（兩人份）", note: "D13 布達佩斯塞切尼戶外溫泉必備，現場購買選擇少且貴。" },
+      { id: "p_slippers", cat: "special", tag: "D13 必備", tagClass: "badge-rose", name: "防滑拖鞋（泡湯 ＆ 飯店穿）", note: "塞切尼冬季戶外池邊地面極冰且濕滑，穿拖鞋走動才安全；歐洲飯店大多不提供免洗拖鞋。" },
+      { id: "p_towel", cat: "special", tag: "D13 建議", tagClass: "badge-gold", name: "輕量快乾毛巾 ＋ 乾濕分離防水袋", note: "自備毛巾省去現場排隊押金，泡完將濕泳衣收進防水袋帶回 Park Plaza。" },
+      { id: "p_waterpouch", cat: "special", tag: "D13 選配", tagClass: "badge-navy", name: "手機防水掛袋", note: "拍冬季零下戶外溫泉蒸氣大片防潑水起霧。" },
+
+      // docs
+      { id: "p_passport", cat: "docs", tag: "必備", tagClass: "badge-rose", name: "護照（效期＞6 個月）＋ 護照影本／大頭照", note: "影本與電子檔分開存放，以備不時之需。" },
+      { id: "p_euro_cash", cat: "docs", tag: "當地必備", tagClass: "badge-rose", name: "歐元現金 ＆ 小額硬幣（€1、€2、€5、€10）", note: "Hallstatt 渡船 Stefanie €4／人只收現金、薩爾斯堡 Augustiner 啤酒館、歐洲公廁投幣。" },
+      { id: "p_cards", cat: "docs", tag: "必備", tagClass: "badge-rose", name: "高回饋實體信用卡 2–3 張（含 PIN 碼）", note: "分開放不同包防遺失；歐洲刷卡一律選當地幣別（CZK / EUR / HUF），拒絕 DCC 刷台幣。" },
+      { id: "p_vouchers", cat: "docs", tag: "必備", tagClass: "badge-rose", name: "離線票券總檔（PDF / Wallet 備份）", note: "華航／東航機票、6 間飯店憑證、ÖBB、RegioJet、CK Shuttle、Winterfest、Legenda、歌劇院、美景宮。" },
+      { id: "p_insurance", cat: "docs", tag: "強烈建議", tagClass: "badge-gold", name: "歐洲旅平險／申根醫療保險英文證明", note: "備妥電子檔與紙本，含醫療與班機延誤理賠條款。" },
+      { id: "p_taxfolder", cat: "docs", tag: "D16 必備", tagClass: "badge-gold", name: "L 型透明資料夾（退稅單專用）", note: "集中收納所有退稅單、收據與護照，D16 維也納機場退稅海關查驗不手忙腳亂。" },
+
+      // tech
+      { id: "p_adapter", cat: "tech", tag: "當地必備", tagClass: "badge-rose", name: "歐規雙圓腳轉接頭（Type C / F）× 2–3 顆", note: "捷克、奧地利、匈牙利皆為 230V 雙圓腳（4.8mm 粗針最穩不鬆脫）。" },
+      { id: "p_gan", cat: "tech", tag: "必備", tagClass: "badge-navy", name: "多孔 GaN 快充頭 ＋ 長度 1.5–2m 充電線", note: "歐洲老建築改建飯店插座少且常離床較遠，多孔快充一次充手機、手錶、相機超省事。" },
+      { id: "p_powerbank", cat: "tech", tag: "必備", tagClass: "badge-rose", name: "大容量行動電源（僅限隨身手提）", note: "零下低溫手機電量掉很快；嚴禁托運，標示瓦時（Wh）須清晰以利大陸轉機安檢。" },
+      { id: "p_esim", cat: "tech", tag: "必備", tagClass: "badge-rose", name: "歐洲跨國 eSIM / 漫遊方案開通", note: "確認涵蓋捷克、奧地利、匈牙利三國；出發前先截圖安裝 QR Code。" },
+      { id: "p_camera", cat: "tech", tag: "拍攝必備", tagClass: "badge-gold", name: "相機、全景運動相機／空拍機、備用電池與記憶卡", note: "備用鋰電池一律隨身手提；戶外將備電貼身放內袋防低溫斷電，並帶大夾鏈袋防進出暖氣房溫差起霧。" },
+      { id: "p_drone_doc", cat: "tech", tag: "空拍必備", tagClass: "badge-navy", name: "歐盟 EASA A1/A3 飛行證與註冊貼紙（若有帶空拍機）", note: "機身貼好操作人編號，並事先查好布拉格、維也納、布達佩斯市區禁飛區規定。" },
+      { id: "p_lanyard", cat: "tech", tag: "防盜必備", tagClass: "badge-warn", name: "防盜手機掛繩 ＋ 拉鍊防盜隨身斜背包", note: "布拉格舊城廣場、查理大橋、布達佩斯地鐵與維也納車站人潮多，手機掛繩防搶最安心。" },
+
+      // care
+      { id: "p_moisturize", cat: "care", tag: "冬季必備", tagClass: "badge-rose", name: "高保濕護唇膏、護手霜、身體乳 ＆ 凡士林", note: "歐洲冬季室外乾冷＋室內暖氣極乾，沒擦很容易嘴唇乾裂或鼻腔流血。" },
+      { id: "p_meds", cat: "care", tag: "必備", tagClass: "badge-rose", name: "個人常備藥 ＆ 休足／酸痛貼布", note: "感冒退燒、止痛、腸胃、過敏、OK 繃；歐洲老城石板路日均 1.5 萬步，貼布超救腿。" },
+      { id: "p_thermos", cat: "care", tag: "強烈建議", tagClass: "badge-gold", name: "輕量保溫瓶（350–500ml）", note: "歐洲餐廳多不提供免費熱水，出門前在飯店裝熱水，冷風中喝一口超幸福。" },
+      { id: "p_ecobag", cat: "care", tag: "當地實用", tagClass: "badge-navy", name: "輕量摺疊購物袋 × 2", note: "歐洲超市塑膠袋皆需付費，1/5 晚間在 CK 買三王節備糧與採買伴手禮很好用。" },
+      { id: "p_umbrella", cat: "care", tag: "建議", tagClass: "badge-navy", name: "抗風摺疊傘", note: "1 月中歐除下雪外也偶有凍雨或雨夾雪。" },
+      { id: "p_scale", cat: "care", tag: "返程必備", tagClass: "badge-gold", name: "手提行李電子秤 ＋ 衣物壓縮袋", note: "精準控制東方航空返程托運重量，冬衣與戰利品收納不超重。" },
+      { id: "p_toiletries", cat: "care", tag: "必備", tagClass: "badge-navy", name: "牙刷牙膏、個人盥洗保養品與隱形眼鏡", note: "歐洲環保政策，絕大多數飯店（含星級）皆不主動提供牙刷、牙膏與刮鬍刀。" }
+    ];
+
+    const CHECKLIST_ITEMS = [
+      { id: "c_hallstatt", date: "12/15", title: "查 1/8 Hallstatt 2027 新班表並訂 ÖBB 火車票", desc: "Attnang-Puchheim 轉乘選長緩衝（勿選 2–3 分鐘），同時確認 Stefanie 末班渡船時刻。" },
+      { id: "c_schoenbrunn", date: "12/25 前", title: "確認美泉宮門票與室內拍攝許可", desc: "若計畫在美泉宮室內進行正式拍攝，須於 12/25 前提出許可申請。" },
+      { id: "c_aranybastya", date: "12/30", title: "搶訂 D13 布達佩斯 Aranybástya 景觀午餐", desc: "官網僅開放兩週內預約，12/30 起立刻寄信鎖定 1/13 午餐 2 位「室內靠窗看國會大廈」座位。" },
+      { id: "c_dinners", date: "出發前", title: "追蹤 1/1 KRO Karlín 與 1/6 薩爾斯堡三王節晚餐回信", desc: "確認元旦與三王節營業與訂位狀態，若無回覆即啟用備案（Lokál Hamburk ／ St. Peter）。" },
+      { id: "c_vouchers", date: "出發前", title: "核對 6 間飯店憑證、ÖBB 電子票與東航托運限重", desc: "所有電子票券（機票、RegioJet、CK Shuttle、ÖBB、Winterfest、Legenda、歌劇院、美景宮）離線存 PDF。" },
+      { id: "c_apps", date: "出發前", title: "安裝交通 App 與下載 Google Maps 離線地圖", desc: "PID Lítačka、ÖBB Tickets、RegioJet、BudapestGO、WienMobil、Bolt、Uber。" },
+      { id: "c_weather", date: "1/8 (48h前)", title: "依天氣決策因斯布魯克 D10／D11 是否互換", desc: "看官方 Webcam 與風況：晴天走 Nordkette（買 Innsbruck Card 48h €79／人）；走冰川則不買卡。" },
+      { id: "c_checkin", date: "1/15 晚間", title: "東方航空線上報到 ＋ 分類退稅商品", desc: "將托運與手提退稅品分開整理，收據、退稅單與護照放隨身夾層，準備明早 08:30 叫車去 VIE。" }
+    ];
+
+    // ==================== STATE ====================
+    let currentDay = 1;
+    let wallOpen = false;
+    let lbScale = 1;
+    let resolvedImages = {};
+    let activeTransitFilter = "all";
+    let activeDiningCity = "全部";
+    let activeDiningStatus = "all";
+    let activePackingCat = "all";
+
+    // ==================== NAVIGATION ====================
+    function switchTab(tabId) {
+      document.querySelectorAll(".tab-panel").forEach(p => p.classList.toggle("active", p.id === `tab-${tabId}`));
+      document.querySelectorAll(".nav-btn, .m-nav-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === tabId));
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      try { history.replaceState(null, "", `#${tabId}`); } catch (e) {}
+    }
+
+    document.querySelectorAll(".nav-btn, .m-nav-btn").forEach(btn => {
+      btn.addEventListener("click", () => switchTab(btn.dataset.tab));
+    });
+
+    function openDay(dayNum) {
+      currentDay = Math.max(1, Math.min(16, dayNum));
+      if (wallOpen) toggleWall(false);
+      renderDayDetail();
+      switchTab("maps");
+    }
+
+    // ==================== COUNTDOWN ====================
+    function updateCountdown() {
+      const start = new Date("2027-01-01T00:00:00+01:00");
+      const end = new Date("2027-01-16T23:59:59+01:00");
+      const now = new Date();
+      const labelEl = document.getElementById("cdLabel");
+      const numEl = document.getElementById("cdNumber");
+      const subEl = document.getElementById("cdSub");
+
+      if (now < start) {
+        const diffDays = Math.ceil((start - now) / (1000 * 60 * 60 * 24));
+        labelEl.textContent = "距離中歐蜜月出發倒數";
+        numEl.textContent = `${diffDays} 天`;
+        subEl.textContent = "2026/12/31 23:45 桃園 T1 直飛布拉格";
+      } else if (now <= end) {
+        const tripDay = Math.min(16, Math.floor((now - start) / (1000 * 60 * 60 * 24)) + 1);
+        labelEl.textContent = "蜜月旅程進行中 ♡";
+        numEl.textContent = `Day ${tripDay}`;
+        subEl.textContent = `${DAYS[tripDay - 1].city} · ${DAYS[tripDay - 1].date}`;
+      } else {
+        labelEl.textContent = "2027 冬季蜜月圓滿珍藏";
+        numEl.textContent = "16 Days";
+        subEl.textContent = "捷克・奧地利・匈牙利 永恆回憶";
+      }
+    }
+
+    // ==================== SMART IMAGE AUTO-DISCOVERY ====================
+    function testImage(url) {
+      return new Promise(resolve => {
+        const img = new Image();
+        img.onload = () => resolve(img.naturalWidth > 0 ? url : null);
+        img.onerror = () => resolve(null);
+        img.src = url;
+      });
+    }
+
+    async function discoverImages() {
+      try {
+        const cached = sessionStorage.getItem("euro2027_img_map_v2");
+        if (cached) {
+          const parsed = JSON.parse(cached);
+          if (parsed && parsed[1]) {
+            resolvedImages = parsed;
+            applyResolvedImages();
+            return;
+          }
         }
-        const q = new URLSearchParams(location.search).get('day');
-        if (q) {
-          const n = parseInt(q, 10);
-          if (n >= 1 && n <= days.length) return n;
+      } catch (e) {}
+
+      // 1. Fast local pattern probe on Day 1
+      const folders = ["images/", "maps/", "img/", "assets/", "assets/images/", "assets/maps/", ""];
+      const prefixes = ["day", "Day", "d", "D", "day_", "day-", "Day_", "Day-", ""];
+      const exts = ["png", "jpg", "jpeg", "webp"];
+      const pads = [true, false];
+
+      const candidates = [];
+      for (const f of folders) {
+        for (const p of prefixes) {
+          for (const pad of pads) {
+            const num = pad ? "01" : "1";
+            for (const ext of exts) {
+              candidates.push({ f, p, pad, ext, url: `${f}${p}${num}.${ext}` });
+            }
+          }
         }
-        return 1;
       }
 
-      let currentDay = getInitialDay();
-      let galleryOpen = false;
-
-      // Render City Pills
-      function renderCities() {
-        const activeDayObj = days[currentDay - 1];
-        el.cityRow.innerHTML = cities.map(c => {
-          const isActive = !galleryOpen && c.days.includes(activeDayObj.day);
-          return `<button class="city-chip ${isActive ? 'active' : ''}" data-first-day="${c.days[0]}" type="button">${c.flag} ${c.label}</button>`;
-        }).join('');
-        el.cityRow.querySelectorAll('.city-chip').forEach(btn => {
-          btn.addEventListener('click', () => {
-            setGallery(false);
-            selectDay(parseInt(btn.dataset.firstDay, 10));
-          });
-        });
+      let matchedPattern = null;
+      const batchSize = 18;
+      for (let i = 0; i < candidates.length && !matchedPattern; i += batchSize) {
+        const batch = candidates.slice(i, i + batchSize);
+        const results = await Promise.all(batch.map(c => testImage(c.url).then(ok => ok ? c : null)));
+        matchedPattern = results.find(Boolean) || null;
       }
 
-      // Render 16-Day Strip
-      function renderDayStrip() {
-        el.dayStrip.innerHTML = days.map(d => {
-          const shortD = d.dateShort.split(' ')[0];
-          const active = !galleryOpen && d.day === currentDay;
-          return `<button class="day-btn ${active ? 'active' : ''}" data-day="${d.day}" type="button">
-            <span class="d-num">D${d.day}</span>
-            <span class="d-date">${shortD}</span>
-          </button>`;
-        }).join('');
-        el.dayStrip.querySelectorAll('.day-btn').forEach(btn => {
-          btn.addEventListener('click', () => {
-            setGallery(false);
-            selectDay(parseInt(btn.dataset.day, 10));
-          });
-        });
-        const activeBtn = el.dayStrip.querySelector('.day-btn.active');
-        if (activeBtn) {
-          activeBtn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+      if (matchedPattern) {
+        for (let d = 1; d <= 16; d++) {
+          const n = matchedPattern.pad ? String(d).padStart(2, "0") : String(d);
+          resolvedImages[d] = `${matchedPattern.f}${matchedPattern.p}${n}.${matchedPattern.ext}`;
         }
+        cacheAndApply();
+        return;
       }
 
-      // Render Selected Day
-      function selectDay(dayNum, pushHash = true) {
-        currentDay = Math.max(1, Math.min(days.length, dayNum));
-        const d = days[currentDay - 1];
-        if (pushHash) history.replaceState(null, '', `#day-${currentDay}`);
+      // 2. Fallback: GitHub API repo tree discovery (works on github.io AND local/preview)
+      const isGhPages = location.hostname.endsWith(".github.io");
+      const owner = isGhPages ? location.hostname.split(".")[0] : "brook606700";
+      const repo = isGhPages ? (location.pathname.split("/").filter(Boolean)[0] || "2027EURO") : "2027EURO";
 
-        renderCities();
-        renderDayStrip();
+      for (const branch of ["main", "master"]) {
+        try {
+          const resp = await fetch(`https://api.github.com/repos/${owner}/${repo}/git/trees/${branch}?recursive=1`);
+          if (!resp.ok) continue;
+          const data = await resp.json();
+          const imgFiles = (data.tree || [])
+            .filter(item => item.type === "blob" && /\.(png|jpe?g|webp)$/i.test(item.path))
+            .map(item => item.path);
 
-        // Poster Image
-        el.posterMissing.style.display = 'none';
-        el.posterImg.style.display = 'block';
-        el.posterImg.alt = `Day ${d.day} ${d.dateShort} ${d.cityZh} 手繪水彩行程圖`;
-        el.posterImg.src = d.image;
-        el.posterImg.onerror = () => {
-          el.posterImg.style.display = 'none';
-          el.posterMissing.style.display = 'block';
-          el.posterMissing.innerHTML = `找不到圖片 <code>${d.image}</code><br>請將 Day ${d.day} 水彩原圖儲存為 <code>${d.image}</code> 放進專案資料夾即可顯示。`;
-        };
+          const basePrefix = isGhPages ? "" : `https://raw.githubusercontent.com/${owner}/${repo}/${branch}/`;
 
-        el.dayCounter.textContent = `Day ${d.day} / ${days.length}`;
-        el.btnPrev.disabled = d.day <= 1;
-        el.btnNext.disabled = d.day >= days.length;
+          for (const path of imgFiles) {
+            const fname = path.split("/").pop();
+            const m = fname.match(/(?:day|d|_|-|^)0?([1-9]|1[0-6])(?:\D|$)/i);
+            if (m) {
+              const num = parseInt(m[1], 10);
+              if (num >= 1 && num <= 16 && !resolvedImages[num]) {
+                resolvedImages[num] = basePrefix + path.split("/").map(encodeURIComponent).join("/");
+              }
+            }
+          }
+          if (Object.keys(resolvedImages).length > 0) {
+            cacheAndApply();
+            return;
+          }
+        } catch (e) {}
+      }
 
-        el.dayTitle.textContent = `Day ${d.day}｜${d.dateShort}`;
-        el.cityBadge.textContent = `${d.cityZh} ${d.cityEn}`;
-        el.hotelName.textContent = d.hotel;
-        el.hotelArea.textContent = d.hotelArea || '下榻飯店';
-        el.hotelMapBtn.href = gmapsUrl(d.hotelMaps);
+      applyResolvedImages(true);
+    }
 
-        // Google Maps buttons
-        el.mapsList.innerHTML = d.stops.map((s, idx) => `
-          <a class="map-link" href="${gmapsUrl(s.maps)}" target="_blank" rel="noopener noreferrer">
-            <div class="map-left">
-              <span class="stop-num ${s.isHotel ? 'hotel' : ''}">${idx + 1}</span>
-              <div class="stop-text">
-                <div class="stop-name">${s.name}</div>
-                <div class="stop-sub">${s.time ? s.time + ' · ' : ''}${s.tag || '點擊開啟導航'}</div>
-              </div>
-            </div>
-            <span class="gmap-cta">Maps ↗</span>
-          </a>
-        `).join('');
+    function cacheAndApply() {
+      try { sessionStorage.setItem("euro2027_img_map_v2", JSON.stringify(resolvedImages)); } catch (e) {}
+      applyResolvedImages();
+    }
 
-        // Tips
-        el.tipsList.innerHTML = d.tips.map(t => `
-          <div class="tip-item">
-            <strong>• ${t.title}</strong>
-            <p>${t.body}</p>
+    function applyResolvedImages(notFound = false) {
+      renderDayDetail(notFound);
+      renderWall();
+    }
+
+    // ==================== RENDER: HOME ====================
+    function renderHomeGlance() {
+      const el = document.getElementById("homeGlanceGrid");
+      el.innerHTML = DAYS.map(d => `
+        <div class="card glance-card" onclick="openDay(${d.day})">
+          <div class="glance-top">
+            <span class="glance-day">Day ${d.day}</span>
+            <span class="glance-date">${d.date}</span>
           </div>
-        `).join('');
+          <div class="glance-title">${d.city}</div>
+          <div class="glance-sub">${d.theme}</div>
+        </div>
+      `).join("");
+    }
+
+    // ==================== RENDER: DAILY MAPS ====================
+    function renderDayStrip() {
+      const strip = document.getElementById("dayStrip");
+      strip.innerHTML = DAYS.map(d => `
+        <button class="day-chip ${d.day === currentDay ? "active" : ""}" onclick="selectDay(${d.day})">
+          <span class="d-num">D${d.day} · ${d.date.split(" ")[0]}</span>
+          <span class="d-city">${d.city}</span>
+        </button>
+      `).join("");
+      const activeChip = strip.querySelector(".day-chip.active");
+      if (activeChip) activeChip.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+    }
+
+    function selectDay(dayNum) {
+      currentDay = dayNum;
+      if (wallOpen) toggleWall(false);
+      renderDayDetail();
+    }
+
+    function stepDay(delta) {
+      currentDay += delta;
+      if (currentDay < 1) currentDay = 16;
+      if (currentDay > 16) currentDay = 1;
+      renderDayDetail();
+    }
+
+    function renderDayDetail(notFound = false) {
+      const d = DAYS[currentDay - 1];
+      renderDayStrip();
+
+      document.getElementById("pagerStatus").textContent = `Day ${d.day} / 16`;
+      document.getElementById("dayCityBadge").textContent = `${d.country} · ${d.city}`;
+      document.getElementById("dayTitle").textContent = `Day ${d.day}｜${d.date}`;
+      document.getElementById("dayTheme").textContent = d.theme;
+      document.getElementById("dayHotelName").textContent = d.hotel;
+      document.getElementById("dayHotelArea").textContent = d.hotelArea;
+      document.getElementById("dayHotelMap").href = gmap(d.hotelQuery);
+
+      const img = document.getElementById("mainMapImg");
+      const fb = document.getElementById("mapFallback");
+      const fbMsg = document.getElementById("mapFallbackMsg");
+      const src = resolvedImages[d.day];
+
+      if (src) {
+        img.style.display = "block";
+        fb.classList.remove("show");
+        img.src = src;
+        img.alt = `Day ${d.day} ${d.city} 水彩手繪地圖`;
+      } else {
+        img.style.display = "none";
+        fb.classList.add("show");
+        if (notFound) {
+          fbMsg.textContent = "目前預覽環境尚未讀到圖檔；推送覆蓋至含 16 張地圖的 GitHub 專案後將自動對應顯示。";
+        }
       }
 
-      // Render 16-Day Gallery Grid
-      function renderGallery() {
-        el.galleryGrid.innerHTML = days.map(d => `
-          <article class="gallery-card" data-day="${d.day}">
-            <div class="gallery-thumb">
-              <img src="${d.image}" alt="Day ${d.day} ${d.cityZh}" loading="lazy"
-                onerror="this.parentElement.innerHTML='<div style=\\'padding:20px;text-align:center;color:#765c4a;font-size:12px\\'>Day ${d.day}<br>尚未放入 ${d.image}</div>'" />
+      document.getElementById("dayStopsList").innerHTML = d.stops.map(s => `
+        <a class="stop-link" href="${gmap(s.q)}" target="_blank" rel="noopener">
+          <div class="stop-left">
+            <span class="stop-time">${s.time}</span>
+            <span class="stop-name">${s.name}</span>
+          </div>
+          <span class="stop-go">Maps ↗</span>
+        </a>
+      `).join("");
+
+      document.getElementById("dayTipsList").innerHTML = d.tips.map(t => `<li>${t}</li>`).join("");
+    }
+
+    function renderWall() {
+      const grid = document.getElementById("wallGrid");
+      grid.innerHTML = DAYS.map(d => {
+        const src = resolvedImages[d.day];
+        return `
+          <div class="card wall-card" onclick="selectDay(${d.day})">
+            <div class="wall-thumb">
+              ${src ? `<img src="${src}" loading="lazy" alt="Day ${d.day} ${d.city}" />` : `<span style="font-size:24px; color:var(--ink-mute);">D${d.day}</span>`}
             </div>
-            <div class="gallery-cap">
-              <div>Day ${d.day} · ${d.cityZh}</div>
-              <span>${d.dateShort}</span>
+            <div class="wall-meta">
+              <strong>Day ${d.day}｜${d.date}</strong>
+              <span>${d.city} · ${d.hotel}</span>
             </div>
-          </article>
-        `).join('');
-        el.galleryGrid.querySelectorAll('.gallery-card').forEach(card => {
-          card.addEventListener('click', () => {
-            setGallery(false);
-            selectDay(parseInt(card.dataset.day, 10));
-            window.scrollTo({ top: 0, behavior: 'smooth' });
+          </div>
+        `;
+      }).join("");
+    }
+
+    function toggleWall(forceState) {
+      wallOpen = typeof forceState === "boolean" ? forceState : !wallOpen;
+      document.getElementById("wallPanel").classList.toggle("show", wallOpen);
+      document.getElementById("singleDayView").style.display = wallOpen ? "none" : "grid";
+      document.getElementById("toggleWallBtn").textContent = wallOpen ? "🗺️ 返回單日檢視" : "🗂️ 16 天縮圖牆";
+      if (wallOpen) renderWall();
+    }
+
+    // ==================== LIGHTBOX ====================
+    function openLightbox() {
+      const src = resolvedImages[currentDay];
+      if (!src) return;
+      lbScale = 1;
+      syncLightbox();
+      document.getElementById("lightbox").classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+    function syncLightbox() {
+      const d = DAYS[currentDay - 1];
+      const src = resolvedImages[currentDay] || "";
+      document.getElementById("lbTitle").textContent = `Day ${d.day}｜${d.date} · ${d.city}`;
+      const lbImg = document.getElementById("lbImg");
+      lbImg.src = src;
+      lbImg.style.transform = `scale(${lbScale})`;
+      document.getElementById("lbZoomPct").textContent = `${Math.round(lbScale * 100)}%`;
+      const dl = document.getElementById("lbDownload");
+      dl.href = src;
+      dl.setAttribute("download", `2027EURO_Day${String(d.day).padStart(2, "0")}.png`);
+    }
+    function zoomLightbox(delta) {
+      lbScale = Math.max(0.5, Math.min(3.5, lbScale + delta));
+      document.getElementById("lbImg").style.transform = `scale(${lbScale})`;
+      document.getElementById("lbZoomPct").textContent = `${Math.round(lbScale * 100)}%`;
+    }
+    function resetZoom() {
+      lbScale = 1;
+      document.getElementById("lbImg").style.transform = "scale(1)";
+      document.getElementById("lbZoomPct").textContent = "100%";
+    }
+    function closeLightbox() {
+      document.getElementById("lightbox").classList.remove("open");
+      document.body.style.overflow = "";
+    }
+
+    // Touch swipe on map
+    let touchStartX = 0;
+    const mapFrame = document.getElementById("mapFrame");
+    mapFrame.addEventListener("touchstart", e => { touchStartX = e.changedTouches[0].screenX; }, { passive: true });
+    mapFrame.addEventListener("touchend", e => {
+      const diff = e.changedTouches[0].screenX - touchStartX;
+      if (Math.abs(diff) > 55) stepDay(diff < 0 ? 1 : -1);
+    }, { passive: true });
+
+    // Keyboard shortcuts
+    document.addEventListener("keydown", e => {
+      if (["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName)) return;
+      const lbOpen = document.getElementById("lightbox").classList.contains("open");
+      const mapsActive = document.getElementById("tab-maps").classList.contains("active");
+      if (e.key === "Escape" && lbOpen) closeLightbox();
+      if (mapsActive || lbOpen) {
+        if (e.key === "ArrowLeft") { stepDay(-1); if (lbOpen) syncLightbox(); }
+        if (e.key === "ArrowRight") { stepDay(1); if (lbOpen) syncLightbox(); }
+      }
+    });
+
+    // ==================== RENDER: TRANSIT & HOTELS ====================
+    function renderTransitAndHotels() {
+      document.getElementById("transitTimeline").innerHTML = TRANSITS.map(t => `
+        <div class="card transit-item">
+          <div class="transit-date">
+            <strong>${t.day}</strong>
+            <span class="badge ${t.bClass}" style="margin-top:4px;">${t.badge}</span>
+          </div>
+          <div class="transit-main">
+            <h4>${t.title}</h4>
+            <p>${t.desc}</p>
+          </div>
+          <a class="btn btn-sm" href="${gmap(t.q)}" target="_blank" rel="noopener">📍 車站導航</a>
+        </div>
+      `).join("");
+
+      document.getElementById("hotelGrid").innerHTML = HOTELS.map(h => `
+        <div class="card hotel-card">
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span class="badge badge-navy">${h.city}</span>
+              <span class="badge badge-gold">${h.dates}（${h.nights}）</span>
+            </div>
+            <h4>${h.name}</h4>
+            <p style="font-size:12px; color:var(--gold); font-weight:600;">${h.area}</p>
+            <p>${h.desc}</p>
+          </div>
+          <div class="hotel-card-foot">
+            <span style="font-size:12px; color:var(--ink-mute);">已安排住宿</span>
+            <a class="btn btn-gold btn-sm" href="${gmap(h.q)}" target="_blank" rel="noopener">📍 開啟導航</a>
+          </div>
+        </div>
+      `).join("");
+
+      document.querySelectorAll("#transitFilters .filter-pill").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activeTransitFilter = btn.dataset.tfilter;
+          document.querySelectorAll("#transitFilters .filter-pill").forEach(b => b.classList.toggle("active", b === btn));
+          document.querySelectorAll(".transit-block").forEach(block => {
+            block.style.display = (activeTransitFilter === "all" || block.dataset.tcat === activeTransitFilter) ? "block" : "none";
           });
         });
-      }
+      });
+    }
 
-      function setGallery(open) {
-        galleryOpen = open;
-        el.galleryView.classList.toggle('open', open);
-        el.singleView.classList.toggle('hidden', open);
-        el.btnGallery.classList.toggle('active', open);
-        el.btnGallery.textContent = open ? '← 返回單日檢視' : '🗂️ 16 天縮圖牆';
-        renderCities();
-        renderDayStrip();
-      }
+    // ==================== RENDER: DINING ====================
+    function initDining() {
+      const cities = ["全部", "布拉格", "庫倫洛夫", "薩爾斯堡", "哈爾施塔特", "因斯布魯克", "布達佩斯", "維也納"];
+      const cityWrap = document.getElementById("diningCityFilters");
+      cityWrap.innerHTML = cities.map(c => `
+        <button class="filter-pill ${c === "全部" ? "active" : ""}" data-cfilter="${c}">${c}</button>
+      `).join("");
 
-      el.btnGallery.addEventListener('click', () => setGallery(!galleryOpen));
-      el.btnPrev.addEventListener('click', () => selectDay(currentDay - 1));
-      el.btnNext.addEventListener('click', () => selectDay(currentDay + 1));
-
-      // Keyboard navigation
-      window.addEventListener('keydown', (e) => {
-        if (el.lightbox.classList.contains('open')) {
-          if (e.key === 'Escape') closeLightbox();
-          if (e.key === '+' || e.key === '=') setScale(scale + 0.35);
-          if (e.key === '-') setScale(scale - 0.35);
-          if (e.key === '0') resetTransform();
-          return;
-        }
-        if (galleryOpen) return;
-        if (e.key === 'ArrowLeft' && currentDay > 1) selectDay(currentDay - 1);
-        if (e.key === 'ArrowRight' && currentDay < days.length) selectDay(currentDay + 1);
+      cityWrap.querySelectorAll(".filter-pill").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activeDiningCity = btn.dataset.cfilter;
+          cityWrap.querySelectorAll(".filter-pill").forEach(b => b.classList.toggle("active", b === btn));
+          renderDiningGrid();
+        });
       });
 
-      // Swipe on poster frame (mobile day switch)
-      let swipeStartX = 0, swipeStartY = 0;
-      el.posterFrame.addEventListener('touchstart', (e) => {
-        if (e.touches.length !== 1) return;
-        swipeStartX = e.touches[0].clientX;
-        swipeStartY = e.touches[0].clientY;
-      }, { passive: true });
-      el.posterFrame.addEventListener('touchend', (e) => {
-        if (!swipeStartX) return;
-        const dx = e.changedTouches[0].clientX - swipeStartX;
-        const dy = e.changedTouches[0].clientY - swipeStartY;
-        swipeStartX = 0;
-        if (Math.abs(dx) > 65 && Math.abs(dx) > Math.abs(dy) * 1.4) {
-          if (dx < 0 && currentDay < days.length) selectDay(currentDay + 1);
-          if (dx > 0 && currentDay > 1) selectDay(currentDay - 1);
-        }
-      }, { passive: true });
-
-      // Lightbox Zoom & Pan
-      let scale = 1, tx = 0, ty = 0;
-      let dragging = false, startX = 0, startY = 0;
-      let pinchStartDist = 0, pinchStartScale = 1;
-
-      function applyTransform() {
-        el.lbImg.style.transform = `translate3d(${tx}px, ${ty}px, 0) scale(${scale})`;
-        el.lbReset.textContent = `${Math.round(scale * 100)}%`;
-      }
-
-      function setScale(next) {
-        scale = Math.max(1, Math.min(4.5, next));
-        if (scale === 1) { tx = 0; ty = 0; }
-        applyTransform();
-      }
-
-      function resetTransform() {
-        scale = 1; tx = 0; ty = 0;
-        applyTransform();
-      }
-
-      function openLightbox() {
-        const d = days[currentDay - 1];
-        el.lbTitle.textContent = `Day ${d.day}｜${d.dateShort} ${d.cityZh}`;
-        el.lbImg.src = d.image;
-        el.lbImg.alt = `Day ${d.day} ${d.cityZh} 手繪水彩行程圖`;
-        el.lbDownload.href = d.image;
-        el.lbDownload.download = `2027EURO-Day${String(d.day).padStart(2, '0')}-${d.cityEn}.jpg`;
-        resetTransform();
-        el.lightbox.classList.add('open');
-        document.body.style.overflow = 'hidden';
-      }
-
-      function closeLightbox() {
-        el.lightbox.classList.remove('open');
-        document.body.style.overflow = '';
-      }
-
-      el.posterFrame.addEventListener('click', openLightbox);
-      el.btnOpenZoom.addEventListener('click', () => {
-        if (galleryOpen) setGallery(false);
-        openLightbox();
-      });
-      el.lbClose.addEventListener('click', closeLightbox);
-      el.lbZoomIn.addEventListener('click', () => setScale(scale + 0.5));
-      el.lbZoomOut.addEventListener('click', () => setScale(scale - 0.5));
-      el.lbReset.addEventListener('click', resetTransform);
-
-      // Wheel zoom
-      el.lbStage.addEventListener('wheel', (e) => {
-        e.preventDefault();
-        setScale(scale + (e.deltaY < 0 ? 0.25 : -0.25));
-      }, { passive: false });
-
-      // Double click zoom
-      el.lbStage.addEventListener('dblclick', () => {
-        if (scale > 1.1) resetTransform();
-        else setScale(2.2);
+      document.querySelectorAll("#diningStatusFilters .filter-pill").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activeDiningStatus = btn.dataset.sfilter;
+          document.querySelectorAll("#diningStatusFilters .filter-pill").forEach(b => b.classList.toggle("active", b === btn));
+          renderDiningGrid();
+        });
       });
 
-      // Mouse drag
-      el.lbStage.addEventListener('mousedown', (e) => {
-        if (scale <= 1) return;
-        dragging = true;
-        startX = e.clientX - tx;
-        startY = e.clientY - ty;
+      renderDiningGrid();
+    }
+
+    function renderDiningGrid() {
+      const filtered = DINING.filter(r =>
+        (activeDiningCity === "全部" || r.city === activeDiningCity) &&
+        (activeDiningStatus === "all" || r.status === activeDiningStatus)
+      );
+      const grid = document.getElementById("diningGrid");
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="card" style="padding:28px; grid-column:1/-1; text-align:center; color:var(--ink-soft);">此篩選條件下沒有符合的餐廳。</div>`;
+        return;
+      }
+      grid.innerHTML = filtered.map(r => {
+        const badgeCls = r.status === "confirmed" ? "badge-ok" : (r.status === "pending" ? "badge-warn" : "badge-navy");
+        return `
+          <div class="card dining-card">
+            <div>
+              <div class="dining-top">
+                <span class="dining-when">${r.day} · ${r.time}</span>
+                <span class="badge ${badgeCls}">${r.statusText}</span>
+              </div>
+              <div class="dining-name">${r.name}</div>
+              <div class="dining-dish">${r.dish}</div>
+              ${r.note ? `<div class="dining-note">${r.note}</div>` : ""}
+            </div>
+            <div class="dining-foot">
+              <span class="badge badge-gold">${r.city}</span>
+              <a class="btn btn-sm" href="${gmap(r.q)}" target="_blank" rel="noopener">📍 Google Maps</a>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    // ==================== RENDER: PACKING LIST ====================
+    const PACK_STATE_KEY = "euro2027_packing_checked_v1";
+    const PACK_CUSTOM_KEY = "euro2027_packing_custom_v1";
+
+    function loadPackState() {
+      try { return JSON.parse(localStorage.getItem(PACK_STATE_KEY) || "{}"); } catch (e) { return {}; }
+    }
+    function savePackState(state) {
+      try { localStorage.setItem(PACK_STATE_KEY, JSON.stringify(state)); } catch (e) {}
+    }
+    function loadCustomPackItems() {
+      try { return JSON.parse(localStorage.getItem(PACK_CUSTOM_KEY) || "[]"); } catch (e) { return []; }
+    }
+    function saveCustomPackItems(items) {
+      try { localStorage.setItem(PACK_CUSTOM_KEY, JSON.stringify(items)); } catch (e) {}
+    }
+    function escapeHtml(str) {
+      return String(str).replace(/[&<>"']/g, s => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[s]));
+    }
+
+    function initPackingFilters() {
+      const wrap = document.getElementById("packingCategoryFilters");
+      const pills = [{ id: "all", label: "全部類別" }, ...PACKING_CATEGORIES.map(c => ({ id: c.id, label: `${c.icon} ${c.title}` }))];
+      wrap.innerHTML = pills.map(p => `
+        <button class="filter-pill ${p.id === activePackingCat ? "active" : ""}" data-pcat="${p.id}">${p.label}</button>
+      `).join("");
+
+      wrap.querySelectorAll(".filter-pill").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activePackingCat = btn.dataset.pcat;
+          wrap.querySelectorAll(".filter-pill").forEach(b => b.classList.toggle("active", b === btn));
+          renderPacking();
+        });
       });
-      window.addEventListener('mousemove', (e) => {
-        if (!dragging) return;
-        tx = e.clientX - startX;
-        ty = e.clientY - startY;
-        applyTransform();
+    }
+
+    function renderPacking() {
+      const checkedMap = loadPackState();
+      const customItems = loadCustomPackItems();
+      const allItems = [...DEFAULT_PACKING_ITEMS, ...customItems];
+      const onlyUnchecked = document.getElementById("onlyUncheckedToggle").checked;
+
+      const totalCount = allItems.length;
+      const doneCount = allItems.filter(i => checkedMap[i.id]).length;
+      const remainCount = totalCount - doneCount;
+      const pct = totalCount ? Math.round((doneCount / totalCount) * 100) : 0;
+
+      document.getElementById("packBadgeCount").textContent = `已打包 ${doneCount} / ${totalCount}`;
+      document.getElementById("packRemainBadge").textContent = remainCount === 0 ? "🎉 全部打包完成！" : `尚餘 ${remainCount} 項未確認`;
+      document.getElementById("packRemainBadge").className = `badge ${remainCount === 0 ? "badge-ok" : "badge-rose"}`;
+      document.getElementById("packProgressFill").style.width = `${pct}%`;
+      document.getElementById("packProgressText").textContent = `${pct}%`;
+      const homeStat = document.getElementById("homePackStat");
+      if (homeStat) homeStat.textContent = `${pct}%`;
+
+      const catsToRender = PACKING_CATEGORIES.filter(c => activePackingCat === "all" || c.id === activePackingCat);
+      const groupsWrap = document.getElementById("packingGroups");
+
+      const htmlChunks = catsToRender.map(cat => {
+        const catItems = allItems.filter(i => i.cat === cat.id);
+        const catDone = catItems.filter(i => checkedMap[i.id]).length;
+        const visibleItems = onlyUnchecked ? catItems.filter(i => !checkedMap[i.id]) : catItems;
+
+        if (onlyUnchecked && visibleItems.length === 0) return "";
+
+        return `
+          <div class="card pack-group-card">
+            <div class="pack-group-head">
+              <div>
+                <h3>${cat.icon} ${cat.title}</h3>
+                <div style="font-size:12px; color:var(--ink-mute); margin-top:2px;">${cat.desc}</div>
+              </div>
+              <span class="badge ${catDone === catItems.length ? "badge-ok" : "badge-gold"}">${catDone} / ${catItems.length}</span>
+            </div>
+            <div class="pack-items-wrap">
+              ${visibleItems.map(item => {
+                const isDone = !!checkedMap[item.id];
+                const isCustom = !!item.custom;
+                return `
+                  <label class="pack-row ${isDone ? "done" : ""}">
+                    <input type="checkbox" ${isDone ? "checked" : ""} onchange="togglePackItem('${item.id}', this.checked)" />
+                    <div class="pack-row-body">
+                      <div class="pack-row-top">
+                        <span class="pack-name">${escapeHtml(item.name)}</span>
+                        <span class="badge ${item.tagClass || "badge-navy"}">${escapeHtml(item.tag || "自訂")}</span>
+                      </div>
+                      ${item.note ? `<div class="pack-note">${escapeHtml(item.note)}</div>` : ""}
+                    </div>
+                    ${isCustom ? `<button type="button" class="pack-del-btn" title="刪除此項目" onclick="event.preventDefault(); deleteCustomPackItem('${item.id}')">✕</button>` : ""}
+                  </label>
+                `;
+              }).join("")}
+            </div>
+          </div>
+        `;
+      }).filter(Boolean);
+
+      if (!htmlChunks.length) {
+        groupsWrap.innerHTML = `<div class="card" style="padding:36px; grid-column:1/-1; text-align:center; color:var(--sage); font-weight:700;">🎉 這個分類下的項目都已全部打包完成！</div>`;
+      } else {
+        groupsWrap.innerHTML = htmlChunks.join("");
+      }
+    }
+
+    function togglePackItem(id, val) {
+      const state = loadPackState();
+      state[id] = val;
+      savePackState(state);
+      renderPacking();
+    }
+
+    function addCustomPackItem() {
+      const input = document.getElementById("customPackInput");
+      const cat = document.getElementById("customPackCat").value;
+      const name = input.value.trim();
+      if (!name) return;
+      const list = loadCustomPackItems();
+      list.push({
+        id: "pc_" + Date.now(),
+        cat,
+        tag: "自訂",
+        tagClass: "badge-gold",
+        name,
+        note: "自行新增的行李確認項目",
+        custom: true
       });
-      window.addEventListener('mouseup', () => { dragging = false; });
+      saveCustomPackItems(list);
+      input.value = "";
+      renderPacking();
+    }
 
-      // Touch pinch & pan
-      const getDist = (t) => Math.hypot(t[0].clientX - t[1].clientX, t[0].clientY - t[1].clientY);
-      el.lbStage.addEventListener('touchstart', (e) => {
-        if (e.touches.length === 2) {
-          pinchStartDist = getDist(e.touches);
-          pinchStartScale = scale;
-          dragging = false;
-        } else if (e.touches.length === 1 && scale > 1) {
-          dragging = true;
-          startX = e.touches[0].clientX - tx;
-          startY = e.touches[0].clientY - ty;
-        }
-      }, { passive: true });
+    function deleteCustomPackItem(id) {
+      const list = loadCustomPackItems().filter(i => i.id !== id);
+      saveCustomPackItems(list);
+      const state = loadPackState();
+      delete state[id];
+      savePackState(state);
+      renderPacking();
+    }
 
-      el.lbStage.addEventListener('touchmove', (e) => {
-        if (e.touches.length === 2 && pinchStartDist > 0) {
-          e.preventDefault();
-          const ratio = getDist(e.touches) / pinchStartDist;
-          setScale(pinchStartScale * ratio);
-        } else if (e.touches.length === 1 && dragging) {
-          e.preventDefault();
-          tx = e.touches[0].clientX - startX;
-          ty = e.touches[0].clientY - startY;
-          applyTransform();
-        }
-      }, { passive: false });
+    function resetPacking() {
+      if (!confirm("確定要清空所有行李打包的勾選狀態嗎？（自訂新增的項目會保留）")) return;
+      savePackState({});
+      renderPacking();
+    }
 
-      el.lbStage.addEventListener('touchend', () => {
-        dragging = false;
-        pinchStartDist = 0;
-      });
+    // ==================== RENDER: REMINDERS CHECKLIST ====================
+    const STORAGE_KEY = "euro2027_checklist_v1";
+    function loadCheckState() {
+      try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}"); } catch (e) { return {}; }
+    }
+    function saveCheckState(state) {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+    }
 
-      renderGallery();
-      selectDay(currentDay, false);
-    })();
+    function renderChecklist() {
+      const state = loadCheckState();
+      const wrap = document.getElementById("checkListContainer");
+      wrap.innerHTML = CHECKLIST_ITEMS.map(item => {
+        const checked = !!state[item.id];
+        return `
+          <label class="check-item ${checked ? "done" : ""}">
+            <input type="checkbox" ${checked ? "checked" : ""} onchange="toggleCheck('${item.id}', this.checked)" />
+            <div>
+              <span class="badge badge-gold" style="margin-bottom:4px;">${item.date}</span>
+              <span class="check-title">${item.title}</span>
+              <span class="check-desc">${item.desc}</span>
+            </div>
+          </label>
+        `;
+      }).join("");
+
+      const doneCount = CHECKLIST_ITEMS.filter(i => state[i.id]).length;
+      const pct = Math.round((doneCount / CHECKLIST_ITEMS.length) * 100);
+      document.getElementById("checkProgressFill").style.width = `${pct}%`;
+      document.getElementById("checkProgressText").textContent = `${doneCount} / ${CHECKLIST_ITEMS.length} 完成 (${pct}%)`;
+    }
+
+    function toggleCheck(id, val) {
+      const state = loadCheckState();
+      state[id] = val;
+      saveCheckState(state);
+      renderChecklist();
+    }
+
+    function resetChecklist() {
+      if (!confirm("確定要重設行前待辦的勾選進度嗎？")) return;
+      saveCheckState({});
+      renderChecklist();
+    }
+
+    // ==================== INIT ====================
+    updateCountdown();
+    renderHomeGlance();
+    renderDayDetail();
+    renderTransitAndHotels();
+    initDining();
+    initPackingFilters();
+    renderPacking();
+    renderChecklist();
+    discoverImages();
+
+    const hashTab = location.hash.replace("#", "");
+    if (["home", "maps", "transit", "dining", "packing", "reminders"].includes(hashTab)) {
+      switchTab(hashTab);
+    }
   </script>
 </body>
 </html>
