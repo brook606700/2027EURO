@@ -985,6 +985,417 @@
       .fx-fab { bottom: calc(var(--bottom-nav-height) + 12px + env(safe-area-inset-bottom)); right: 12px; padding: 9px 14px; font-size: 13px; }
       .fx-popover { bottom: calc(var(--bottom-nav-height) + 64px + env(safe-area-inset-bottom)); right: 12px; }
     }
+  
+    /* ===== REAL SCENERY HERO SLIDESHOW ===== */
+    .scenery-slider {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      min-height: 245px;
+      border-radius: 18px;
+      overflow: hidden;
+      background: #172636;
+      box-shadow: 0 22px 48px rgba(0, 0, 0, 0.38);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      touch-action: pan-y;
+    }
+    .scenery-track { position: relative; width: 100%; height: 100%; }
+    .scenery-slide {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      transform: scale(1.035);
+      transition: opacity 0.75s ease, transform 4.6s ease-out;
+      pointer-events: none;
+    }
+    .scenery-slide.active {
+      opacity: 1;
+      transform: scale(1);
+      pointer-events: auto;
+    }
+    .scenery-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      cursor: zoom-in;
+    }
+    .scenery-overlay {
+      position: absolute;
+      left: 0; right: 0; bottom: 0;
+      padding: 44px 16px 40px;
+      background: linear-gradient(180deg, rgba(14, 24, 36, 0) 0%, rgba(14, 24, 36, 0.78) 60%, rgba(14, 24, 36, 0.93) 100%);
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      pointer-events: none;
+    }
+    .scenery-meta { min-width: 0; }
+    .scenery-badge {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: #F4DEC0;
+      background: rgba(194, 148, 80, 0.30);
+      border: 1px solid rgba(244, 222, 192, 0.38);
+      padding: 2px 9px;
+      border-radius: 999px;
+      backdrop-filter: blur(6px);
+      margin-bottom: 5px;
+    }
+    .scenery-title {
+      font-family: "Noto Serif TC", serif;
+      font-size: 18px;
+      font-weight: 700;
+      color: #FFFDF9;
+      line-height: 1.25;
+      text-shadow: 0 2px 10px rgba(0,0,0,0.45);
+    }
+    .scenery-sub {
+      font-size: 12px;
+      color: rgba(255, 253, 249, 0.85);
+      margin-top: 2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .scenery-go-btn {
+      pointer-events: auto;
+      flex-shrink: 0;
+      border: 1px solid rgba(255, 253, 249, 0.34);
+      background: rgba(255, 253, 249, 0.18);
+      color: #FFFDF9;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 7px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      backdrop-filter: blur(8px);
+      transition: background 0.18s ease, transform 0.18s ease, border-color 0.18s ease;
+    }
+    .scenery-go-btn:hover {
+      background: var(--gold);
+      border-color: var(--gold);
+      transform: translateY(-1px);
+    }
+    .scenery-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid rgba(255,255,255,0.30);
+      background: rgba(16, 28, 42, 0.48);
+      color: #FFFDF9;
+      font-size: 20px;
+      line-height: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      backdrop-filter: blur(6px);
+      transition: background 0.18s ease, transform 0.18s ease;
+      z-index: 3;
+    }
+    .scenery-arrow:hover {
+      background: rgba(194, 148, 80, 0.92);
+      transform: translateY(-50%) scale(1.06);
+    }
+    .scenery-prev { left: 10px; }
+    .scenery-next { right: 10px; }
+    .scenery-dots {
+      position: absolute;
+      left: 14px; right: 14px; bottom: 11px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      z-index: 3;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .scenery-dots::-webkit-scrollbar { display: none; }
+    .scenery-dot {
+      border: none;
+      background: rgba(255,255,255,0.22);
+      color: rgba(255,253,249,0.88);
+      font-size: 10.5px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.2s ease;
+      backdrop-filter: blur(4px);
+    }
+    .scenery-dot:hover { background: rgba(255,255,255,0.40); }
+    .scenery-dot.active {
+      background: var(--gold);
+      color: #FFFDF9;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.28);
+    }
+    .scenery-progress {
+      position: absolute;
+      left: 0; right: 0; bottom: 0;
+      height: 3px;
+      background: rgba(255,255,255,0.14);
+      z-index: 4;
+    }
+    .scenery-progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #E2B978, #C29450);
+    }
+    @keyframes sceneryFill {
+      from { width: 0%; }
+      to { width: 100%; }
+    }
+    .scenery-progress-bar.running {
+      animation: sceneryFill 4.6s linear forwards;
+    }
+    .scenery-slider:hover .scenery-progress-bar.running {
+      animation-play-state: paused;
+    }
+
+    /* ===== PHOTO-FIRST HOTEL & DINING CARDS ===== */
+    .hotel-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .hotel-card, .dining-card {
+      padding: 0;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+    .hotel-card:hover, .dining-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--gold);
+    }
+    .hotel-photo-wrap, .dining-photo-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: #E8DFD1;
+      cursor: zoom-in;
+    }
+    .hotel-photo-wrap::after, .dining-photo-wrap::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(16,26,38,0.12) 0%, rgba(16,26,38,0) 36%, rgba(16,26,38,0) 58%, rgba(16,26,38,0.58) 100%);
+      pointer-events: none;
+    }
+    .hotel-photo-wrap img, .dining-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .hotel-card:hover .hotel-photo-wrap img,
+    .dining-card:hover .dining-photo-wrap img {
+      transform: scale(1.05);
+    }
+    .photo-pill-tl, .photo-pill-tr, .photo-pill-bl, .photo-zoom-hint {
+      position: absolute;
+      z-index: 2;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      backdrop-filter: blur(8px);
+      line-height: 1.35;
+      pointer-events: none;
+    }
+    .photo-pill-tl { top: 10px; left: 10px; background: rgba(20, 34, 50, 0.78); color: #FFFDF9; }
+    .photo-pill-tr { top: 10px; right: 10px; background: rgba(255, 253, 249, 0.92); color: var(--ink); box-shadow: 0 2px 8px rgba(0,0,0,0.14); }
+    .photo-pill-bl { bottom: 10px; left: 10px; background: rgba(20, 34, 50, 0.76); color: #F6E5C8; border: 1px solid rgba(246, 229, 200, 0.28); }
+    .photo-zoom-hint {
+      bottom: 10px;
+      right: 10px;
+      background: rgba(255, 253, 249, 0.86);
+      color: var(--navy);
+      font-size: 10.5px;
+      padding: 2px 8px;
+      opacity: 0;
+      transform: translateY(3px);
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+    .hotel-photo-wrap:hover .photo-zoom-hint,
+    .dining-photo-wrap:hover .photo-zoom-hint {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .hotel-caption {
+      padding: 13px 15px 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+      gap: 10px;
+    }
+    .hotel-caption h4 { font-size: 15.5px; color: var(--ink); margin: 0; line-height: 1.3; }
+    .hotel-caption-area { font-size: 11.5px; color: var(--gold); font-weight: 600; margin-top: 2px; }
+    .hotel-caption-desc { font-size: 12.2px; color: var(--ink-soft); margin-top: 5px; line-height: 1.5; }
+    .hotel-card-foot {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding-top: 9px; border-top: 1px solid var(--border);
+    }
+
+    .dining-count-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin: -2px 0 12px;
+      font-size: 12px;
+      color: var(--ink-soft);
+    }
+    .dining-count-bar strong { color: var(--navy); }
+    .dining-count-hint { font-size: 11.5px; color: var(--ink-mute); }
+
+    .dining-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .dining-status-pill {
+      position: absolute;
+      z-index: 2;
+      top: 10px; right: 10px;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      backdrop-filter: blur(8px);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.16);
+      pointer-events: none;
+    }
+    .dining-status-pill.ok { background: rgba(226, 239, 231, 0.95); color: var(--sage); }
+    .dining-status-pill.warn { background: rgba(253, 242, 221, 0.96); color: var(--amber); }
+    .dining-status-pill.walkin { background: rgba(228, 236, 243, 0.95); color: var(--navy); }
+    .dining-caption {
+      padding: 12px 14px 13px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+      gap: 8px;
+    }
+    .dining-name { font-size: 15px; font-weight: 700; color: var(--ink); margin-top: 0; line-height: 1.3; }
+    .dining-dish { font-size: 12.2px; color: var(--ink-soft); margin-top: 3px; line-height: 1.45; }
+    .dining-note { font-size: 11.2px; color: var(--rose); background: var(--rose-soft); padding: 4px 8px; border-radius: 7px; margin-top: 6px; }
+    .dining-foot {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding-top: 8px; border-top: 1px solid var(--border);
+    }
+
+    /* ===== PHOTO PREVIEW LIGHTBOX ===== */
+    .photo-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 1200;
+      background: rgba(14, 22, 32, 0.86);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .photo-modal.open { display: flex; }
+    .photo-modal-box {
+      position: relative;
+      max-width: 920px;
+      width: 100%;
+      background: #172330;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      animation: modalPop 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    @keyframes modalPop {
+      from { opacity: 0; transform: scale(0.96) translateY(6px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    .photo-modal-box img {
+      width: 100%;
+      max-height: 74vh;
+      object-fit: cover;
+      display: block;
+      background: #0F1822;
+    }
+    .photo-modal-close {
+      position: absolute;
+      top: 12px; right: 12px;
+      width: 36px; height: 36px;
+      border-radius: 50%;
+      border: 1px solid rgba(255,255,255,0.28);
+      background: rgba(16, 26, 38, 0.68);
+      color: #FFFDF9;
+      font-size: 16px;
+      cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      backdrop-filter: blur(6px);
+    }
+    .photo-modal-close:hover { background: var(--rose); border-color: var(--rose); }
+    .photo-modal-cap {
+      padding: 14px 18px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      color: #FFFDF9;
+    }
+    .photo-modal-title { font-family: "Noto Serif TC", serif; font-size: 17px; font-weight: 700; }
+    .photo-modal-sub { font-size: 12.5px; color: rgba(255, 253, 249, 0.78); margin-top: 2px; }
+    .photo-modal-tag {
+      flex-shrink: 0;
+      font-size: 11.5px; font-weight: 700;
+      color: #F4DEC0;
+      background: rgba(194, 148, 80, 0.25);
+      border: 1px solid rgba(244, 222, 192, 0.35);
+      padding: 4px 11px;
+      border-radius: 999px;
+    }
+
+    /* ===== FLOATING TOAST ===== */
+    .ui-toast {
+      position: fixed;
+      left: 50%;
+      bottom: 84px;
+      transform: translateX(-50%) translateY(14px);
+      background: rgba(22, 37, 54, 0.94);
+      color: #FFFDF9;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 9px 18px;
+      border-radius: 999px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.28);
+      border: 1px solid rgba(255,255,255,0.16);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+      z-index: 1300;
+    }
+    .ui-toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media (max-width: 960px) {
+      .hotel-grid, .dining-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 640px) {
+      .hotel-grid, .dining-grid { grid-template-columns: 1fr; }
+      .scenery-slider { aspect-ratio: 16 / 11; min-height: 225px; }
+      .scenery-title { font-size: 16px; }
+      .photo-modal-cap { flex-direction: column; align-items: flex-start; }
+    }
+
   </style>
 </head>
 <body>
@@ -1035,11 +1446,11 @@
         <div class="hero-inner">
           <div>
             <div class="hero-eyebrow">❄️ 2027.01.01 — 01.16 · 捷克 × 奧地利 × 匈牙利</div>
-            <h1>中歐六城<br/>手繪水彩蜜月地圖</h1>
+            <h1>中歐六城<br/>冬季蜜月實景旅誌</h1>
             <div class="hero-kpi-strip">
               <div class="hero-kpi"><strong id="cdNumber">--</strong><span id="cdLabel">出發倒數</span></div>
               <div class="hero-kpi-div"></div>
-              <div class="hero-kpi"><strong>16</strong><span>張手繪圖</span></div>
+              <div class="hero-kpi"><strong>6 城</strong><span>16 天旅程</span></div>
               <div class="hero-kpi-div"></div>
               <div class="hero-kpi"><strong id="homePackStat">0%</strong><span>行李打包</span></div>
             </div>
@@ -1050,20 +1461,21 @@
             </div>
           </div>
 
-          <!-- Interactive Watercolor Postcard Stack -->
-          <div class="postcard-stage" aria-label="手繪水彩地圖精選預覽">
-            <div class="postcard pc-1" onclick="openDay(5)">
-              <img id="pcImg1" src="" alt="庫倫洛夫手繪地圖" />
-              <span class="postcard-cap">D5 庫倫洛夫</span>
+          <!-- Interactive Real-Photo Winter Scenery Slideshow -->
+          <div class="scenery-slider" id="scenerySlider" aria-label="中歐冬季實景風景輪播">
+            <div class="scenery-track" id="sceneryTrack"></div>
+            <button type="button" class="scenery-arrow scenery-prev" id="sceneryPrev" aria-label="上一張風景">‹</button>
+            <button type="button" class="scenery-arrow scenery-next" id="sceneryNext" aria-label="下一張風景">›</button>
+            <div class="scenery-overlay">
+              <div class="scenery-meta">
+                <span class="scenery-badge" id="sceneryDayBadge">D1–D4 · 捷克</span>
+                <div class="scenery-title" id="sceneryTitle">布拉格・查理大橋暮雪</div>
+                <div class="scenery-sub" id="scenerySub">伏爾塔瓦河畔冬日藍調與城堡點燈</div>
+              </div>
+              <button type="button" class="scenery-go-btn" id="sceneryGoBtn">看行程 →</button>
             </div>
-            <div class="postcard pc-2" onclick="openDay(13)">
-              <img id="pcImg2" src="" alt="布達佩斯手繪地圖" />
-              <span class="postcard-cap">D13 布達佩斯</span>
-            </div>
-            <div class="postcard pc-3" onclick="openDay(1)">
-              <img id="pcImg3" src="" alt="布拉格手繪地圖" />
-              <span class="postcard-cap">D1 布拉格 · 點擊開啟</span>
-            </div>
+            <div class="scenery-dots" id="sceneryDots" role="tablist" aria-label="切換城市風景"></div>
+            <div class="scenery-progress"><div class="scenery-progress-bar" id="sceneryProgressBar"></div></div>
           </div>
         </div>
       </div>
@@ -1286,6 +1698,7 @@
         <button class="filter-pill" data-sfilter="walkin">🚶 現場候位</button>
       </div>
 
+      <div class="dining-count-bar"><span id="diningCountLabel">顯示 28 / 28 間餐廳</span><span class="dining-count-hint">點擊任意照片可放大檢視</span></div>
       <div class="dining-grid" id="diningGrid"></div>
     </section>
 
@@ -1539,6 +1952,25 @@
       <button class="btn btn-primary" onclick="closeBigCard()">關閉</button>
     </div>
   </div>
+
+
+  <!-- Photo Preview Lightbox for Scenery / Hotels / Dining -->
+  <div class="photo-modal" id="photoModal" aria-hidden="true">
+    <div class="photo-modal-box" role="dialog" aria-modal="true" aria-label="實景大圖預覽">
+      <button type="button" class="photo-modal-close" id="photoModalClose" aria-label="關閉預覽">✕</button>
+      <img id="photoModalImg" src="" alt="" />
+      <div class="photo-modal-cap">
+        <div>
+          <div class="photo-modal-title" id="photoModalTitle"></div>
+          <div class="photo-modal-sub" id="photoModalSub"></div>
+        </div>
+        <span class="photo-modal-tag" id="photoModalTag"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Subtle Floating Toast -->
+  <div class="ui-toast" id="uiToast" role="status" aria-live="polite"></div>
 
   <script>
     // ==================== DATA ====================
@@ -2108,10 +2540,7 @@
     }
 
     function applyResolvedImages(notFound = false) {
-      // Update Hero Postcards
-      if (resolvedImages[5]) document.getElementById("pcImg1").src = resolvedImages[5];
-      if (resolvedImages[13]) document.getElementById("pcImg2").src = resolvedImages[13];
-      if (resolvedImages[1]) document.getElementById("pcImg3").src = resolvedImages[1];
+      // Hero now uses real winter scenery slideshow
 
       renderHomeCities();
       renderHomeGlance();
@@ -2122,11 +2551,11 @@
     // ==================== RENDER: HOME (VISUAL FIRST) ====================
     function renderHomeCities() {
       document.getElementById("homeCityRibbon").innerHTML = CITIES.map(c => {
-        const src = resolvedImages[c.thumbDay];
+        const src = CITY_PHOTO_MAP[c.name] || resolvedImages[c.thumbDay];
         return `
           <div class="card city-stop" data-c="${c.id}" onclick="openDay(${c.dayStart})">
             <div class="city-thumb">
-              ${src ? `<img src="${src}" loading="lazy" alt="${c.name}" />` : `<span style="font-size:20px; color:var(--ink-mute);">🗺️</span>`}
+              ${src ? `<img src="${src}" loading="lazy" alt="${c.name} 冬季實景" />` : `<span style="font-size:20px; color:var(--ink-mute);">🗺️</span>`}
               <span class="city-days-tag">${c.range}</span>
             </div>
             <div class="city-body">
@@ -2402,23 +2831,32 @@
         </div>
       `).join("");
 
-      document.getElementById("hotelGrid").innerHTML = HOTELS.map(h => `
+      document.getElementById("hotelGrid").innerHTML = HOTELS.map((h, idx) => {
+        const meta = HOTEL_VISUALS[h.name] || { key: "hotel_royal_prague", tag: "🏨 飯店實景" };
+        const imgSrc = REAL_PHOTOS[meta.key];
+        return `
         <div class="card hotel-card">
-          <div>
-            <div style="display:flex; justify-content:space-between; align-items:center;">
-              <span class="badge badge-navy">${h.city}</span>
-              <span class="badge badge-gold">${h.dates}（${h.nights}）</span>
-            </div>
-            <h4>${h.name}</h4>
-            <p style="font-size:11.5px; color:var(--gold); font-weight:600;">${h.area}</p>
-            <p>${h.desc}</p>
+          <div class="hotel-photo-wrap" onclick="openHotelPhoto(${idx})" title="點擊放大預覽">
+            <img src="${imgSrc}" loading="lazy" alt="${h.name} ${meta.tag}" />
+            <span class="photo-pill-tl">${h.city}</span>
+            <span class="photo-pill-tr">${h.dates}・${h.nights}</span>
+            <span class="photo-pill-bl">${meta.tag}</span>
+            <span class="photo-zoom-hint">⤢ 放大</span>
           </div>
-          <div class="hotel-card-foot">
-            <span style="font-size:11.5px; color:var(--ink-mute);">已訂房</span>
-            <a class="btn btn-gold btn-sm" href="${gmap(h.q)}" target="_blank" rel="noopener">📍 導航</a>
+          <div class="hotel-caption">
+            <div>
+              <h4>${h.name}</h4>
+              <div class="hotel-caption-area">${h.area}</div>
+              <p class="hotel-caption-desc">${h.desc}</p>
+            </div>
+            <div class="hotel-card-foot">
+              <span style="font-size:11.5px; color:var(--sage); font-weight:600;">✓ 已訂房</span>
+              <a class="btn btn-gold btn-sm" href="${gmap(h.q)}" target="_blank" rel="noopener">📍 導航</a>
+            </div>
           </div>
         </div>
-      `).join("");
+      `;
+      }).join("");
 
       document.querySelectorAll("#transitFilters .filter-pill").forEach(btn => {
         btn.addEventListener("click", () => {
@@ -2461,27 +2899,37 @@
         (activeDiningCity === "全部" || r.city === activeDiningCity) &&
         (activeDiningStatus === "all" || r.status === activeDiningStatus)
       );
+      const countEl = document.getElementById("diningCountLabel");
+      if (countEl) countEl.innerHTML = `顯示 <strong>${filtered.length}</strong> / ${DINING.length} 間餐廳`;
       const grid = document.getElementById("diningGrid");
       if (!filtered.length) {
         grid.innerHTML = `<div class="card" style="padding:24px; grid-column:1/-1; text-align:center; color:var(--ink-soft);">無符合條件的餐廳</div>`;
         return;
       }
       grid.innerHTML = filtered.map(r => {
-        const badgeCls = r.status === "confirmed" ? "badge-ok" : (r.status === "pending" ? "badge-warn" : "badge-navy");
+        const origIdx = DINING.indexOf(r);
+        const statusCls = r.status === "confirmed" ? "ok" : (r.status === "pending" ? "warn" : "walkin");
+        const vis = DINING_VISUALS[r.name] || { key: "dine_svickova", tag: "🍽️ 招牌特色" };
+        const imgSrc = REAL_PHOTOS[vis.key];
         return `
           <div class="card dining-card">
-            <div>
-              <div class="dining-top">
-                <span class="dining-when">${r.day} · ${r.time}</span>
-                <span class="badge ${badgeCls}">${r.statusText}</span>
-              </div>
-              <div class="dining-name">${r.name}</div>
-              <div class="dining-dish">${r.dish}</div>
-              ${r.note ? `<div class="dining-note">${r.note}</div>` : ""}
+            <div class="dining-photo-wrap" onclick="openDiningPhoto(${origIdx})" title="點擊放大預覽">
+              <img src="${imgSrc}" loading="lazy" alt="${r.name} ${vis.tag}" />
+              <span class="photo-pill-tl">${r.day} · ${r.time}</span>
+              <span class="dining-status-pill ${statusCls}">${r.statusText}</span>
+              <span class="photo-pill-bl">${vis.tag}</span>
+              <span class="photo-zoom-hint">⤢ 放大</span>
             </div>
-            <div class="dining-foot">
-              <span class="badge badge-gold">${r.city}</span>
-              <a class="btn btn-sm" href="${gmap(r.q)}" target="_blank" rel="noopener">📍 Maps</a>
+            <div class="dining-caption">
+              <div>
+                <div class="dining-name">${r.name}</div>
+                <div class="dining-dish">${r.dish}</div>
+                ${r.note ? `<div class="dining-note">${r.note}</div>` : ""}
+              </div>
+              <div class="dining-foot">
+                <span class="badge badge-gold">${r.city}</span>
+                <a class="btn btn-sm" href="${gmap(r.q)}" target="_blank" rel="noopener">📍 Maps</a>
+              </div>
             </div>
           </div>
         `;
@@ -2599,10 +3047,18 @@
       savePackState(state);
       renderPacking();
     }
+    let _packResetArmed = false;
     function resetPacking() {
-      if (!confirm("確定重設行李打包勾選？（自訂項目會保留）")) return;
+      if (!_packResetArmed) {
+        _packResetArmed = true;
+        showToast("再點一次「重設」即可清除行李勾選（自訂項目保留）");
+        setTimeout(() => { _packResetArmed = false; }, 3500);
+        return;
+      }
+      _packResetArmed = false;
       savePackState({});
       renderPacking();
+      showToast("已重設行李打包勾選");
     }
 
     // ==================== RENDER: REMINDERS CHECKLIST ====================
@@ -2632,7 +3088,19 @@
       document.getElementById("checkProgressText").textContent = `${doneCount} / ${CHECKLIST_ITEMS.length} 完成`;
     }
     function toggleCheck(id, val) { const s = loadCheckState(); s[id] = val; saveCheckState(s); renderChecklist(); }
-    function resetChecklist() { if (!confirm("重設行前待辦勾選？")) return; saveCheckState({}); renderChecklist(); }
+    let _checkResetArmed = false;
+    function resetChecklist() {
+      if (!_checkResetArmed) {
+        _checkResetArmed = true;
+        showToast("再點一次「重設」即可清除待辦勾選");
+        setTimeout(() => { _checkResetArmed = false; }, 3500);
+        return;
+      }
+      _checkResetArmed = false;
+      saveCheckState({});
+      renderChecklist();
+      showToast("已重設行前待辦勾選");
+    }
 
     // ==================== BIG SHOW CARD ====================
     function openBigCard(en, sub) {
@@ -2678,7 +3146,208 @@
       document.getElementById("fxTwdOut").textContent = `NT$ ${twd.toLocaleString()}`;
     }
 
+    
+    // ==================== REAL PHOTOGRAPHY DATA & SLIDESHOW ====================
+    const REAL_PHOTOS = {"dine_aranybastya": "assets/photos/dine_aranybastya.jpg", "dine_augustiner": "assets/photos/dine_augustiner.jpg", "dine_bakery": "assets/photos/dine_bakery.jpg", "dine_demel": "assets/photos/dine_demel.jpg", "dine_goulash": "assets/photos/dine_goulash.jpg", "dine_imperial": "assets/photos/dine_imperial.jpg", "dine_koleno": "assets/photos/dine_koleno.jpg", "dine_kro": "assets/photos/dine_kro.jpg", "dine_louvre": "assets/photos/dine_louvre.jpg", "dine_plachutta": "assets/photos/dine_plachutta.jpg", "dine_satlava": "assets/photos/dine_satlava.jpg", "dine_schnitzel": "assets/photos/dine_schnitzel.jpg", "dine_svickova": "assets/photos/dine_svickova.jpg", "dine_terasa": "assets/photos/dine_terasa.jpg", "dine_vollpension": "assets/photos/dine_vollpension.jpg", "dine_vytopna": "assets/photos/dine_vytopna.jpg", "dine_weitsicht": "assets/photos/dine_weitsicht.jpg", "dine_zauner": "assets/photos/dine_zauner.jpg", "hotel_adlers": "assets/photos/hotel_adlers.jpg", "hotel_arte_salzburg": "assets/photos/hotel_arte_salzburg.jpg", "hotel_castle_view": "assets/photos/hotel_castle_view.jpg", "hotel_konzerthaus": "assets/photos/hotel_konzerthaus.jpg", "hotel_park_plaza": "assets/photos/hotel_park_plaza.jpg", "hotel_royal_prague": "assets/photos/hotel_royal_prague.jpg", "scenery_budapest": "assets/photos/scenery_budapest.jpg", "scenery_hallstatt": "assets/photos/scenery_hallstatt.jpg", "scenery_innsbruck": "assets/photos/scenery_innsbruck.jpg", "scenery_krumlov": "assets/photos/scenery_krumlov.jpg", "scenery_prague": "assets/photos/scenery_prague.jpg", "scenery_salzburg": "assets/photos/scenery_salzburg.jpg", "scenery_vienna": "assets/photos/scenery_vienna.jpg"};
+
+    const HERO_SCENERY = [
+      { city: "布拉格", badge: "D1–D4 · 捷克布拉格", title: "布拉格・查理大橋暮雪", sub: "伏爾塔瓦河畔冬日藍調與布拉格城堡點燈", dayStart: 1, src: REAL_PHOTOS.scenery_prague },
+      { city: "庫倫洛夫", badge: "D5 · 捷克庫倫洛夫", title: "庫倫洛夫・雪白紅瓦河灣", sub: "童話中世紀彩繪塔與馬蹄形伏爾塔瓦河", dayStart: 5, src: REAL_PHOTOS.scenery_krumlov },
+      { city: "薩爾斯堡", badge: "D6–D7 · 奧地利薩爾斯堡", title: "薩爾斯堡・雪頂要塞黃昏", sub: "薩爾察赫河岸巴洛克圓頂與高堡雪景", dayStart: 6, src: REAL_PHOTOS.scenery_salzburg },
+      { city: "哈爾施塔特", badge: "D8 · 奧地利哈爾施塔特", title: "哈爾施塔特・童話雪湖小鎮", sub: "冬日靜謐湖面倒映尖塔教堂與達赫施泰因雪峰", dayStart: 8, src: REAL_PHOTOS.scenery_hallstatt },
+      { city: "因斯布魯克", badge: "D9–D11 · 奧地利因斯布魯克", title: "因斯布魯克・北鏈阿爾卑斯雪山", sub: "因河彩色河岸老屋背後矗立的壯麗雪峰", dayStart: 9, src: REAL_PHOTOS.scenery_innsbruck },
+      { city: "布達佩斯", badge: "D12–D13 · 匈牙利布達佩斯", title: "布達佩斯・多瑙河國會夜景", sub: "金色新哥德式國會大廈倒映冬夜多瑙河", dayStart: 12, src: REAL_PHOTOS.scenery_budapest },
+      { city: "維也納", badge: "D14–D16 · 奧地利維也納", title: "維也納・美景宮冬夜倒影", sub: "帝國首都巴洛克宮殿與微雪花園金光", dayStart: 14, src: REAL_PHOTOS.scenery_vienna }
+    ];
+
+    const CITY_PHOTO_MAP = {
+      "布拉格": REAL_PHOTOS.scenery_prague,
+      "庫倫洛夫": REAL_PHOTOS.scenery_krumlov,
+      "薩爾斯堡": REAL_PHOTOS.scenery_salzburg,
+      "因斯布魯克": REAL_PHOTOS.scenery_innsbruck,
+      "布達佩斯": REAL_PHOTOS.scenery_budapest,
+      "維也納": REAL_PHOTOS.scenery_vienna
+    };
+
+    const HOTEL_VISUALS = {
+      "Hotel Royal Prague": { key: "hotel_royal_prague", tag: "🏨 質感街區外觀" },
+      "Castle View Apartments": { key: "hotel_castle_view", tag: "🪟 城堡彩繪塔窗景" },
+      "arte Hotel Salzburg": { key: "hotel_arte_salzburg", tag: "🪟 高樓城堡雪山窗景" },
+      "aDLERS Hotel Innsbruck": { key: "hotel_adlers", tag: "🏔️ 12F 全景雪山窗景" },
+      "Park Plaza Budapest": { key: "hotel_park_plaza", tag: "🌉 國會大廈河景窗景" },
+      "Hotel Am Konzerthaus - MGallery": { key: "hotel_konzerthaus", tag: "🏨 裝飾藝術飯店外觀" }
+    };
+
+    const DINING_VISUALS = {
+      "Restaurace Mincovna": { key: "dine_svickova", tag: "🥩 捷克奶油燉牛肉" },
+      "KRO Karlín": { key: "dine_kro", tag: "🍗 香草炭烤全雞餐酒" },
+      "Kuchyň": { key: "dine_svickova", tag: "🍲 城堡腳下家常鍋物" },
+      "Café Louvre": { key: "dine_louvre", tag: "☕ 百年咖啡館濃郁熱巧" },
+      "Výtopna Railway": { key: "dine_vytopna", tag: "🚂 小火車送啤酒裝潢" },
+      "Supernova Bakehouse": { key: "dine_bakery", tag: "🥐 精品手工可頌烘焙" },
+      "U Medvídků": { key: "dine_koleno", tag: "🍖 百年酒廠脆皮烤豬腳" },
+      "Café Imperial": { key: "dine_imperial", tag: "✨ 陶瓷馬賽克絕美裝潢" },
+      "U Kroka": { key: "dine_koleno", tag: "🍺 高堡腳下捷克酒館" },
+      "Terasa U Prince": { key: "dine_terasa", tag: "🌃 舊城廣場屋頂露台夜景" },
+      "MLS Crêperie ／ Kolektiv": { key: "dine_bakery", tag: "🥞 莓果法式可麗餅咖啡" },
+      "Krčma Šatlava": { key: "dine_satlava", tag: "🔥 中世紀石窟明火炭烤" },
+      "Die Weinstube ／ Bärenwirt": { key: "dine_schnitzel", tag: "🍗 奧地利傳統金黃炸雞" },
+      "Zwettler's Wirtshaus": { key: "dine_schnitzel", tag: "🍽️ 道地維也納炸豬排" },
+      "Augustiner Mülln": { key: "dine_augustiner", tag: "🍺 400年修道院石杯啤酒館" },
+      "Seewirt Zauner": { key: "dine_zauner", tag: "🐟 湖景窗畔招牌烤湖魚" },
+      "Braurestaurant IMLAUER": { key: "dine_augustiner", tag: "🍻 奧地利精釀啤酒餐廳" },
+      "Markthalle Innsbruck": { key: "dine_bakery", tag: "🥨 河畔市集烘焙與輕食" },
+      "weitsicht (aDLERS 12F)": { key: "dine_weitsicht", tag: "🏔️ 12F 高空雪山窗景餐" },
+      "Restaurant Seegrube": { key: "dine_weitsicht", tag: "❄️ 2000m 雪山纜車景觀餐" },
+      "Stiftskeller Innsbruck": { key: "dine_koleno", tag: "🍖 蒂羅爾拱頂酒窖烤豬腳" },
+      "Kacsa Restaurant": { key: "dine_goulash", tag: "🦆 油封鴨腿與燭光餐桌" },
+      "Aranybástya": { key: "dine_aranybastya", tag: "🏛️ 城堡山拱窗國會景觀" },
+      "Paprika Kitchen & Bar": { key: "dine_goulash", tag: "🥘 銅鍋紅椒燉牛肉" },
+      "Café Demel": { key: "dine_demel", tag: "🥞 皇室現做焦糖皇帝煎餅" },
+      "Gastwirtschaft Pürstner": { key: "dine_schnitzel", tag: "🍽️ 老字號維也納炸豬排" },
+      "Vollpension": { key: "dine_vollpension", tag: "🍰 復古阿嬤客廳手工蛋糕" },
+      "Plachutta Wollzeile": { key: "dine_plachutta", tag: "🥘 殿堂級銅鍋清燉牛肉" }
+    };
+
+    let _toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById("uiToast");
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.add("show");
+      if (_toastTimer) clearTimeout(_toastTimer);
+      _toastTimer = setTimeout(() => el.classList.remove("show"), 3200);
+    }
+
+    let sceneryIdx = 0;
+    let sceneryTimer = null;
+
+    function initScenerySlider() {
+      const track = document.getElementById("sceneryTrack");
+      const dots = document.getElementById("sceneryDots");
+      const slider = document.getElementById("scenerySlider");
+      if (!track || !dots) return;
+
+      track.innerHTML = HERO_SCENERY.map((s, i) => `
+        <div class="scenery-slide${i === 0 ? " active" : ""}" data-idx="${i}">
+          <img src="${s.src}" alt="${s.title}" onclick="openPhotoModal(HERO_SCENERY[${i}].src, HERO_SCENERY[${i}].title, HERO_SCENERY[${i}].sub, HERO_SCENERY[${i}].badge)" />
+        </div>
+      `).join("");
+
+      dots.innerHTML = HERO_SCENERY.map((s, i) => `
+        <button type="button" class="scenery-dot${i === 0 ? " active" : ""}" data-idx="${i}">${s.city}</button>
+      `).join("");
+
+      dots.querySelectorAll(".scenery-dot").forEach(btn => {
+        btn.addEventListener("click", () => {
+          goToScenery(parseInt(btn.dataset.idx, 10));
+          restartSceneryTimer();
+        });
+      });
+
+      document.getElementById("sceneryPrev").addEventListener("click", () => {
+        goToScenery((sceneryIdx - 1 + HERO_SCENERY.length) % HERO_SCENERY.length);
+        restartSceneryTimer();
+      });
+      document.getElementById("sceneryNext").addEventListener("click", () => {
+        goToScenery((sceneryIdx + 1) % HERO_SCENERY.length);
+        restartSceneryTimer();
+      });
+      document.getElementById("sceneryGoBtn").addEventListener("click", () => {
+        openDay(HERO_SCENERY[sceneryIdx].dayStart);
+      });
+
+      // Mobile touch swipe support
+      let touchStartX = 0;
+      slider.addEventListener("touchstart", (e) => { touchStartX = e.touches[0].clientX; }, { passive: true });
+      slider.addEventListener("touchend", (e) => {
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        if (Math.abs(dx) > 40) {
+          goToScenery(dx < 0 ? (sceneryIdx + 1) % HERO_SCENERY.length : (sceneryIdx - 1 + HERO_SCENERY.length) % HERO_SCENERY.length);
+          restartSceneryTimer();
+        }
+      }, { passive: true });
+
+      slider.addEventListener("mouseenter", () => {
+        if (sceneryTimer) { clearInterval(sceneryTimer); sceneryTimer = null; }
+      });
+      slider.addEventListener("mouseleave", restartSceneryTimer);
+
+      goToScenery(0);
+      restartSceneryTimer();
+    }
+
+    function resetProgressBar() {
+      const bar = document.getElementById("sceneryProgressBar");
+      if (!bar) return;
+      bar.classList.remove("running");
+      void bar.offsetWidth;
+      bar.classList.add("running");
+    }
+
+    function goToScenery(idx) {
+      sceneryIdx = idx;
+      const s = HERO_SCENERY[idx];
+      document.querySelectorAll("#sceneryTrack .scenery-slide").forEach((el, i) => el.classList.toggle("active", i === idx));
+      document.querySelectorAll("#sceneryDots .scenery-dot").forEach((el, i) => el.classList.toggle("active", i === idx));
+      document.getElementById("sceneryDayBadge").textContent = s.badge;
+      document.getElementById("sceneryTitle").textContent = s.title;
+      document.getElementById("scenerySub").textContent = s.sub;
+      resetProgressBar();
+    }
+
+    function restartSceneryTimer() {
+      if (sceneryTimer) clearInterval(sceneryTimer);
+      resetProgressBar();
+      sceneryTimer = setInterval(() => {
+        goToScenery((sceneryIdx + 1) % HERO_SCENERY.length);
+      }, 4600);
+    }
+
+    function openPhotoModal(src, title, sub, tag) {
+      const modal = document.getElementById("photoModal");
+      document.getElementById("photoModalImg").src = src;
+      document.getElementById("photoModalImg").alt = title;
+      document.getElementById("photoModalTitle").textContent = title;
+      document.getElementById("photoModalSub").textContent = sub || "";
+      document.getElementById("photoModalTag").textContent = tag || "";
+      modal.classList.add("open");
+      modal.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closePhotoModal() {
+      const modal = document.getElementById("photoModal");
+      if (!modal) return;
+      modal.classList.remove("open");
+      modal.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+    }
+
+    function openHotelPhoto(idx) {
+      const h = HOTELS[idx];
+      if (!h) return;
+      const meta = HOTEL_VISUALS[h.name] || { key: "hotel_royal_prague", tag: "🏨 飯店實景" };
+      openPhotoModal(REAL_PHOTOS[meta.key], `${h.name}（${h.city}）`, `${h.area}・${h.desc}`, `${meta.tag} · ${h.dates}`);
+    }
+
+    function openDiningPhoto(idx) {
+      const r = DINING[idx];
+      if (!r) return;
+      const vis = DINING_VISUALS[r.name] || { key: "dine_svickova", tag: "🍽️ 招牌特色" };
+      openPhotoModal(REAL_PHOTOS[vis.key], `${r.name}（${r.city}）`, `${r.dish}${r.note ? " · " + r.note : ""}`, `${vis.tag} · ${r.day}`);
+    }
+
+    document.getElementById("photoModalClose").addEventListener("click", closePhotoModal);
+    document.getElementById("photoModal").addEventListener("click", (e) => {
+      if (e.target.id === "photoModal") closePhotoModal();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closePhotoModal();
+    });
+
     // ==================== INIT ====================
+    initScenerySlider();
     updateCountdown();
     renderHomeCities();
     renderHomeGlance();
